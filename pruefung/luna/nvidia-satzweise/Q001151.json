@@ -1,0 +1,92 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "differenziell private föderierte Statistiken (DPFS)",
+     "besser": "Differentially Private Federated Statistics (DPFS)"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "wurde laut Bericht aber nicht speziell für Fairnessprüfungen entwickelt",
+     "besser": "according to the report, it was not specifically designed for fairness audits"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "falsche Zuordnungen",
+     "besser": "incorrect assignments"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Verfestigung ausgrenzender Kategorien",
+     "besser": "the entrenchment of exclusionary categories"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Zentral hinzugefügtes Rauschen",
+     "besser": "Centrally added noise"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "kurze Fristen ... lange Fristen",
+     "besser": "short retention periods ... long retention periods"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "beschreibt Abwägungen",
+     "besser": "describes trade-offs"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Sie können den Schutz persönlicher Daten verbessern",
+     "besser": "They can improve the protection of personal data"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Abfragen ... müssen sorgfältig gewählt werden",
+     "besser": "Queries ... must be carefully chosen"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001151",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:18:04"
+}

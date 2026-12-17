@@ -1,0 +1,63 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Auszug endet mit einer Bildreferenz; Berichtstext, Daten, Methoden und Schlussfolgerungen sind darin nicht enthalten. Die folgende Zusammenfassung kann deshalb nur festhalten, dass hier lediglich ein unvollständiger Seitenauszug vorliegt.",
+     "besser": "The excerpt ends with an image reference; it contains no report text, data, methods, or conclusions. The summary can therefore only state that this is an incomplete page excerpt."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Vorgehen",
+     "besser": "approach"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Seitenauszug",
+     "besser": "page excerpt"
+    }
+   ]
+  }
+ ],
+ "q": "Q001745",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:19:12"
+}

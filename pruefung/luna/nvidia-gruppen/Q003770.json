@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Fachwissen aus technischen Disziplinen und aus Sozial- und Geisteswissenschaften",
+     "besser": "expertise spans technical disciplines and the social sciences and humanities"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Dabei hebt er Staaten und Einrichtungen des Globalen Südens hervor.",
+     "besser": "In doing so, the excerpt highlights countries and institutions in the Global South."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "fachliche Zusammensetzung",
+     "besser": "disciplinary composition"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "63 Prozent aus der Wissenschaft",
+     "besser": "63 percent work in academia"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "nicht die Arbeitsergebnisse der Gruppe",
+     "besser": "not the group's work results"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Bewertungen",
+     "besser": "assessments"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  }
+ ],
+ "q": "Q003770",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:50:21"
+}

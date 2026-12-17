@@ -1,0 +1,113 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "das direkt auf Robotern laufen soll",
+     "besser": "that is intended to run directly on robots"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Taschenverschlüsse",
+     "besser": "bag fasteners"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verbindung des Modells mit untergeordneten sicherheitskritischen Steuerungen",
+     "besser": "integration of the model with lower-level safety-critical controllers"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsrat",
+     "besser": "safety council"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "umfassenden Sicherheitsnachweis",
+     "besser": "comprehensive safety evidence"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Beitrag",
+     "besser": "article"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "lokal auf Robotern ausführbares Modell",
+     "besser": "model that runs locally on robots"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "das lokal auf Robotern laufen soll",
+     "besser": "that is intended to run locally on robots"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "geringe Verzögerungen ermöglichen",
+     "besser": "allow for low latency"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety checks"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "zusätzlicher sicherheitskritischer Steuerungen",
+     "besser": "additional safety-critical controls"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "umfassender Sicherheitsnachweis",
+     "besser": "comprehensive safety evidence"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Beitrag",
+     "besser": "article"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q003088",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:35:53"
+}

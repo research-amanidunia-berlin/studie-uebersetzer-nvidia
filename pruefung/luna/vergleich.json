@@ -1,0 +1,98 @@
+{
+ "apple": {
+  "berichte": 50,
+  "fassungen": 200,
+  "treu": 0.395,
+  "vollstaendig": 0.795,
+  "fakten": 0.625,
+  "sprache_mittel_0_3": 2.15,
+  "fehler": 361,
+  "fehler_nach_art": {
+   "begriff": 159,
+   "sprache": 77,
+   "sinn": 73,
+   "verschiebung": 23,
+   "fakt": 11,
+   "hinzugefuegt": 10,
+   "weggelassen": 8
+  },
+  "laenge_median_en_zu_de": {
+   "ausfuehrlich": 0.941,
+   "kurz": 0.951,
+   "mittel": 0.958,
+   "tldr": 0.967
+  }
+ },
+ "nvidia-am-stueck": {
+  "berichte": 50,
+  "fassungen": 195,
+  "treu": 0.379,
+  "vollstaendig": 0.61,
+  "fakten": 0.774,
+  "sprache_mittel_0_3": 2.54,
+  "fehler": 284,
+  "fehler_nach_art": {
+   "weggelassen": 117,
+   "begriff": 65,
+   "sinn": 37,
+   "verschiebung": 28,
+   "sprache": 24,
+   "fakt": 8,
+   "hinzugefuegt": 5
+  },
+  "laenge_median_en_zu_de": {
+   "ausfuehrlich": 0.267,
+   "kurz": 0.954,
+   "mittel": 0.89,
+   "tldr": 0.956
+  }
+ },
+ "nvidia-satzweise": {
+  "berichte": 49,
+  "fassungen": 196,
+  "treu": 0.296,
+  "vollstaendig": 0.582,
+  "fakten": 0.561,
+  "sprache_mittel_0_3": 2.2,
+  "fehler": 431,
+  "fehler_nach_art": {
+   "begriff": 156,
+   "sinn": 88,
+   "verschiebung": 66,
+   "sprache": 54,
+   "fakt": 30,
+   "weggelassen": 21,
+   "hinzugefuegt": 16
+  },
+  "laenge_median_en_zu_de": {
+   "ausfuehrlich": 0.932,
+   "kurz": 0.96,
+   "mittel": 0.949,
+   "tldr": 0.958
+  }
+ },
+ "nvidia-gruppen": {
+  "berichte": 50,
+  "fassungen": 200,
+  "treu": 0.435,
+  "vollstaendig": 0.68,
+  "fakten": 0.65,
+  "sprache_mittel_0_3": 2.38,
+  "fehler": 348,
+  "fehler_nach_art": {
+   "begriff": 122,
+   "sinn": 77,
+   "sprache": 54,
+   "verschiebung": 47,
+   "weggelassen": 22,
+   "fakt": 15,
+   "hinzugefuegt": 11
+  },
+  "laenge_median_en_zu_de": {
+   "ausfuehrlich": 0.912,
+   "kurz": 0.943,
+   "mittel": 0.935,
+   "tldr": 0.952
+  }
+ }
+}

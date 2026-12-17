@@ -1,0 +1,88 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "„Zoom Claude“ (gemeint ist „Claude“ von Anthropic)",
+     "besser": "“Claude”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Zoom Claude in kundenorientierte KI-Produkte integrieren will“ (Zoom ist der Akteur)",
+     "besser": "“Anthropic announced that Zoom plans to integrate Claude into customer-oriented AI products.”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "„Zoom soll … nutzen“ (Vorhaben oder Absicht)",
+     "besser": "“Zoom plans to use”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Beide Unternehmen wollten ihre Expertise bündeln“ (Absicht)",
+     "besser": "“The two companies intend to combine their expertise”"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Zoom verfolge einen föderierten Ansatz und wolle eigene Technologie mit verschiedenen Modellen, darunter Claude, kombinieren, um unterschiedlichen Kundenbedürfnissen zu begegnen.",
+     "besser": "“According to Anthropic, Zoom takes a federated approach and plans to combine its own technology with various models, including Claude, to address different customer needs.”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Als erste Integration nennt die Mitteilung Zoom Contact Center: Claude solle dort das Erlebnis der Endnutzer verbessern und die Leistung der Contact-Center-Mitarbeitenden unterstützen.",
+     "besser": "“The announcement names Zoom Contact Center as the first integration: Claude is intended to improve the end-user experience there and support the performance of contact center employees.”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Zoom Ventures habe in Anthropic investiert; beide Unternehmen teilten laut Anthropic die Vorstellung, kundenorientierte KI-Produkte auf einer Grundlage von Vertrauen und Sicherheit zu entwickeln und ihre Expertise in nützliche, kundenbedarfsgerechte Anwendungen einzubringen.",
+     "besser": "“Anthropic also reports that Zoom Ventures has invested in the company. According to Anthropic, both companies share the aim of developing customer-focused AI products grounded in trust and safety. They intend to combine their expertise to integrate AI into useful applications that meet customer needs.”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht nennt weder Höhe noch Bedingungen der Investition, Zeitplan, technische Einzelheiten oder unabhängige Messungen der erwarteten Verbesserungen; Produktivität, Sicherheit und Kundennutzen bleiben Absichten und Erwartungen.",
+     "besser": "“The report gives no investment amount or terms, timeline, technical details, or independent measurements of the expected improvements. Claims about productivity, security, and customer benefit therefore remain the companies’ intentions and expectations in this text.”"
+    }
+   ]
+  }
+ ],
+ "q": "Q005038",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:22:15"
+}

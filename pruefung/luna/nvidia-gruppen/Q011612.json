@@ -1,0 +1,87 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Er ordnet dazu mehrere Modifikatoren ein.",
+     "besser": "He discusses several modifiers in this context."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Als Einstieg zeigt der Bericht `colorEffect`:",
+     "besser": "The report begins by introducing `colorEffect`:"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Ziehposition",
+     "besser": "a drag position"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "SwiftUIs 2023 eingeführte Metal-Shader",
+     "besser": "SwiftUI’s Metal shaders, introduced in 2023"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "`colorEffect` verändert Pixel- oder Ansichtsfarben",
+     "besser": "`colorEffect` changes pixel colors or view colors"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "das Abtasten der Ebene an anderen Positionen",
+     "besser": "sampling the layer at different positions"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "ShaderToy hat den Ursprung unten links, SwiftUI oben links.",
+     "besser": "ShaderToy’s coordinate origin is at the bottom left, while SwiftUI’s is at the top left."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Ziehposition",
+     "besser": "a drag position"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011612",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:55:54"
+}

@@ -1,0 +1,123 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Laut Auszug nahm 2019 der Einsatz solcher Systeme … zu.",
+     "besser": "According to the excerpt, the use of such systems increased in 2019 …"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "personalisierte öffentliche Werbung",
+     "besser": "personalized public advertising"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Gesichtsanalyse",
+     "besser": "facial analysis"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "nur wenige Befragte bestimmte Anwendungen der Gesichtsanalyse … akzeptierten",
+     "besser": "only a few respondents accepted certain uses of facial analysis …"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Auskunft über erhobene Daten und deren Verwendung",
+     "besser": "information about the data collected and how it is used"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Der Text berichtet zudem … Als Beispiel nennt er …",
+     "besser": "The text also reports … As an example, it cites …"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Als mögliche Vorteile beschreibt er KI …",
+     "besser": "As possible benefits, the text describes AI …"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Als Gegenrisiko nennt der Auszug Systeme …",
+     "besser": "As a countervailing risk, the excerpt mentions systems …"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Er beschreibt …",
+     "besser": "It describes …"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "KI",
+     "besser": "AI"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Macht und Rechte gefährden",
+     "besser": "threaten power relations and rights"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "die Emotionen anderer liest oder steuert",
+     "besser": "reads or controls the emotions of others"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Die US-Ergebnisse seien jedoch nicht eindeutig, weil die Ablehnung sowohl der Emotionsanalyse als auch der Gesichtserkennung gegolten haben könne.",
+     "besser": "the US results were not conclusive because it was unclear whether respondents rejected emotion analysis itself or its combination with facial recognition"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Er sieht Potenzial …",
+     "besser": "The section sees potential …"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Emotionen anderer automatisiert liest oder beeinflusst",
+     "besser": "automatically reads or affects the emotions of others"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q002238",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:35:45"
+}

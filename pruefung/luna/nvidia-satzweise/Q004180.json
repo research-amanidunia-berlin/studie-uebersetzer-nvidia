@@ -1,0 +1,109 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "„Der vorliegende Text … Er beschreibt“; „Der Text … Er nennt“; „Seine Aussagen“",
+     "besser": "“It describes”; “the text cites”; “Its statements”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„mögliche Schäden“",
+     "besser": "“potential harms”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„weniger untersucht worden seien“",
+     "besser": "“have received less attention in examining the problems”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Sie hätten zudem häufig …“; „Diese Forschung habe … gestellt“; „seien … stärker in den Blick gerückt“",
+     "besser": "“They were also said to have often focused”; “This research is described as having placed”; “were said to have come more into focus”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Datengerechtigkeit globale Fragen … einbeziehen soll“",
+     "besser": "“data justice should include global issues”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "„Der vorliegende Auszug … Er beschreibt“",
+     "besser": "“This excerpt … It describes”"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "„Datengerechtigkeit im Zusammenhang mit sozialen Machtverhältnissen und der gerechten Verteilung von Datenvorteilen zu betrachten“",
+     "besser": "“to consider data justice in the context of social power relations and the equitable distribution of the benefits of data use”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„Datenvorteilen“",
+     "besser": "“benefits of data use”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "„Datengerechtigkeit weiter zu fassen“",
+     "besser": "“broadening the scope of data justice”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„technische Schadensbegrenzung“",
+     "besser": "“technical harm mitigation”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Die erste Welle … habe diese Fragen … gestellt“",
+     "besser": "“The first wave … is described as having placed these questions”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„Datenvorteilen“",
+     "besser": "“benefits of data use”"
+    }
+   ]
+  }
+ ],
+ "q": "Q004180",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:36:46"
+}

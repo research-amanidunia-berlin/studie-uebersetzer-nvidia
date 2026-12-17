@@ -1,0 +1,74 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsstandards; öffentliche Sicherheit",
+     "besser": "safety standards; public safety risks"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "mehr Einblick in die Entwicklung",
+     "besser": "greater insight into model development"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety assessments"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "externe Prüfung des Modellverhaltens",
+     "besser": "external assessment of model behavior"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety assessments"
+    }
+   ]
+  }
+ ],
+ "q": "Q008605",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:40:26"
+}

@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Er erkläre Reaktionen von Dopamin besser.",
+     "besser": "It better explains dopamine responses."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Sie deuten diesen Befund als Hinweis darauf, dass dieser Lernmechanismus möglicherweise allgemein beim belohnungsgeleiteten Lernen eingesetzt wird.",
+     "besser": "They interpret this finding as a sign that this learning mechanism may be used more generally in reward-driven learning."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Die Stärke und Reichweite der behaupteten Erklärung",
+     "besser": "The strength and scope of the claimed explanation"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Auszug berichtet",
+     "besser": "The excerpt reports"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "im vorliegenden Abstract-Auszug",
+     "besser": "in the abstract excerpt provided"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Der bereitgestellte Bericht",
+     "besser": "The provided report describes"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "erklärt demnach Dopaminreaktionen besser",
+     "besser": "and, according to the abstract, better explains dopamine responses"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005139",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:38:10"
+}

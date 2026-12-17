@@ -1,0 +1,104 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Der OpenAI-Beitrag nennt das Muster „Task Crossover“.",
+     "besser": "The report calls this pattern “Task Crossover.”"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Die Autoren unterscheiden allgemein verbreitete Tätigkeiten … von spezifischeren Aufgaben.",
+     "besser": "The authors distinguish commonly used activities … from more specific tasks."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Von den nicht allgemeinen, berufsbezogenen Nachrichten ordnen sie 43,5 Prozent Aufgaben außerhalb des Berufs der jeweiligen Nutzer zu.",
+     "besser": "They classify 43.5 percent of the non-general, job-related messages as concerning tasks outside the users’ professions."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Bei Beschäftigten aus dem Ingenieurwesen sind 18,5 Prozent ihrer Nachrichten aufgabenfremd.",
+     "besser": "18.5 percent of their messages concern tasks outside their profession."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Bei durchschnittlichen Nutzern sinkt der Anteil berufsfremder Aufgaben …",
+     "besser": "For average users, the proportion of tasks outside their profession decreases …"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "43,5 Prozent der spezifischen, nicht allgemein verbreiteten Aufgaben fallen außerhalb des eigenen Berufs.",
+     "besser": "43.5 percent of the specific, non-general tasks concern work outside the user’s own profession."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "43,5 Prozent … der spezifischen, nicht allgemein verbreiteten Aufgaben …",
+     "besser": "43.5 percent of the specific, non-general work-related messages concern tasks outside the user’s profession."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag berichtet besonders hohe Anteile für Kundenerlebnis, Design und Personal.",
+     "besser": "The article reports particularly high shares for customer experience, design, and human resources."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Bei durchschnittlichen Nutzern ist der Anteil berufsfremder Aufgaben in kleineren Organisationen höher als in sehr großen.",
+     "besser": "For average users, the proportion of tasks outside their profession is higher in smaller organizations than in very large ones."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Die Erklärung über fehlende Fachressourcen in kleineren Unternehmen wird als Möglichkeit dargestellt.",
+     "besser": "The explanation that smaller companies may lack specialist resources is presented as a possibility."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "nicht allgemeinen, berufsbezogenen ChatGPT-Nachrichten",
+     "besser": "non-general, work-related ChatGPT messages"
+    }
+   ]
+  }
+ ],
+ "q": "Q004896",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:37:37"
+}

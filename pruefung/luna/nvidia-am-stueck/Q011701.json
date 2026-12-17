@@ -1,0 +1,24 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Vorteil der Locale-Anpassung; die Behauptung, Buchstaben ließen sich aus dem Wert entfernen und eine eigene Zahlenprüfung sei deshalb unnötig; die Einschränkung zur Zahleneingabe und die Hinweise auf fehlende Tests, weitere Eingabefälle, Versions- oder Plattformgrenzen sowie fehlende Belege.",
+     "besser": "The author cites adaptation to other locales as an advantage of the built-in formatter. The report also claims that letters can be removed from the value during text input, so no separate check is needed to ensure the stored variable is numeric. It adds that numbers can be entered in the field, but does not explain the formatter’s specific rules. The text consists mainly of this explanation and one SwiftUI code example. It discusses no tests, comparison methods, other input cases, or platform or Swift version limitations. The claims about locale adaptation and letter input are asserted without measurements or additional examples."
+    }
+   ]
+  }
+ ],
+ "q": "Q011701",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:25:45"
+}

@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der bereitgestellte Bericht ist ein Auszug",
+     "besser": "The report provided is an excerpt"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Im Abstract vertreten Rakshit S. Trivedi, Natasha Jaques, Logan Cross, Alexander Sasha Vezhnevets und Joel Z. Leibo die These",
+     "besser": "In the abstract, Rakshit S. Trivedi, Natasha Jaques, Logan Cross, Alexander Sasha Vezhnevets, and Joel Z. Leibo argue"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Rakshit S. Trivedi, Natasha Jaques, Logan Cross, Alexander Sasha Vezhnevets und Joel Z. Leibo vertreten die These",
+     "besser": "Rakshit S. Trivedi, Natasha Jaques, Logan Cross, Alexander Sasha Vezhnevets, and Joel Z. Leibo argue"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "löst Aufgaben möglichst leistungsfähig",
+     "besser": "solves tasks as effectively as possible"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "belegt daher nicht, wie sich die vorgeschlagenen Ansätze praktisch bewähren",
+     "besser": "therefore does not show how the proposed approaches perform in practice"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "anpassungsfähigen Gegenparteien",
+     "besser": "adaptable counterparts"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "die eigenen Bedingungen verändern",
+     "besser": "can change its own conditions"
+    }
+   ]
+  }
+ ],
+ "q": "Q004531",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:37:21"
+}

@@ -1,0 +1,63 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "eine neue Ausschreibung von OpenAI",
+     "besser": "a new OpenAI call for proposals"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Bericht belegt diese Angaben nicht näher.",
+     "besser": "The report does not substantiate these claims in greater detail."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "mit einer Ausschreibung",
+     "besser": "through a call for proposals"
+    }
+   ]
+  }
+ ],
+ "q": "Q007440",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:53:55"
+}

@@ -1,0 +1,67 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab „Das Projekt mittleren Schwierigkeitsgrades …“ fehlen der Abschnitt zu Webformularen, der Tinder-Bot, die Arbeitsaufgabe sowie die Einordnung des Berichts und seiner Grenzen.",
+     "besser": "The translation should continue with the sections on web forms, the Tinder bot, the workplace automation project, and the report’s scope and limitations."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„… und den praktischen Nutzen der Arbeit sehe.“",
+     "besser": "“… and see the practical value of their work.”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Zu den fortgeschrittenen Ideen zählt ein Tinder-Bot mit Selenium und einer aktiven Chrome-Sitzung. Der Autor nennt Login-Codes, schwierige Klicks und Pop-ups als technische Hürden. Zufällige Nachrichten sieht er nur als Übung; nach seiner Erfahrung sind selbst formulierte, hochwertige Nachrichten wirksamer. Als schwierigstes Vorhaben empfiehlt er, wiederkehrende Aufgaben bei der eigenen Arbeit zu finden, den automatisierbaren Teil einzugrenzen und passende Bibliotheken auszuwählen.",
+     "besser": "The translation should include the advanced project ideas, their technical hurdles, the qualification about random messages, and the recommendation to automate a recurring task at work."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Beitrag bietet Projektideen und verweist auf Tutorials, berichtet aber keine systematischen Ergebnisse oder Messwerte. Seine technischen und persönlichen Einschätzungen werden nicht unabhängig belegt.",
+     "besser": "The translation should also state that the post offers project ideas and tutorial references, reports no systematic results or measurements, and does not independently substantiate its technical or personal assessments."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q010205",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:24:39"
+}

@@ -1,0 +1,92 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "laut Bericht an eine Resolution der UN-Generalversammlung von März 2024 angelehnt",
+     "besser": "the report says it was aligned with a March 2024 UN General Assembly resolution"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "die Orientierung erschweren",
+     "besser": "make it harder ... to navigate the landscape"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Bedrohungen für die Modellsicherheit",
+     "besser": "threats to model safety"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "international anschlussfähige Transparenz",
+     "besser": "transparency that is compatible with international efforts"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Der Beitrag empfiehlt",
+     "besser": "the paper recommends"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Aus Sicht des Beitrags",
+     "besser": "From the paper's perspective"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "unterschiedliche Anforderungen",
+     "besser": "different requirements"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die OECD habe die ersten 20 Berichte als möglichen gemeinsamen Evidenzbestand eingeordnet.",
+     "besser": "The OECD reportedly described the first 20 reports as a potential common evidence base."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "belegt werden vor allem Start, Aufbau und erste Beteiligung",
+     "besser": "the evidence mainly covers the launch, framework design, and initial participation"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q002204",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:49:31"
+}

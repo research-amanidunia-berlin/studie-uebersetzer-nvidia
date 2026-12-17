@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "„keine Aussagen … zusammenfassen“",
+     "besser": "“no statements … can be summarized”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„angekündigten Artikel“",
+     "besser": "“announced article”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„Biologit“",
+     "besser": "“Biologit”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„Biologit“",
+     "besser": "“Biologit”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Für nicht notwendige Cookies werde eine Einwilligung benötigt; sie könne … geändert oder widerrufen werden.“ („sie“ bezieht sich auf die Einwilligung.)",
+     "besser": "“Consent is required for non-essential cookies; that consent can be changed or withdrawn …”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„Biologit“",
+     "besser": "“Biologit”"
+    }
+   ]
+  }
+ ],
+ "q": "Q001254",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:50:15"
+}

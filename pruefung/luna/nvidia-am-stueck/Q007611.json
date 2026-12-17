@@ -1,0 +1,88 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab „Für gute Apps empfiehlt OpenAI …“ bis zum Ende: Empfehlungen zu App-Qualität, Einreichung und Prüfung, Veröffentlichung, Verzeichniszugang und Aufruf, Vorschlägen, Monetarisierung, Datenschutz und Sicherheit sowie den angekündigten weiteren Entwicklungen.",
+     "besser": "Die fehlenden Absätze vollständig übersetzen; sie enthalten wesentliche Aussagen des deutschen Originals."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„aus einer Gliederung eine Präsentation zu erstellen“",
+     "besser": "“creating a presentation from an outline”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Das Apps SDK befindet sich demnach in der Beta.“",
+     "besser": "“According to the report, the Apps SDK is in beta.”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„ein Verzeichnis zu ihrer Entdeckung“",
+     "besser": "“a directory for discovering them”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„Prüf- … regeln“",
+     "besser": "“review … policies”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "„Entwickler müssen Datenschutz- und Sicherheitsvorgaben einhalten“; laut Bericht zählen dazu Einreichungsrichtlinien, OpenAIs Nutzungsrichtlinien und gegebenenfalls Nutzungsbedingungen Dritter.",
+     "besser": "“According to the report, developers must comply with the submission guidelines, OpenAI’s usage policies, and, where applicable, third-party terms of service.”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "„Nutzende können den Zugriff jederzeit durch Trennen der App beenden.“ Danach verliert die App laut Bericht sofort ihren Zugriff.",
+     "besser": "“Users can disconnect an app at any time; according to the report, it then loses access immediately.”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Entwickler müssen Datenschutz- und Sicherheitsvorgaben einhalten“ (laut Bericht).",
+     "besser": "“According to the report, developers must comply with data protection and security requirements.”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q007611",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:24:17"
+}

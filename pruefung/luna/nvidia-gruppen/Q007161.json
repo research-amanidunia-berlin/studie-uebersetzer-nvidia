@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "datenschutzfördernde Technologien",
+     "besser": "privacy-enhancing technologies"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Datentreuhandstellen",
+     "besser": "data trusts"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Der Beitrag nennt ein von der Universität Edinburgh geleitetes Konsortium.",
+     "besser": "the article mentions a consortium led by the University of Edinburgh"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Entwurf soll Begriffe und Grundverständnis ordnen.",
+     "besser": "The draft aims to organize key terms and the underlying understanding"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "wo mehr Daten der KI-Entwicklung helfen könnten",
+     "besser": "where more data could help AI development"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Kommentare direkt im Dokument oder per E-Mail",
+     "besser": "public comments directly in the document or by email"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The article"
+    }
+   ]
+  }
+ ],
+ "q": "Q007161",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:53:50"
+}

@@ -1,0 +1,93 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Zielkonflikt beim Einsatz von KI zum Programmieren",
+     "besser": "the trade-off involved in using AI for programming"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Diesen Vorteilen stellt Andrade Grenzen gegenüber.",
+     "besser": "Andrade contrasts these benefits with the limitations."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Der Beitrag folgert nicht, dass KI Entwickler ersetzt.",
+     "besser": "The article does not conclude that AI is replacing developers."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Vielmehr verändere sie die Arbeit.",
+     "besser": "Rather, AI is changing the work."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Prüfung",
+     "besser": "review"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "im Beitrag",
+     "besser": "in the article"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "durchschnittlich nur 28 Prozent des erzeugten Codes auf KI",
+     "besser": "AI accounted for an average of only 28 percent of the code generated."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Weiterbildung sowie Mentoring erhalten",
+     "besser": "while continuing to provide training and mentoring"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Verantwortung für den eingesetzten Code bleibe bei den Entwicklern.",
+     "besser": "Responsibility for the code used remains with the developers."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q009848",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:54:35"
+}

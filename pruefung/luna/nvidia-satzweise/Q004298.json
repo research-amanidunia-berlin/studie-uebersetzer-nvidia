@@ -1,0 +1,114 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "die Karte",
+     "besser": "the card"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Bei ihnen habe das Verbot die Gesamtpunktzahlen nicht statistisch signifikant verändert",
+     "besser": "For these models, the ban did not statistically significantly change the overall scores"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "sein durchschnittlicher Wert laut Bericht auf 16 von 21; sein bestes Ergebnis lag bei 20 von 21",
+     "besser": "Astra's average score dropped to 16 out of 21; its best score was 20 out of 21"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Laut Bericht",
+     "besser": "According to the report"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Läufe mit 18 Partien eingestellt",
+     "besser": "runs consisting of 18 games will be discontinued"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "EBR-bench",
+     "besser": "EBR-bench"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "verbietet … künftig",
+     "besser": "will ban"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "EBR-bench",
+     "besser": "EBR-bench"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "lag weiterhin deutlich vor früheren Modellen",
+     "besser": "remaining well ahead of previous models"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Bei drei weiteren Modellen",
+     "besser": "For three other models"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "zehn Partien",
+     "besser": "ten games"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "eine von GPT-6 Astra ausgenutzte Karte",
+     "besser": "a card exploited by GPT-6 Astra"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "EBR-bench",
+     "besser": "EBR-bench"
+    }
+   ]
+  }
+ ],
+ "q": "Q004298",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:36:58"
+}

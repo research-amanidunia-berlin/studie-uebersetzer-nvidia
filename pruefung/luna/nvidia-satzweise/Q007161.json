@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Als Frist nennt der Beitrag den 17. November",
+     "besser": "the article specifies 17 November as the deadline"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verfahren zur Erkennung oder Korrektur von Verzerrungen",
+     "besser": "methods for detecting or correcting bias"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "wo mehr Daten der KI-Entwicklung helfen könnten",
+     "besser": "where more data could help AI development"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "per E-Mail bis zum 17. November",
+     "besser": "by email by 17 November"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The article"
+    }
+   ]
+  }
+ ],
+ "q": "Q007161",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:39:56"
+}

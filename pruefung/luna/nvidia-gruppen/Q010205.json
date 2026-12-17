@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Die technischen Angaben und Einschätzungen … werden als Aussagen des Autors wiedergegeben.",
+     "besser": "technical details and assessments … are presented as the author's claims"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Word-Vorlagen über Platzhalter zu befüllen",
+     "besser": "fill in placeholders in Word templates"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Dokumente aus Excel-Zeilen",
+     "besser": "generating documents from Excel rows"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "den automatisierbaren Teil einzugrenzen",
+     "besser": "identify the part that can be automated"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The post"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "die eigene Arbeitsaufgabe",
+     "besser": "a task of their own at work"
+    }
+   ]
+  }
+ ],
+ "q": "Q010205",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:54:54"
+}

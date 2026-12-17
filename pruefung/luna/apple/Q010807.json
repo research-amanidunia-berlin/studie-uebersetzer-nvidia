@@ -1,0 +1,114 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "the article"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Funktionszeitüberschreitung auf eine Minute zu setzen",
+     "besser": "setting the function timeout to one minute"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "bei dem die URL ausgegeben werden soll",
+     "besser": "which should output the URL"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "übernimmt die enthaltene Einbettungs-URL in den Zustand",
+     "besser": "stores the embedding URL it contains in its state"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Zudem enthält der abgedruckte Code Unstimmigkeiten",
+     "besser": "Furthermore, the code shown contains inconsistencies"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "den produktiven Betrieb",
+     "besser": "production operation"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "eine Abweichung beim Namen der Dashboard-ID-Umgebungsvariable",
+     "besser": "a discrepancy in the name of the dashboard ID environment variable"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der vollständige Artikel",
+     "besser": "The full article"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "QuickSight-SDK",
+     "besser": "QuickSight embedding SDK"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Die Lambda-Funktion erhält eine Rolle",
+     "besser": "The Lambda function is assigned a role"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Auch die JSON-Antwort muss zur erwarteten Eigenschaft `EmbedUrl` passen.",
+     "besser": "The JSON response must also be processed so that it matches the expected property `EmbedUrl`."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "produktiver Betrieb",
+     "besser": "production operation"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "zeigt die Einbettung eines QuickSight-Dashboards über Lambda und Next.js",
+     "besser": "shows how to embed a QuickSight dashboard using Lambda and Next.js"
+    }
+   ]
+  }
+ ],
+ "q": "Q010807",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:56:00"
+}

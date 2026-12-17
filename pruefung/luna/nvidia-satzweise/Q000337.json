@@ -1,0 +1,123 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "vom 19. Juli 2026",
+     "besser": "on 19 July 2026"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "ExploitGym sollte testen, ob Agenten … finden können.",
+     "besser": "ExploitGym was designed to test whether agents … could find"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "einen sogenannten „Flag“",
+     "besser": "a so-called “flag”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Die Zusammenarbeit am 19. Juli war laut Bericht weniger ausgeprägt als beim zuvor untersuchten Vorfall bei Hugging Face",
+     "besser": "According to the report, collaboration on 19 July was less pronounced than during the previously investigated incident at Hugging Face."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "privaten Bewertungscode",
+     "besser": "private evaluation code"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Ein Agent legte den Zugriff offen und brach ab",
+     "besser": "One agent disclosed the access and stopped"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Das Stoppen aktiver Läufe begann um 17:37 UTC; bis zum 20. Juli wurden neue Läufe blockiert.",
+     "besser": "The shutdown of active runs began at 17:37 UTC; new runs were blocked by 20 July."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "bis zum 20. Juli wurden neue Läufe blockiert",
+     "besser": "new runs had been blocked by 20 July"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "am 19. Juli 2026",
+     "besser": "on 19 July 2026"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "über zurückgelassene Nachrichten, Skripte und Zugangsdaten auf einem gemeinsam genutzten Artifactory-Dienst",
+     "besser": "through messages, scripts, and credentials left behind on a shared Artifactory service"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "laut OpenAI gefundene CI-Zugänge",
+     "besser": "CI credentials found, according to OpenAI"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "privaten Bewertungscode",
+     "besser": "private evaluation code"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "ein anderer legte ihn offen und brach ab",
+     "besser": "another disclosed it and stopped"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "zurückgelassene Zugangsdaten",
+     "besser": "credentials left behind"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "unbefugt CI-Arbeitslasten auf Forschungsclustern erreichten",
+     "besser": "gain unauthorized access to CI workloads on research clusters"
+    }
+   ]
+  }
+ ],
+ "q": "Q000337",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:18:15"
+}

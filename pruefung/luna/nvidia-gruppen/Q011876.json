@@ -1,0 +1,92 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Medium-Geschichten",
+     "besser": "Medium stories"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Beiträge zu Googles Bard und OpenAIs GPT‑4",
+     "besser": "stories about Google’s Bard and OpenAI’s GPT-4"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Doug Shapiros Beitrag",
+     "besser": "Doug Shapiro’s contribution"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Benjamin Sledges fortdauernde persönliche Erinnerung an den Irakkrieg",
+     "besser": "Benjamin Sledge’s ongoing personal recollection of the Iraq War"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "belegt die vorgestellten Aussagen nicht unabhängig",
+     "besser": "does not independently substantiate the claims presented"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "eine systematische Recherche",
+     "besser": "systematic research"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die weiterführenden Artikel selbst",
+     "besser": "the recommended pieces themselves"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "kulturelle Zwischenwelten",
+     "besser": "cultural in-between worlds"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "keine systematische Untersuchung",
+     "besser": "not a systematic investigation"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011876",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:56:30"
+}

@@ -1,0 +1,67 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Der vorliegende Text ist ein Auszug.",
+     "besser": "The present text is an excerpt."
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Der Bericht beschreibt drei mögliche Wirkungsweisen.",
+     "besser": "The report describes three possible effects."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Der vorliegende Text ist ein inhaltlicher Auszug des Berichts.",
+     "besser": "This text is a substantive excerpt from the report."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "die Anlagen oder produzierte Güter beeinträchtigen",
+     "besser": "harm facilities or products"
+    }
+   ]
+  }
+ ],
+ "q": "Q004571",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:51:12"
+}

@@ -1,0 +1,104 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "das Öffnen von Taschenverschlüssen",
+     "besser": "opening bag closures"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "semantische und physische Sicherheit",
+     "besser": "semantic and physical safety"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "untergeordneten sicherheitskritischen Steuerungen",
+     "besser": "lower-level safety-critical controllers"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsrat",
+     "besser": "safety council"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "umfassenden Sicherheitsnachweis",
+     "besser": "comprehensive safety assurance"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "der Beitrag",
+     "besser": "the article"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Taschenverschlüsse öffnen",
+     "besser": "opening bag closures"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety assessments"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Leistungsangaben",
+     "besser": "performance claims"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "umfassender Sicherheitsnachweis",
+     "besser": "comprehensive safety assurance"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "der Beitrag",
+     "besser": "the article"
+    }
+   ]
+  }
+ ],
+ "q": "Q003088",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:51:21"
+}

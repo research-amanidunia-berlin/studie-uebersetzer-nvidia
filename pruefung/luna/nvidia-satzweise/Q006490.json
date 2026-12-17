@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "bestimmte Erwerbswege erschweren",
+     "besser": "make certain acquisition pathways more difficult"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Konkrete Datengrundlagen, Einzelfälle",
+     "besser": "Specific underlying data and individual cases"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Aus eigenen Datensätzen leiten sie laut Zusammenfassung ab",
+     "besser": "According to the summary, they conclude from their own datasets"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Andrew Imbries und Ryan Fedasiuks Bericht",
+     "besser": "the report by Andrew Imbrie and Ryan Fedasiuk"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "einen Bildhinweis",
+     "besser": "a reference to the title image"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Auszug empfiehlt",
+     "besser": "The excerpt recommends"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "gezielter zu beobachten",
+     "besser": "monitored in a more targeted way"
+    }
+   ]
+  }
+ ],
+ "q": "Q006490",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:39:15"
+}

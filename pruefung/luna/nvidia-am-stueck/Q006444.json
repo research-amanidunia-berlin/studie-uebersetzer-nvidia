@@ -1,0 +1,68 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der einleitende Absatz zur Herkunft und zum Umfang des Auszugs sowie zu den darin nicht näher beschriebenen Datenschutz- und Menschenrechtsbedenken.",
+     "besser": "Add the omitted introductory context, including that the excerpt only briefly mentions privacy and human-rights concerns."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Abschnitte zu den Ausgangsproblemen bei der Fall- und Kontaktpersonenermittlung, der Nachverfolgung von Menschen nach einem Besuch in Fieberambulanzen und den Grenzen manueller Kontaktverfolgung; außerdem die praktischen Ziele des Systems und die fehlenden technischen Einzelheiten, Datenquellen, Datenschutzvorkehrungen, Fehlerquoten und überprüfbaren Ergebnisse.",
+     "besser": "Add the omitted discussion of these problems, the system’s practical aims, and the limitations of the available evidence and detail."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "manueller Kontaktbefragungen",
+     "besser": "manual contact interviews"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "manueller Befragungen",
+     "besser": "manual interviews"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q006444",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:23:02"
+}

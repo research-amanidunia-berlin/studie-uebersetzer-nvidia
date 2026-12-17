@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheit; Sicherheitsprobleme; Sicherheit",
+     "besser": "AI safety; safety issues; safety"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "KI als allgemeiner Technologie",
+     "besser": "AI as a general-purpose technology"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "in Bereichen mit hohen Folgen",
+     "besser": "in high-stakes areas"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheit",
+     "besser": "AI safety"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheit",
+     "besser": "AI safety"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheitsforschung",
+     "besser": "AI safety research"
+    }
+   ]
+  }
+ ],
+ "q": "Q005201",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:53:31"
+}

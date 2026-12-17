@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "proaktive Bedrohungssuche",
+     "besser": "proactive threat hunting"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "den Datenhistorian als mögliche Trainingsdatenquelle",
+     "besser": "the data historian as a potential source of training data"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "ein staatliches Team für proaktive Bedrohungssuche in ICS-Umgebungen",
+     "besser": "a government ICS hunt team for proactive threat hunting in ICS environments"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "unter anderem Produktionslinien, Kraftwerke und kritische Infrastruktur",
+     "besser": "among other things, production lines, power plants, and critical infrastructure"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Verbindung von Betriebstechnik und Informationstechnik",
+     "besser": "the combination of operational technology and information technology"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht beschreibt drei mögliche Wirkungsweisen. Erstens könnten Modelle industrieller Prozesse die Zahl fehlgeschlagener Angriffe erfahrener Akteure verringern. Laut Bericht würde das besonders bereits leistungsfähigen Angreifern helfen, während weniger versierte Angreifer dadurch nicht unbedingt besser würden. Zweitens könnten Angreifer mithilfe eines auf Netzdaten trainierten Modells gefälschte Sensormesswerte erzeugen. Diese könnten ein Steuerungssystem zu schädlichen Anpassungen bewegen, die Anlagen oder produzierte Güter beeinträchtigen. Drittens könnte adversariales maschinelles Lernen Daten so verfälschen, dass laufende Angriffe von ML-gestützten Anomalieerkennungssystemen übersehen werden. Zudem könnten falsche Alarme Bedienpersonal gegenüber Warnungen abstumpfen lassen und so die Wahrnehmung eines tatsächlichen Angriffs erschweren. Als politisches Kurzdossier formuliert der Bericht drei Empfehlungen. Erstens solle der Datenhistorian besser geschützt werden. Dieses Archiv enthält einen Teil der Industriedaten, die Angreifer zum Trainieren von Modellen verwenden könnten. Eine Zusammenarbeit von Betreibern kritischer Infrastruktur, nationalen Laboren, Privatwirtschaft, CISA und NSA könne laut Bericht auf die Industrie zugeschnittene und breit einsetzbare technische Lösungen hervorbringen. Zweitens empfiehlt der Bericht ein staatliches ICS-Hunt-Team: eine Gruppe von Fachleuten, die industrielle Steuerungsumgebungen proaktiv nach Bedrohungen durchsucht. Die Suche solle mit bereitwilligen Infrastrukturbetreibern zusammenarbeiten und Erkenntnisse nutzen, die im Rahmen des „Persistent Engagement“ durch Cyber Command und NSA gesammelt werden. Der Bericht begründet dies damit, dass Angreifer in industriellen Netzen lange Aufklärungsphasen benötigen, die Verteidiger zum Entdecken ihrer Aktivitäten nutzen könnten. Drittens solle die US-Regierung zusätzliche Forschung zu möglichen böswilligen Anwendungen maschinellen Lernens gegen industrielle Systeme fördern. Ziel sei, Schwächen der Angriffsmethoden zu erkennen; daraus könnten gemeinsame Arbeiten von Industrie und Regierung sowie technische Abwehrmaßnahmen entstehen. Der vorliegende Text ist ein inhaltlicher Auszug des Berichts. Er nennt mögliche Angriffsszenarien und politische Empfehlungen, enthält aber keine Angaben zu einer empirischen Untersuchung, quantitativen Ergebnissen oder einer systematischen Bewertung der Wirksamkeit der vorgeschlagenen Maßnahmen. Daher sind die beschriebenen Effekte und Empfehlungen als Einschätzungen und Vorschläge des Berichts zu verstehen.",
+     "besser": "Die fehlenden Absätze sollten übersetzt werden; sie enthalten die drei Angriffsszenarien, die drei Empfehlungen, den ICS-Hunt-Ansatz und die Einschränkung, dass keine empirischen Ergebnisse oder Wirksamkeitsbewertungen vorliegen."
+    }
+   ]
+  }
+ ],
+ "q": "Q004571",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:21:46"
+}

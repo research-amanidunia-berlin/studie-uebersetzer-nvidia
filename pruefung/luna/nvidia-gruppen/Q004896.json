@@ -1,0 +1,139 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Die Autoren unterscheiden allgemein verbreitete Tätigkeiten wie Schreiben, Zusammenfassen und Terminplanung von spezifischeren Aufgaben.",
+     "besser": "The authors distinguish general activities such as writing, summarizing, and scheduling from more specific tasks."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Beschäftigten im Kundenerlebnis",
+     "besser": "employees in customer experience"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "bei Recht",
+     "besser": "in the legal profession"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "18,5 Prozent ihrer Nachrichten aufgabenfremd",
+     "besser": "18.5 percent of their messages concern tasks outside their profession"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "der Anteil berufsfremder Aufgaben",
+     "besser": "the proportion of tasks outside users’ professions"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Beschäftigte deshalb Aufgaben selbst erledigen",
+     "besser": "employees therefore perform tasks themselves"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Die Erklärung über fehlende Fachressourcen in kleineren Unternehmen wird als Möglichkeit dargestellt.",
+     "besser": "This remains an interpretation, not a proven mechanism."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Sie belegen für sich genommen weder, dass sich alle Arbeitsplätze tatsächlich entsprechend verändern",
+     "besser": "They do not, by themselves, prove that all jobs actually change accordingly."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Der Beitrag ordnet die Analyse als erste Ausgabe einer Forschungsreihe ein.",
+     "besser": "The paper presents the analysis as the first installment in a research series."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "spezifischen, nicht allgemein verbreiteten Aufgaben",
+     "besser": "specific tasks that are not generally prevalent"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "berufsbezogenen ChatGPT-Nachrichten",
+     "besser": "work-related ChatGPT messages"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Die Daten zeigen Nutzungsmuster als möglichen frühen Hinweis auf veränderte Arbeitsteilung",
+     "besser": "The data show usage patterns that may provide an early indication of a changing division of labor"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Besonders hohe Anteile berichtet der Beitrag für Kundenerlebnis, Design und Personal.",
+     "besser": "The paper reports particularly high shares for customer experience, design, and human resources."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Unter den übrigen berufsbezogenen Nachrichten",
+     "besser": "Among the remaining work-related messages"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "der Anteil berufsfremder Aufgaben in kleineren Organisationen höher",
+     "besser": "the proportion of tasks outside users’ professions is higher in smaller organizations"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Designende übernehmen vergleichsweise viele Aufgaben aus anderen Bereichen",
+     "besser": "Designers take on a comparatively large number of tasks from other fields."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "berufsbezogenen ChatGPT-Nachrichten",
+     "besser": "work-related ChatGPT messages"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "nicht allgemeinen, berufsbezogenen ChatGPT-Nachrichten",
+     "besser": "work-related ChatGPT messages that concern non-general tasks"
+    }
+   ]
+  }
+ ],
+ "q": "Q004896",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:51:33"
+}

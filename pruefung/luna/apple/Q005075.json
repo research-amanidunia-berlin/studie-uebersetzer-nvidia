@@ -1,0 +1,134 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Seitentexten",
+     "besser": "page text"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "zwischenspeicherte",
+     "besser": "cached"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "den Verlauf ebenfalls zwischenspeichern",
+     "besser": "to cache the history as well"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "aus einem öffentlichen Demokatalog für 32 Bücher jeweils sechs Angaben sammeln",
+     "besser": "collect six pieces of information from a public demo catalog containing 32 books"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "beim Kürzen jeweils den neuesten",
+     "besser": "retained the latest screenshot each time screenshots were trimmed"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Asanas CTO",
+     "besser": "Asana’s CTO"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "history limit"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Zwischenspeicherung",
+     "besser": "caching"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "history limit"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "um das 76-Fache",
+     "besser": "by a factor of 76"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "GPT‑6 Astra",
+     "besser": "GPT-6 Astra"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Seitentexten",
+     "besser": "page text"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "history limit"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "GPT‑6.1 Sol",
+     "besser": "GPT-6.1 Sol"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "history limit"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Ausgangswerte",
+     "besser": "baseline values"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "um das 76-Fache",
+     "besser": "by a factor of 76"
+    }
+   ]
+  }
+ ],
+ "q": "Q005075",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:53:35"
+}

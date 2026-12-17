@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The article"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "bereitgestellt werden soll",
+     "besser": "is intended to make ... available"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Absätze zu den Spielfähigkeiten, den Schnittstellen, den Lernaufgaben, den erhofften Wirkungen und dem ausdrücklichen Vorbehalt zu professionellen Spielenden fehlen vollständig.",
+     "besser": "Ergänze die fehlenden Absätze, etwa beginnend mit: “StarCraft II is particularly interesting for research because it combines several demanding abilities.” Übersetze anschließend auch die geplante API, die Lernaufgaben und den Hinweis, dass KI noch weit davon entfernt ist, professionelle StarCraft II players herauszufordern."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The article"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "bereitstellen wollen",
+     "besser": "plan to make ... available"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "ihre Aktionsrate solle menschliche Geschicklichkeit berücksichtigen",
+     "besser": "their action rate should be limited to a level that reflects human dexterity"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Lernaufgaben mit steigendem Schwierigkeitsgrad",
+     "besser": "learning tasks of increasing difficulty"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001866",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:19:21"
+}

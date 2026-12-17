@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Medium-Beitrag",
+     "besser": "The Medium post"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verwaltungserfahrung",
+     "besser": "administrative experience"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "mit teils hohen Verdienstangaben",
+     "besser": "includes some high earnings figures"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Diese Angaben bleiben unbelegt",
+     "besser": "These figures remain unsupported"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Verwaltungserfahrung",
+     "besser": "administrative experience"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "nicht belegten Verdienstangaben",
+     "besser": "unsupported earnings claims"
+    }
+   ]
+  }
+ ],
+ "q": "Q010970",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:25:15"
+}

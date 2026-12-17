@@ -1,0 +1,77 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "laut Bericht an eine Resolution der UN-Generalversammlung von März 2024 angelehnt",
+     "besser": "based, according to the report, on a March 2024 UN General Assembly resolution"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "freiwillige Ansätze gegenüber verbindlichen Berichtspflichten beweglicher",
+     "besser": "voluntary approaches could respond more flexibly to technological change than mandatory reporting requirements"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "international anschlussfähige Transparenz",
+     "besser": "transparency that is compatible with international approaches"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "drohten zugleich unterschiedliche Anforderungen und Abstimmungslücken",
+     "besser": "there was also a risk of differing requirements and gaps in coordination"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "um neue Themen wie agentische KI und Modellsicherheit zu ergänzen",
+     "besser": "to incorporate new topics such as agentic AI and model safety"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "belegt werden vor allem Start, Aufbau und erste Beteiligung",
+     "besser": "the evidence mainly concerns the launch, design, and initial participation"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q002204",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:50:43"
+}

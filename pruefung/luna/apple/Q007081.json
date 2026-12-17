@@ -1,0 +1,87 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "beschreibt die Expansion als Teil des internationalen Ausbaus",
+     "besser": "describes the expansion as part of its international growth"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Japans besondere Bedürfnisse",
+     "besser": "Japan's specific needs"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Präsidentschaft von OpenAI Japan",
+     "besser": "the role of president of OpenAI Japan"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Außenbeziehungen, Markteinführung",
+     "besser": "external relations, product launches"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "ein Netzwerk zum Austausch bewährter Einsatzpraktiken",
+     "besser": "a network for sharing best practices"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Stadt habe ChatGPT im vergangenen Jahr schrittweise fast allen Beschäftigten zugänglich gemacht",
+     "besser": "The city reportedly made ChatGPT available to almost all employees gradually over the past year"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Ein Netzwerk aus 21 Kommunen tausche Anwendungserfahrungen aus.",
+     "besser": "A network of 21 municipalities is sharing experiences with AI applications."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "werden im Bericht nicht unabhängig überprüft oder methodisch näher erläutert",
+     "besser": "are not independently verified or explained in further methodological detail in the report"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q007081",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:54:44"
+}

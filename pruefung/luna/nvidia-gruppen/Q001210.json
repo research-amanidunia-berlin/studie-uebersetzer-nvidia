@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "„Fish Food“, eine von OpenAI so bezeichnete Aktivität",
+     "besser": "“Fish Food,” an activity that OpenAI called “Fish Food”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Ihre Aufrufzahlen hätten stark variiert",
+     "besser": "with their view counts varying widely"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Reichweitenunterschiede",
+     "besser": "differences in reach"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "ein mutmaßlich bereits eingesetztes Team zur Wahlbeeinflussung",
+     "besser": "a team allegedly already deployed to influence elections"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Die geschilderten Anfragen zu möglichen Einflusskampagnen belegen laut Bericht keine Umsetzung vor Ort",
+     "besser": "According to the report, the described inquiries about potential influence campaigns do not establish that anything was implemented on the ground"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "im oberen Bereich der Kategorie 3",
+     "besser": "in the upper range of Category 3"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001210",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:48:33"
+}

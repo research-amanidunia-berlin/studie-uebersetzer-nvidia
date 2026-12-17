@@ -1,0 +1,92 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Abschnitte ab „Als Grundlage verweisen die Autorinnen und Autoren auf Perceiver-Modelle“ fehlen in der englischen Fassung vollständig.",
+     "besser": "Als Grundlage verweisen die Autorinnen und Autoren auf Perceiver-Modelle, die Eingaben per Cross-Attention in einen latenten Raum abbilden. Dadurch wird der Rechenaufwand weitgehend von Eingabelänge und Zahl der Modellschichten entkoppelt. Für autoregressive Aufgaben ordnet Perceiver AR latente Zustände den letzten Eingabeelementen zu und maskiert die Eingabe so, dass jeder Zustand nur frühere Elemente sieht. Anschließend verarbeiten mehrere Self-Attention-Schichten die latenten Zustände, um Ziel-Elemente vorherzusagen."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Angaben zu Eingaben bis zu 50-mal länger als bei Standard-Transformern, zur breiten Einsetzbarkeit, zum TPUv3-Diagramm und zu Kontextlängen bis 65.536 fehlen.",
+     "besser": "Laut Beitrag kann die Architektur Eingaben verarbeiten, die bis zu 50-mal länger sind als bei Standard-Transformern, und lässt sich ähnlich breit einsetzen. Ein Diagramm vergleicht Trainingsgeschwindigkeit und Kontextlänge auf TPUv3; die Bildbeschreibung nennt für Perceiver AR Kontextlängen bis 65.536."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Vergleich des 60-schichtigen Perceiver AR mit dem 42-schichtigen Transformer-XL bei Kontextlänge 8.192 sowie der geringere Echtzeitbedarf fehlen.",
+     "besser": "Die Autorinnen und Autoren berichten, ein 60-schichtiges Perceiver AR mit Kontextlänge 8.192 habe bei einer Aufgabe zur Generierung buchlanger Texte ein 42-schichtiges Transformer-XL übertroffen und dabei weniger Echtzeit benötigt."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Ergebnisse zu ImageNet 64×64, PG-19 und MAESTRO, die Beobachtungen zum anpassbaren Rechenaufwand und zu längeren Kontexten sowie die Aussage zur Generierungsreihenfolge und das Musikbeispiel fehlen.",
+     "besser": "Für die Benchmarks ImageNet 64×64, PG-19 und MAESTRO beansprucht der Beitrag Ergebnisse auf dem damaligen Stand der Technik. Die Autorinnen und Autoren berichten außerdem, dass sich der Rechenaufwand bei der Auswertung anpassen lasse, längere Kontexte die Leistung auch bei vergleichbarem Rechenbudget verbessern könnten und die Qualität weniger von der Reihenfolge der generierten Elemente abhänge. Letzteres könne Anwendungen auf Bilddaten erleichtern, deren Struktur nicht ausschließlich links nach rechts verläuft. Ein Musikbeispiel soll zeigen, dass aus einem Klavierdatensatz erzeugte Stücke melodisch, harmonisch und rhythmisch zusammenhängend sein können."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Hinweis auf fehlende detaillierte Messwerte für sämtliche Benchmarks, vollständige Versuchsbedingungen und unabhängige Replikation sowie die Einordnung der Leistungs- und Qualitätsaussagen als berichtete Ergebnisse und Einschätzungen der Autorinnen und Autoren fehlt.",
+     "besser": "Der Text ist ein Forschungsblogbeitrag und fasst die Ergebnisse der Autorinnen und Autoren zusammen. Er nennt keine detaillierten Messwerte für sämtliche Benchmarks, keine vollständigen Versuchsbedingungen und keine unabhängige Replikation. Die Aussagen zu Leistungsfähigkeit und Qualität sind daher als berichtete Ergebnisse und Einschätzungen der Autorinnen und Autoren zu verstehen, nicht als hier unabhängig belegte Schlussfolgerungen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "„Während der Rechenaufwand herkömmlicher Transformer laut den Autorinnen und Autoren mit der Eingabelänge steigt“",
+     "besser": "“While, according to the authors, the computational cost of traditional transformers increases with input length”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "„bei Kontextlänge 8.192“ und „dabei weniger Echtzeit benötigt“",
+     "besser": "“a 60-layer model with a context length of 8,192 outperformed a 42-layer Transformer-XL on book-length text generation while requiring less real time”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Ein Klaviermusikbeispiel soll die melodische, harmonische und rhythmische Kohärenz zeigen.“",
+     "besser": "“A piano music example is meant to demonstrate melodic, harmonic, and rhythmic coherence.”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "„keine vollständigen Versuchsbedingungen“ und „Seine Leistungsangaben sind daher als Aussagen der Forschenden einzuordnen.“",
+     "besser": "“The post provides no comprehensive benchmark measurements, full experimental conditions, or independent replication. Its performance claims should therefore be understood as statements by the researchers.”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q003681",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:20:34"
+}

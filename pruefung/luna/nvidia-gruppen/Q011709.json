@@ -1,0 +1,62 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Die Migration wird ... als bereits vorhandene Grundlage vorausgesetzt.",
+     "besser": "The guide omits the migration and assumes it is already in place."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "übernimmt er die Werte aus der Anfrage in den gefundenen Datensatz",
+     "besser": "it applies the values from the request to the found record"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "per PUT",
+     "besser": "using PUT"
+    }
+   ]
+  }
+ ],
+ "q": "Q011709",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:56:12"
+}

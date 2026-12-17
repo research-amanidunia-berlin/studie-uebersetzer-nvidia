@@ -1,0 +1,89 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Systeme mit engen zeitlichen Abhängigkeiten",
+     "besser": "systems with tight timing constraints"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Titel zu anderen OpenAI-Motiven",
+     "besser": "titles of other OpenAI imagery"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "möglicherweise länger im Rückstand geblieben",
+     "besser": "might have remained in the backlog longer"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Nextdoor Codex für die eigenständige Umsetzung ... einsetzt",
+     "besser": "Nextdoor uses Codex to independently implement ..."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "wie Nextdoors Kernplattformteam Codex ... nutzt",
+     "besser": "how Nextdoor's core platform team uses Codex"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Funktionen plattformübergreifend eigenständiger verantworten",
+     "besser": "take more independent ownership of features across platforms"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Ausdauer des Systems",
+     "besser": "the system's persistence"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Nextdoor schreibt Codex schnellere, eigenständigere Produktentwicklung und technische Fehlersuche zu",
+     "besser": "Nextdoor attributes faster, more independent product development and technical troubleshooting to Codex."
+    }
+   ]
+  }
+ ],
+ "q": "Q004504",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:52:19"
+}

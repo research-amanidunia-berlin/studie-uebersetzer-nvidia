@@ -1,0 +1,109 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Beiträge zu Googles Bard und OpenAIs GPT‑4",
+     "besser": "stories about Google’s Bard and OpenAI’s GPT-4"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Besonders hebt Lamb Doug Shapiros Beitrag hervor.",
+     "besser": "Lamb particularly highlights Doug Shapiro’s article."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Beitrag",
+     "besser": "article"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Anschließend bittet er Leserinnen und Leser",
+     "besser": "Then, he asks readers"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eigene Medium-Geschichten",
+     "besser": "their own Medium stories"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine vollständige Wiedergabe der empfohlenen Beiträge",
+     "besser": "a full account of the recommended articles"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "keine eigene Untersuchung",
+     "besser": "an investigation of its own"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "belegt die vorgestellten Aussagen nicht unabhängig",
+     "besser": "does not independently substantiate the claims presented"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Beiträge zu großen Fragen",
+     "besser": "stories addressing big questions"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Scott Lamb fragt, wo Menschen online Antworten auf große Fragen finden",
+     "besser": "Scott Lamb asks where people can find answers to big questions online"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Medium Staff bittet die Leserschaft",
+     "besser": "Medium Staff asks readers"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Medium-Leseempfehlung",
+     "besser": "Medium reading recommendation"
+    }
+   ]
+  }
+ ],
+ "q": "Q011876",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:42:40"
+}

@@ -1,0 +1,87 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Zielkonflikt",
+     "besser": "trade-off"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Prüfung",
+     "besser": "review"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "längere Prüfungen",
+     "besser": "longer reviews"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "KI-Ausgaben",
+     "besser": "AI outputs"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "eher unsicheren Code schrieben",
+     "besser": "tended to write insecure code"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "durchschnittlich nur 28 Prozent des erzeugten Codes auf KI",
+     "besser": "AI accounted for only an average of 28 percent of the generated code"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Projektabsicht",
+     "besser": "project intent"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "trotz plausibler Form",
+     "besser": "despite looking plausible"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q009848",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:55:33"
+}

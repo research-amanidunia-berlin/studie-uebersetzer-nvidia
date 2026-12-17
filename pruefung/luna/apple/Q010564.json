@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "er berichtet keine ausgeführte Bereitstellung",
+     "besser": "it does not report a deployment that was actually carried out"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "mit automatischer Übernahme",
+     "besser": "with automatic application"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "schließt Nullwerte aus",
+     "besser": "excludes null values"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Für mehrere Sheets nennt der Beitrag",
+     "besser": "For multiple sheets, the article mentions"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "eine knappe Variante für alle Sheets",
+     "besser": "a concise version for all sheets"
+    }
+   ]
+  }
+ ],
+ "q": "Q010564",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:55:53"
+}

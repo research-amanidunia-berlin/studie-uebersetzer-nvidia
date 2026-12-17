@@ -1,0 +1,57 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab „Erklärbarkeit wird als Fähigkeit beschrieben …“ bis zum Ende: Erläuterungen zu Erklärbarkeit und Zielgruppen, dem Zielkonflikt zwischen Leistung und Interpretierbarkeit, empfohlenen Modell- und Erklärungsverfahren einschließlich SHAP und LIME, Grenzen und Erklärbarkeit bei LLMs sowie der abschließenden Forderung nach Erklärbarkeit als Gestaltungsprinzip.",
+     "besser": "Explainability is described as making an AI model’s workings understandable to people. Explanations should be tailored to their audiences, and there may be a trade-off between model performance and interpretability. The report recommends inherently interpretable models where possible and post-hoc methods for more complex models; SHAP and LIME are cited as local explanation methods. It also notes limits including the lack of evaluation standards, difficulty explaining unstructured data, computational demands, and explanations that are not understandable or actionable. For LLMs, size, complexity, nonlinear behavior, and sensitivity to input make it difficult to attribute responses to causes; experimental methods have limited explanatory power and need further research. The report calls for explainability as a guiding principle for research, regulation, and institutions, while acknowledging that complete transparency may never be possible."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab „Der Text beschreibt einen möglichen Zielkonflikt …“ bis zum Ende: Zielkonflikt zwischen Modellleistung und Interpretierbarkeit, Empfehlungen zu transparenten und nachträglich erklärten Modellen, besondere Schwierigkeiten bei Sprachmodellen, weitere Grenzen sowie die Forderung, Erklärbarkeit trotz möglicher Unerreichbarkeit vollständiger Transparenz zu verankern.",
+     "besser": "The text describes a possible trade-off between high model performance and interpretability. Where practical, it recommends transparent models such as decision trees or linear methods. Post-hoc methods can explain individual predictions or general behavior, but language models are especially difficult to explain reliably because of their complex structures, sensitivity to inputs, and the context-rich nature of text. Other limitations include the lack of evaluation standards, difficulties with text and image data, high computational costs, and explanations that may be incomprehensible to their audience. The report nevertheless calls for explainability to be embedded in AI development, regulation, and deployment, even if complete transparency may be unattainable."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q002732",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:19:55"
+}

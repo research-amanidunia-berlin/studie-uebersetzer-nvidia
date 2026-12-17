@@ -1,0 +1,74 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die aufgeführten Zwecke und Eigenschaften sind Angaben des Website-Hinweises und werden hier nicht unabhängig überprüft.",
+     "besser": "The listed purposes and characteristics are statements from the website notice and are not independently verified here."
+    }
+   ]
+  }
+ ],
+ "q": "Q001254",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:18:53"
+}

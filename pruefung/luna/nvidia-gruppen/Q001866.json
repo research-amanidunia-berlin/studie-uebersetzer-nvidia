@@ -1,0 +1,127 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Umgebung sollte im folgenden Jahr zugänglich werden.",
+     "besser": "the environment was intended to become available the following year"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Ankündigung erfolgte laut Bericht auf der BlizzCon 2016.",
+     "besser": "According to the report, the announcement was made at BlizzCon 2016."
+    },
+    {
+     "art": "fakt",
+     "deutsch": "niedrig aufgelöste RGB-Daten von Karte und Minikarte",
+     "besser": "low-resolution RGB data from the map and mini-map"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Lernaufgaben mit steigendem Schwierigkeitsgrad den Einstieg und den Vergleich von Algorithmen unterstützen",
+     "besser": "learning tasks of increasing difficulty should help researchers get started and compare algorithms"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Ihre Aktionsrate solle auf menschliche Geschicklichkeit begrenzt werden",
+     "besser": "Their action rate should be limited to human dexterity"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag führt weiter aus",
+     "besser": "The post goes on to say"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "mit einer gegnerischen Partei",
+     "besser": "against an opponent"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "eine bildbasierte Schnittstelle",
+     "besser": "an image-based interface"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Lebenspunkte",
+     "besser": "hit points"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Lernverfahren entwickeln sich darin schnell und lassen sich anhand von Spielständen bewerten.",
+     "besser": "learning methods can progress quickly in games and be evaluated using game states"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Spiele als schnell auswertbare Testfelder für Lernverfahren",
+     "besser": "games as testbeds where learning methods can develop quickly and be evaluated using game states"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "ihre Aktionsrate solle menschliche Geschicklichkeit berücksichtigen",
+     "besser": "their action rate should be limited to human dexterity"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "bildbasierte Schnittstelle",
+     "besser": "image-based interface"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "the post"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Der Beitrag belegt diese erhofften Wirkungen jedoch nicht; er beschreibt Pläne und Funktionen.",
+     "besser": "However, the post does not establish these hoped-for effects; it describes plans and features."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "professionelle Spieler",
+     "besser": "professional StarCraft II players"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001866",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:49:10"
+}

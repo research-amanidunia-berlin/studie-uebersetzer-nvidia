@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "SF Symbols",
+     "besser": "SF Symbols"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "iOS-Home-Screen-Schnellaktionen",
+     "besser": "iOS Home Screen Quick Actions"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "SF-Symbolsammlung",
+     "besser": "SF Symbols collection"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Im ersten Fall kommt die Aktion über `connectionOptions`.",
+     "besser": "In the first case, the action is received via `connectionOptions`."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Symbolansicht öffnet",
+     "besser": "opens an SF Symbol view"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q010579",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:41:05"
+}

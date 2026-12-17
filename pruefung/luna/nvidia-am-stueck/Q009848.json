@@ -1,0 +1,57 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Absätze 2 bis 4: Grenzen der KI, die genannten Umfragewerte und Einschränkungen ihrer Aussagekraft, langfristige Kosten und Sicherheitsbedenken sowie Schlussfolgerung und Empfehlungen des Autors.",
+     "besser": "Die fehlenden Absätze vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der gesamte zweite Absatz: Warnung vor fehlendem Verständnis von Projektabsicht und Architektur, mögliche Fehler, ineffiziente Lösungen, unpassende Abhängigkeiten und Sicherheitsprobleme, die 61 Prozent Überarbeitung, mögliche Folgen, Quellenbasis und Empfehlungen einschließlich Weiterbildung und Mentoring sowie die Verantwortung der Entwickler.",
+     "besser": "Den zweiten Absatz vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q009848",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:24:19"
+}

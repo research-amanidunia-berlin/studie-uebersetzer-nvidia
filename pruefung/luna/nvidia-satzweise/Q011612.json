@@ -1,0 +1,92 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "auf den Stand vom 11. November 2023 bezogen",
+     "besser": "based on the status as of November 11, 2023"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Ein Beispiel verschiebt den Bildinhalt um zehn Punkte nach links. Dabei behandelt der Bericht auch abgeschnittene Bereiche und zeigt als mögliche Abhilfe zusätzliches Padding …",
+     "besser": "One example shifts the image content ten points to the left. The report also discusses clipped regions and shows additional padding … as possible remedies."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Funktion läuft laut Darstellung pixelweise",
+     "besser": "According to the report, the function runs pixel by pixel."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Ziehposition",
+     "besser": "a drag position"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "übertragene Page-Curl- und Vorhang-Effekte",
+     "besser": "ported page-curl and curtain effects"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "SwiftUIs 2023 eingeführte Metal-Shader",
+     "besser": "SwiftUI’s Metal shaders, introduced in 2023"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "das Abtasten der Ebene an anderen Positionen",
+     "besser": "sampling the layer at different positions"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "ShaderToy hat den Ursprung unten links, SwiftUI oben links.",
+     "besser": "ShaderToy’s origin is at the bottom left, while SwiftUI’s is at the top left."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Ziehpositionsargumente",
+     "besser": "drag-position arguments"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011612",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:41:55"
+}

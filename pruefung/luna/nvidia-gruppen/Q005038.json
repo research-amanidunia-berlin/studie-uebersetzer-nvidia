@@ -1,0 +1,88 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Anthropic kündigt an, dass Zoom Claude in kundenorientierte KI-Produkte integrieren will",
+     "besser": "Anthropic announced that Zoom plans to integrate Claude into customer-oriented AI products."
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Claude",
+     "besser": "Claude"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Dort soll Claude laut Anthropic das Erlebnis der Endnutzer verbessern",
+     "besser": "where, according to Anthropic, Claude is intended to enhance the end-user experience."
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Constitutional AI",
+     "besser": "Constitutional AI"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Zoom verfolge laut Anthropic einen föderierten Ansatz",
+     "besser": "According to Anthropic, Zoom is pursuing a federated approach."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Beide Unternehmen teilten nach Darstellung Anthropics die Vorstellung",
+     "besser": "According to Anthropic, both companies shared the vision."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheit",
+     "besser": "security"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Beide Unternehmen teilten … die Vorstellung, kundenorientierte KI-Produkte … zu entwickeln",
+     "besser": "Both companies shared a vision of developing customer-centric AI products."
+    }
+   ]
+  }
+ ],
+ "q": "Q005038",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:51:42"
+}

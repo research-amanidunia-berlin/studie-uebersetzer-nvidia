@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Die Verfassenden argumentieren / die Verfassenden nennen",
+     "besser": "The authors argue / the authors cite"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "löst Aufgaben möglichst leistungsfähig",
+     "besser": "solves tasks as effectively as possible"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "wie sich die vorgeschlagenen Ansätze praktisch bewähren",
+     "besser": "how the proposed approaches fare in practice"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Die Verfassenden argumentieren",
+     "besser": "The authors argue"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "durch den Einsatz die eigenen Bedingungen verändern kann",
+     "besser": "can change the conditions on which it depends through its deployment"
+    }
+   ]
+  }
+ ],
+ "q": "Q004531",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:52:33"
+}

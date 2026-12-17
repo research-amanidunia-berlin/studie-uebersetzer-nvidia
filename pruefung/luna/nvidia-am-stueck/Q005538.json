@@ -1,0 +1,67 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der bereitgestellte Bericht ist ein Auszug: Er enthält den Abstract einer arXiv-Arbeit",
+     "besser": "The report provided is an excerpt: it contains the abstract of an arXiv paper"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Verfahren des aktiven Lernens sollen effizienter sein",
+     "besser": "Active learning methods are intended to be more efficient"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Die Autoren führen an, dass gleichmäßiges Ziehen ... zu langsam sein könne",
+     "besser": "They argue that even sampling ... could be too slow"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Laut Abstract erreichten die so trainierten Modelle dieselbe Leistung ... mit 46 beziehungsweise 51 Prozent weniger Trainingsschritten ... Die Autoren berichten außerdem von bis zu 25 Prozent weniger Gesamtberechnung. Sie erklären, die Priorisierung ergänze neuere Datenkuratierung und Lernziele und führe bei mehreren multimodalen Transferaufgaben zu einem neuen Spitzenstand. Der Auszug beschreibt weder die Berechnung der Lernbarkeitswerte noch Versuchsanordnung und Vergleichsmaßstäbe im Detail. Die genannten Ergebnisse und Einsparungen sind daher hier nur als Angaben der Autoren wiedergegeben.",
+     "besser": "Translate the two omitted paragraphs, including the reported results, the authors’ claims about transfer tasks, and the limitations of the excerpt."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005538",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:22:55"
+}

@@ -1,0 +1,89 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheitsforschung",
+     "besser": "AI safety research"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "in Bereichen mit hohen Folgen",
+     "besser": "in high-stakes areas"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Auszug enthält außerdem die Beschreibung der drei Forschungsbereiche, der CSET Map of Science und der Methodik, die Einordnung der drei Bereiche, den Hinweis, dass die Auswahl nicht vollständig ist, und die Feststellung, dass konkrete Ergebnisse im Auszug fehlen.",
+     "besser": "Die ausgelassenen Aussagen ebenfalls übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Auszug",
+     "besser": "The excerpt"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "im bereitgestellten Auszug",
+     "besser": "in the provided excerpt"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Robustheitsforschung zu gezielten Angriffen",
+     "besser": "robustness research on targeted attacks"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die CSET Map of Science gruppiert Arbeiten anhand von Zitierbeziehungen zu Forschungsclustern; die Untersuchung sollte Wachstum, Länderaktivität und einflussreiche Arbeiten betrachten. Außerdem werden die drei Sicherheitsbeiträge der Bereiche näher beschrieben, die Auswahl als unvollständig bezeichnet und fehlende konkrete Resultate festgehalten.",
+     "besser": "Die ausgelassenen Aussagen ebenfalls übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheitsforschung",
+     "besser": "AI safety research"
+    }
+   ]
+  }
+ ],
+ "q": "Q005201",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:22:33"
+}

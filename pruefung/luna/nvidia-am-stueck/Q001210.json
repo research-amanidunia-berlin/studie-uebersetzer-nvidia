@@ -1,0 +1,63 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab „Im Mittelpunkt stand demnach die Erstellung von Material für soziale Medien“ fehlen alle weiteren Absätze: die mehrsprachigen Inhalte und Sora-Videos, die Tweet-Auswertung samt Aufrufzahlen, die Anfragen zu Einflusskampagnen und deren Einschränkungen, REST Media, die beschriebenen politischen Inhalte, Reichweite und Einordnung auf der Breakout Scale sowie die Einschränkungen zu Veröffentlichung und nicht von OpenAI-Modellen erzeugten Inhalten.",
+     "besser": "Die fehlenden Absätze vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "„belegen laut Bericht keine Umsetzung vor Ort“",
+     "besser": "“according to the report, do not establish that the campaigns were implemented on the ground”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "„dass die Reichweite eher mit der jeweiligen Followerzahl als mit der KI-Erstellung zusammenhing“",
+     "besser": "“that reach was more closely related to each account’s follower count than to AI generation”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001210",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:18:30"
+}

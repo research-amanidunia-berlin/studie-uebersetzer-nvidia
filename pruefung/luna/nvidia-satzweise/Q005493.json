@@ -1,0 +1,118 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "GPT‑4.5 liegt etwa bei GPQA, AIME ’24, MMMLU, MMMU und SWE‑Bench Verified über GPT‑4o",
+     "besser": "GPT-4.5 scores above GPT-4o on GPQA, AIME ’24, MMMLU, MMMU, and SWE-Bench Verified."
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "die Tabelle",
+     "besser": "the table"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "gezieltes Schlussfolgern",
+     "besser": "targeted reasoning"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Beispiele im Bericht stellen eine kurze, einfühlsame Antwort einer ausführlicheren Ratschlagsliste gegenüber.",
+     "besser": "The report contrasts a brief, empathetic response with a more extensive list of recommendations."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Aufsichtstechniken",
+     "besser": "oversight techniques"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Systemkarte",
+     "besser": "system card"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "OpenAI stellte den längerfristigen API-Betrieb zur Prüfung",
+     "besser": "OpenAI said it was evaluating whether to continue API availability in the longer term."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Rückmeldungen zum besonderen Nutzen",
+     "besser": "feedback on where it is especially useful."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "unabhängige Prüfung",
+     "besser": "independent assessment."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Interne Benchmarks fallen teils besser als bei GPT‑4o, teils schlechter als bei o3-mini (high) aus",
+     "besser": "Internal benchmarks show results that are sometimes better than GPT-4o’s and sometimes worse than o3-mini (high)’s."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "bei GPQA, AIME ’24 und SWE‑Bench Verified unter o3-mini (high)",
+     "besser": "below o3-mini (high) on GPQA, AIME ’24, and SWE-Bench Verified."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Behauptungen zu weniger Halluzinationen und besserer Zusammenarbeit stützt der Beitrag auf frühe Tests und eigene Bewertungen.",
+     "besser": "The report bases its claims of fewer hallucinations and better collaboration on early tests and its own evaluations."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "Safety evaluations"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Zum damaligen Start war das Modell in ChatGPT und als API-Vorschau für bestimmte Nutzergruppen vorgesehen.",
+     "besser": "At launch, the model was slated to be available in ChatGPT and as an API preview for certain user groups."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005493",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:38:52"
+}

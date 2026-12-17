@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "gerechter Zugang zu Repräsentation durch Daten",
+     "besser": "equitable access to representation through data"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Seine Aussagen beschreiben Ziele und eine Einordnung der Forschung",
+     "besser": "The statements describe goals and the scope of the research"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Vorteilen aus Datennutzung",
+     "besser": "benefits from data use"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Datengerechtigkeit weiter zu fassen",
+     "besser": "broadening the scope of data justice"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "technische Schadensbegrenzung",
+     "besser": "technical harm mitigation"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Datenvorteilen",
+     "besser": "benefits from data use"
+    }
+   ]
+  }
+ ],
+ "q": "Q004180",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:50:30"
+}

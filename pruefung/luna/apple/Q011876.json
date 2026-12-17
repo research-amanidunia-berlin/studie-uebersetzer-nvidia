@@ -1,0 +1,84 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "eigene Medium-Geschichten",
+     "besser": "their own Medium stories"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "wo er zuletzt häufig passende Geschichten entdeckt habe",
+     "besser": "where he has recently often found relevant stories"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Die Ausschnitte geben jeweils einen thematischen Eindruck",
+     "besser": "Each excerpt gives a sense of the topic"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Kriegserinnerung",
+     "besser": "memories of war"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "kulturelle Zwischenwelten",
+     "besser": "worlds between cultures"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Medium-Leseempfehlung",
+     "besser": "Medium reading recommendation"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Beiträge zu großen Fragen",
+     "besser": "stories about big questions"
+    }
+   ]
+  }
+ ],
+ "q": "Q011876",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:57:18"
+}

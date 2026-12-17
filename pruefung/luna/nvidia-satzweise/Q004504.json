@@ -1,0 +1,103 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Systeme mit engen zeitlichen Abhängigkeiten",
+     "besser": "systems with tight timing constraints"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "einen Untersuchungsrahmen",
+     "besser": "a framework for investigation"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Auch den schnellen Rückmeldungen im Fast Mode mit GPT‑5.5 stellt er einen positiven Eindruck gegenüber.",
+     "besser": "He also speaks positively of the fast feedback in Fast Mode with GPT-5.5."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Erfahrungen und Bewertungen von Nextdoors Engineering-Leiter",
+     "besser": "experiences and assessments of Nextdoor’s engineering lead"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Nextdoors Engineering-Leiter",
+     "besser": "Nextdoor’s engineering lead"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "möglicherweise länger im Rückstand geblieben",
+     "besser": "might have remained further behind"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Als Beispiel nennt sie",
+     "besser": "As an example, the case study mentions"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "ein gewünschtes Ergebnis vorzugeben und mit dem Agenten umzusetzen",
+     "besser": "specifying a desired outcome and working with the agent to implement it"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Nextdoors Engineering-Leiter",
+     "besser": "Nextdoor’s engineering lead"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Ausdauer des Systems",
+     "besser": "the system’s persistence"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "keine unabhängigen Kennzahlen",
+     "besser": "no independent metrics"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q004504",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:36:48"
+}

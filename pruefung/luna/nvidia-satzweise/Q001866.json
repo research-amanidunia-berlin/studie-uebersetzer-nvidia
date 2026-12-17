@@ -1,0 +1,104 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "bereitgestellt werden soll",
+     "besser": "is planned to make ... available"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "handeln gleichzeitig mit einer gegnerischen Partei",
+     "besser": "simultaneously act against an opposing faction"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag führt weiter aus",
+     "besser": "The post/report goes on to state"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "den Einstieg und den Vergleich von Algorithmen unterstützen",
+     "besser": "support getting started and comparing algorithms"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Das sind Erwartungen des Beitrags",
+     "besser": "These are expectations expressed in the post/report"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "keine dort nachgewiesenen Ergebnisse",
+     "besser": "not results demonstrated in the report"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "deren Nutzen erhofft",
+     "besser": "whose potential benefits are hoped for"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "ihre Aktionsrate solle menschliche Geschicklichkeit berücksichtigen",
+     "besser": "their action rate should be capped at a level reflecting human skill"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine bildbasierte Schnittstelle",
+     "besser": "an image-based interface"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Beitrag ... Er hält außerdem fest",
+     "besser": "The post/report ... It also notes"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "deren Nutzen erhofft",
+     "besser": "whose potential benefits are hoped for"
+    }
+   ]
+  }
+ ],
+ "q": "Q001866",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:35:13"
+}

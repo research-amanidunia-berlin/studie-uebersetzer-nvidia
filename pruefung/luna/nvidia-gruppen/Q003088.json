@@ -1,0 +1,117 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Öffnen von Taschenverschlüssen",
+     "besser": "opening bag fasteners"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "ein Modell, das direkt auf Robotern laufen soll",
+     "besser": "a model intended to run directly on robots"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "unter dem größeren Gemini Robotics-Modell, aber über dem zuvor besten verglichenen On-Device-Modell",
+     "besser": "the ranking is conveyed correctly here"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "In einem Benchmark ... über neun Aufgaben",
+     "besser": "In a benchmark ... across nine tasks"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "als leistungsfähiger als diese On-Device-Alternative dargestellt",
+     "besser": "shown to be more capable ... than this on-device alternative"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "im Beitrag",
+     "besser": "in the report"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Dort soll es ... ausführen können",
+     "besser": "There, it is said to be able to ..."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "semantische und physische Sicherheit gemeinsam zu berücksichtigen",
+     "besser": "Google says it considers semantic and physical safety together"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "umfassenden Sicherheitsnachweis",
+     "besser": "comprehensive security assurance"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "unter dem größeren Gemini Robotics, aber über der zuvor besten verglichenen On-Device-Alternative",
+     "besser": "performs below the larger Gemini Robotics ... but above the best previously compared on-device alternative"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Google beschreibt Sicherheitsprüfungen",
+     "besser": "Google describes semantic safety checks"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Google beschreibt Sicherheitsprüfungen",
+     "besser": "safety checks"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "auf Franka FR3 ... übertragen worden",
+     "besser": "adapted for Franka FR3"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "umfassender Sicherheitsnachweis",
+     "besser": "comprehensive security assurance"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q003088",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:49:59"
+}

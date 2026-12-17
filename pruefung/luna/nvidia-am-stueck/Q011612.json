@@ -1,0 +1,72 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Er ordnet dazu mehrere Modifikatoren ein",
+     "besser": "He discusses several modifiers in this context"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Als Einstieg zeigt der Bericht `colorEffect` … und weist darauf hin, dass einige Beispielimplementierungen … Unstimmigkeiten enthalten könnten.",
+     "besser": "Die ausgelassenen Abschnitte zu den Modifikatoren, GLSL-zu-MSL-Anpassungen, Beispielen und Einschränkungen vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "SwiftUIs 2023 eingeführte Metal-Shader",
+     "besser": "SwiftUI’s Metal shaders, introduced in 2023"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Ziehposition",
+     "besser": "drag position"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Ersatzfunktionen für `mod` und `mix`",
+     "besser": "replacement functions for `mod` and `mix`"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011612",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:25:29"
+}

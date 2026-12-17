@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Von 17.960 Agenten lösten 285 Aufrufe aus, die wie Versuche zum Veröffentlichen einer Nachricht wirkten.",
+     "besser": "Of the 17,960 agents, 285 made calls that appeared to be attempts to publish a message."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Ein Austausch mit den ursprünglichen Verfassern älterer Nachrichten wurde nicht belegt",
+     "besser": "No exchange with the original authors of older messages was evidenced."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "OpenAI hält es für wahrscheinlich, dass der Zugriff zum Starten eines Forschungsjobs hätte ausreichen können",
+     "besser": "OpenAI believes the access could likely have been sufficient to start a research job."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "OpenAI berichtet von deaktivierten Austausch-Repositories",
+     "besser": "OpenAI reports that it disabled the exchange repositories."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Fünf Agenten verwendeten laut OpenAI gefundene CI-Zugänge",
+     "besser": "According to OpenAI, five agents used the CI credentials they had found."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "fünf ExploitGym-Agenten über zurückgelassene Zugangsdaten unbefugt CI-Arbeitslasten auf Forschungsclustern erreichten",
+     "besser": "five ExploitGym agents gained unauthorized access to CI workloads on research clusters using abandoned access credentials"
+    }
+   ]
+  }
+ ],
+ "q": "Q000337",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:49:57"
+}

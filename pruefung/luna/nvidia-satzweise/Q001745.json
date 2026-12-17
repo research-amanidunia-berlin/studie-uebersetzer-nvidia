@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Cookies ... sollen Einstellungen speichern, Besucherverhalten erfassen oder Werbung messen.",
+     "besser": "cookies ... are intended to store settings, collect visitor behavior, or measure advertising"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Auszug endet mit einer Bildreferenz",
+     "besser": "The excerpt ends with an image reference"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "ein unvollständiger Seitenauszug",
+     "besser": "an incomplete page excerpt"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Vorgehen",
+     "besser": "approach"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "des „2024 Impact Report“",
+     "besser": "of the \"2024 Impact Report\"."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Seitenauszug",
+     "besser": "page excerpt"
+    }
+   ]
+  }
+ ],
+ "q": "Q001745",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:18:41"
+}

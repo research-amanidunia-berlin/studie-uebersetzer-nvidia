@@ -1,0 +1,93 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sprecherarbeit",
+     "besser": "voiceover work"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verwaltungserfahrung",
+     "besser": "administrative experience"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Für Sprecherarbeit werden ein gutes Mikrofon und eine ruhige Umgebung … genannt.",
+     "besser": "For voiceover work, the article mentions a good microphone and a quiet environment."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Als Grenzen der Darstellung nennt der Text keine Quellen, Datenerhebung oder Berechnung für die Verdienstspannen.",
+     "besser": "The text’s limitations include the lack of sources, data collection, or calculations for the earnings ranges."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Auch der Aufwand, laufende Kosten, Steuern, Nachfrage und regionale oder rechtliche Voraussetzungen werden nicht systematisch behandelt.",
+     "besser": "The article also does not systematically address the effort involved, ongoing costs, taxes, demand, or regional or legal requirements."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "… versieht sie mit teils hohen Verdienstangaben.",
+     "besser": "… gives sometimes high earnings figures."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Aufwand",
+     "besser": "effort"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Nachhilfe",
+     "besser": "AI-assisted tutoring"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Aufwand, Kosten und rechtliche Unterschiede werden kaum erörtert.",
+     "besser": "The effort involved, costs, and legal differences are hardly discussed."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q010970",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:41:24"
+}

@@ -1,0 +1,93 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der bereitgestellte Bericht ist ein Auszug",
+     "besser": "The report provided is an excerpt"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Rakshit S. Trivedi, Natasha Jaques, Logan Cross, Alexander Sasha Vezhnevets und Joel Z. Leibo die These",
+     "besser": "Rakshit S. Trivedi, Natasha Jaques, Logan Cross, Alexander Sasha Vezhnevets, and Joel Z. Leibo argue"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Gemeint ist damit eine Forschungsperspektive",
+     "besser": "This refers to a research perspective"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Aufgaben möglichst leistungsfähig löst",
+     "besser": "solves tasks as effectively as possible"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Sie beschreiben daraus entstehende Abweichungen",
+     "besser": "The authors describe the resulting discrepancies"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "wie sich die vorgeschlagenen Ansätze praktisch bewähren",
+     "besser": "how the proposed approaches fare in practice"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "anpassungsfähigen Gegenparteien",
+     "besser": "adaptive counterparts"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Abstract-Auszug",
+     "besser": "abstract excerpt"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "die eigenen Bedingungen verändern",
+     "besser": "change its own conditions"
+    }
+   ]
+  }
+ ],
+ "q": "Q004531",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:51:13"
+}

@@ -1,0 +1,128 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "damit StackAI Kunden leistungsfähigere Modelle anbieten kann",
+     "besser": "so that StackAI can offer its customers more powerful models"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlauf aus Seitentexten",
+     "besser": "history of page text"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Agent zwischenspeicherte ... den wachsenden Verlauf",
+     "besser": "it cached ... the growing history (context)"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Das veränderte den Verlauf immer wieder",
+     "besser": "This repeatedly changed the history (context)"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "zwei Verlaufslimits",
+     "besser": "two context limits"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "den Verlauf ebenfalls zwischenspeichern",
+     "besser": "caching the history (context)"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "mehr Text im Verlauf behalten",
+     "besser": "retaining more text in the history (context)"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Laut Asanas CTO Frank Hidalgo",
+     "besser": "According to Asana's CTO, Frank Hidalgo"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "context limits"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "den Browser-Agenten ... auf durchschnittlich 0,47 US-Dollar und etwa vier Minuten pro Durchlauf brachte",
+     "besser": "reduced the browser agent's cost to an average of $0.47 and its runtime to about four minutes per run through changes to"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "ursprünglichen Modell-B-Ablauf",
+     "besser": "original Model B workflow"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "den Verlauf zwischenzuspeichern",
+     "besser": "caching the history"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Screenshots gebündelt zu entfernen",
+     "besser": "removing screenshots in batches"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "größeres Verlaufslimit",
+     "besser": "larger context limit"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "größerem Verlaufslimit",
+     "besser": "larger context limit"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "manche Ausgangswerte",
+     "besser": "some baseline values"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005075",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:52:02"
+}

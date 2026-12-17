@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„ohne besondere Vorerfahrung oder mit kurzer Einarbeitung startbar“",
+     "besser": "“can be started without special prior experience or after a short training period”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„Sprecherarbeit“",
+     "besser": "“voice-over work”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Als Grenzen der Darstellung nennt der Text keine Quellen, Datenerhebung oder Berechnung für die Verdienstspannen.“",
+     "besser": "“The presentation’s limitations include the fact that the article provides no sources, data collection, or calculations for the income ranges.”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "„versieht sie mit teils hohen Verdienstangaben“",
+     "besser": "“assigns sometimes high earnings figures to them”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„eigenes Wissen für Kurse“",
+     "besser": "“subject-matter expertise for creating courses”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q010970",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:56:25"
+}

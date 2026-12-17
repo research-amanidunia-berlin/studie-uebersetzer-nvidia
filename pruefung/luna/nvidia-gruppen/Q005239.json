@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Als Beispiele nennt er",
+     "besser": "It cites examples"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Diese Wirkungen werden teils als Möglichkeiten dargestellt.",
+     "besser": "Some of these effects are presented as possibilities."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Als Vorgehen kündigt sie an",
+     "besser": "As its approach, it announces"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Geneditierung",
+     "besser": "Gene editing"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verweis auf eine Abbildung",
+     "besser": "reference to a figure"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "die Vorhersage dreidimensionaler Proteinstrukturen mit hoher Genauigkeit ermöglicht habe",
+     "besser": "has enabled the highly accurate prediction of three-dimensional protein structures"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "nicht als im Auszug belegte Schlussfolgerungen",
+     "besser": "not as conclusions supported by the extract"
+    }
+   ]
+  }
+ ],
+ "q": "Q005239",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:52:31"
+}

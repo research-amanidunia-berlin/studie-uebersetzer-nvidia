@@ -1,0 +1,67 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Zur Veröffentlichung und Sicherheit erklärt Apollo …",
+     "besser": "Regarding publication and security, Apollo states …"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Vor Experimenten wolle es mögliche Vorteile und Risiken abwägen …",
+     "besser": "Before conducting experiments, it intends to weigh the potential benefits and risks …"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "als eigene Regeln und Absichten Apollos",
+     "besser": "as Apollo’s own rules and intentions"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Es erklärt, keine KI für katastrophal gefährliches Verhalten zu trainieren.",
+     "besser": "It states that it does not train AI for catastrophic dangerous behavior."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001426",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:18:53"
+}

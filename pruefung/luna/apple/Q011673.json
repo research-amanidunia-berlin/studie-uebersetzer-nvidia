@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "eine übergebene Abschlussfunktion",
+     "besser": "a passed-in completion function"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Beim Abschluss speichert die Funktion ... und schließt die Ansicht.",
+     "besser": "Upon completion, the function saves ... and closes the view."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "ein zweitseitiges Onboarding",
+     "besser": "two-page onboarding"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Vergleichbarkeit von Versionszeichenfolgen",
+     "besser": "comparability of version strings"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "ein zweiseitiges Onboarding",
+     "besser": "a two-page onboarding"
+    }
+   ]
+  }
+ ],
+ "q": "Q011673",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:56:51"
+}

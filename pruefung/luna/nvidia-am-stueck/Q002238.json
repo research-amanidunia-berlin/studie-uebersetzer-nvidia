@@ -1,0 +1,77 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "personalisierte öffentliche Werbung",
+     "besser": "personalized public advertising"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Auskunft über erhobene Daten und deren Verwendung",
+     "besser": "allows people, under certain conditions, to obtain information about the data collected and how it is used"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "teilweise mehrdeutig",
+     "besser": "partly ambiguous"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "politische Regeln",
+     "besser": "policy rules"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "die Ablehnung sowohl der Emotionsanalyse als auch der Gesichtserkennung gegolten haben könne",
+     "besser": "the rejection may have concerned either emotion analysis itself or its combination with facial recognition"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Auskunfts- und Löschrechten für bestimmte Daten",
+     "besser": "rights to obtain information about certain data and their use, and to have certain data deleted"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q002238",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:19:51"
+}

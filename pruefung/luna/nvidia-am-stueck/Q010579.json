@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "wie sich Schnellaktionen für iOS-Apps in SwiftUI einrichten und auswerten lassen",
+     "besser": "how to set up and handle quick actions for iOS apps in SwiftUI"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "statische plus dynamische Aktionen zusammen diese Grenze einhalten müssen",
+     "besser": "static and dynamic actions together must not exceed this limit"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Abschnitte zu dynamischen Aktionen, zur Verarbeitung ausgelöster Aktionen, zu Empfehlungen und zu Einschränkungen der Beispielimplementierung",
+     "besser": "Die ausgelassenen Abschnitte vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "SF-Symbol-Favoriten-App",
+     "besser": "an app for favoriting SF Symbols"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "SF-Symbolsammlung",
+     "besser": "SF Symbols collection"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "zusätzliche veränderliche Daten benötigen",
+     "besser": "require additional mutable data"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "wenn sie ausgeblendet werden müssen, zusätzliche veränderliche Daten benötigen oder ihr Symbol wechseln soll",
+     "besser": "when they need to be hidden, require additional mutable data, or need their icon to change"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q010579",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:24:41"
+}

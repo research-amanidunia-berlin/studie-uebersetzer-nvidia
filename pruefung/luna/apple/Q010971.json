@@ -1,0 +1,74 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Der Beitrag schildert als persönliche Erfolgsgeschichte, wie ...",
+     "besser": "The article presents a personal success story about how ..."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "... mit dem Geld kaum Miete und Rechnungen bezahlen konnte ...",
+     "besser": "... could barely afford rent and bills ..."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "... den Einstieg in freiberufliche Arbeit ...",
+     "besser": "... to start working as a freelancer ..."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "... ein persönlicher Erfahrungsbericht ...",
+     "besser": "... a personal account ..."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "... schreibt KI eine wichtige Rolle beim Weg aus ... Not zu ...",
+     "besser": "... credits AI with playing an important role in overcoming ... hardship ..."
+    }
+   ]
+  }
+ ],
+ "q": "Q010971",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:56:23"
+}

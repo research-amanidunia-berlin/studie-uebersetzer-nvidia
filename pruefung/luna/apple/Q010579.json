@@ -1,0 +1,94 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Dynamische Aktionen werden zur Laufzeit gesetzt.",
+     "besser": "Dynamic actions are set at runtime."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "wenn sie ausgeblendet werden müssen",
+     "besser": "when they need to be hidden."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "laut Darstellung",
+     "besser": "As described in the article"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "SF-Symbol-Favoriten-App",
+     "besser": "SF Symbols favorites app"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "SF-Symbolsammlung",
+     "besser": "SF Symbols collection"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "im ersten Fall kommt die Aktion über `connectionOptions`",
+     "besser": "In the first case, the action is received via `connectionOptions`."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "enthält aber keine unabhängige Prüfung der Implementierung",
+     "besser": "but does not contain an independent review of the implementation"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "iOS-Schnellaktionen",
+     "besser": "iOS quick actions"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Schnellaktionen",
+     "besser": "quick actions"
+    }
+   ]
+  }
+ ],
+ "q": "Q010579",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:56:04"
+}

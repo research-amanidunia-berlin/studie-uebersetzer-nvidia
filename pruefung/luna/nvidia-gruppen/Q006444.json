@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "übersetzten Darstellung eines chinesischen Thinktanks",
+     "besser": "a translated account by a Chinese think tank"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "umfassende stadtweite Kontrolle der Präventionsarbeit",
+     "besser": "comprehensive citywide control of prevention efforts"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "ein System, das laut Quelle verschiedene Daten zusammenführen und Behörden … unterstützen sollte",
+     "besser": "a system that, according to the source, was intended to combine various data and support authorities"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Erinnerung Erkrankter",
+     "besser": "the memory of patients"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Die Quelle schreibt ihm eine umfassende Steuerung der Präventionsarbeit in der Stadt zu",
+     "besser": "The source credits it with comprehensive management of prevention efforts in the city"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Menschen mit Fieber nach ihrem Besuch in Krankenhausambulanzen",
+     "besser": "people with fever after their visits to hospital outpatient clinics"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q006444",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:53:19"
+}

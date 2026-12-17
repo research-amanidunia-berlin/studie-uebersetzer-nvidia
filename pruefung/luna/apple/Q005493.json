@@ -1,0 +1,109 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "mit stärkerem Wissen",
+     "besser": "with broader knowledge"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Interne Benchmarks fallen teils besser als bei GPT‑4o, teils schlechter als bei o3-mini (high) aus",
+     "besser": "Internal benchmarks sometimes show better results than GPT-4o and sometimes worse results than o3-mini (high)."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "Safety evaluations"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Behauptungen zu weniger Halluzinationen und besserer Zusammenarbeit stützt der Beitrag auf frühe Tests und eigene Bewertungen.",
+     "besser": "The article bases its claims of fewer hallucinations and better collaboration on early tests and its own evaluations."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Der Beitrag erklärt sich selbst für veraltet",
+     "besser": "The article explicitly labels itself as outdated"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Chatmodell",
+     "besser": "chat model"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Gedankenkette zu bilden",
+     "besser": "forming a chain of thought"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "überwachten Feinabstimmungen",
+     "besser": "supervised fine-tuning"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Systemkarte",
+     "besser": "system card"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "weniger Halluzinationen als Erwartung beziehungsweise Ergebnis eigener früher Tests",
+     "besser": "The text describes fewer hallucinations as an expectation or as a result of its own earlier tests."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Vorschau für zahlende Nutzungstarife",
+     "besser": "preview for paid usage tiers"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "den Launch-Beitrag ausdrücklich als veraltet",
+     "besser": "the launch post as outdated"
+    }
+   ]
+  }
+ ],
+ "q": "Q005493",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:54:12"
+}

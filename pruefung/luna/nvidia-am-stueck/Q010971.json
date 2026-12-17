@@ -1,0 +1,68 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sprachmodelle",
+     "besser": "language models"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "KI in kleinem Umfang auszuprobieren",
+     "besser": "try out AI on a small scale"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "ihm Einnahmen sowie einen ersten Schritt zu finanzieller Stabilität und persönlicher Zufriedenheit gebracht",
+     "besser": "generated income for him and marked a first step toward financial stability and personal satisfaction"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Ein persönlicher Bericht schreibt KI eine wichtige Rolle beim Weg aus beruflicher und finanzieller Not zu",
+     "besser": "A personal account attributes an important role to AI in the author's reported path out of professional and financial hardship"
+    }
+   ]
+  }
+ ],
+ "q": "Q010971",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:25:09"
+}

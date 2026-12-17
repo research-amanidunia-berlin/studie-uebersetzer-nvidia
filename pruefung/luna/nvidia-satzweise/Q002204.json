@@ -1,0 +1,107 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Mit der wachsenden Zahl politischer Instrumente drohten zugleich unterschiedliche Anforderungen und Abstimmungslücken.",
+     "besser": "As the number of political instruments grows, differing requirements and gaps in coordination may also emerge."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Diese Nutzenbeschreibungen sind Einschätzungen.",
+     "besser": "These descriptions of benefits are assessments."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Die OECD habe die ersten 20 Berichte als möglichen gemeinsamen Evidenzbestand eingeordnet.",
+     "besser": "The OECD has described the first 20 reports as a potential shared evidence base."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Aufbau",
+     "besser": "structure"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "laut Bericht an eine Resolution der UN-Generalversammlung von März 2024 angelehnt",
+     "besser": "according to the report, aligned with a March 2024 UN General Assembly resolution"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Der Beitrag verweist auf freiwillige Koordinierungsmechanismen des Internets.",
+     "besser": "As a comparison, the contribution points to voluntary Internet coordination mechanisms."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Herkunft von Inhalten",
+     "besser": "content provenance"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "konkrete Prüfpunkte",
+     "besser": "concrete checkpoints"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Bedrohungen für die Modellsicherheit",
+     "besser": "threats to model security"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag empfiehlt",
+     "besser": "the contribution recommends"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "international anschlussfähige Transparenz",
+     "besser": "transparency that is compatible with international initiatives"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Die genannten Wirkungen sind Einschätzungen und Potenziale des Beitrags.",
+     "besser": "The effects described are assessments and potential outcomes presented in the contribution."
+    }
+   ]
+  }
+ ],
+ "q": "Q002204",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:35:19"
+}

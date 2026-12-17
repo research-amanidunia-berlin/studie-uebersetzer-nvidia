@@ -1,0 +1,109 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "drei weitere Modelle, die die Karte teilweise nutzten",
+     "besser": "three additional models that partially used the card"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Läufen mit 18 Partien",
+     "besser": "runs with 18 games"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Der beste menschliche Vergleichsspieler benötigte sechs Durchläufe",
+     "besser": "the best human comparison player needed six runs"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Astra minimiere die Ermüdung nur mäßig",
+     "besser": "Astra only reduces fatigue to a limited extent"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "neue Werte ... ausweisen",
+     "besser": "report new results"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "einem menschlichen Spitzenkandidaten",
+     "besser": "a top human player"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Kleine Multi-Agenten-Versuche",
+     "besser": "Small multi-agent experiments"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "taktischer Ermüdungsvermeidung",
+     "besser": "managing fatigue during tactical play"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "blieb weiterhin deutlich vor früheren Modellen",
+     "besser": "remained clearly ahead of previous models"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Kleine Multi-Agenten-Versuche",
+     "besser": "Small multi-agent experiments"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "EBR-bench",
+     "besser": "EBR-bench"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "die zentrale Spielmechanik",
+     "besser": "the core gameplay mechanic"
+    }
+   ]
+  }
+ ],
+ "q": "Q004298",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:52:01"
+}

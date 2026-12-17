@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "das direkt auf Robotern laufen soll",
+     "besser": "that is intended to run directly on robots"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "soll es sich besonders für Aufgaben eignen",
+     "besser": "it is intended to be particularly suitable for tasks"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Abschnitte zu Googles Vergleichen, Anpassung an neue Aufgaben, ALOHA, Franka FR3 und Apollo, SDK und Testerzugang sowie Sicherheit und Grenzen der Tests",
+     "besser": "Die ausgelassenen Abschnitte vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "ein Vision-Language-Action-Modell, das lokal auf Robotern laufen soll",
+     "besser": "a vision-language-action model intended to run locally on robots"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "unter dem größeren Gemini Robotics, aber über der zuvor besten verglichenen On-Device-Alternative",
+     "besser": "below the larger Gemini Robotics ... but above the best previously compared on-device alternative"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Taschenverschlüsse öffnen",
+     "besser": "opening bag fasteners"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Google beschreibt Sicherheitsprüfungen, Red-Team-Übungen und den Einsatz zusätzlicher sicherheitskritischer Steuerungen. Die Ergebnisse und Leistungsangaben stammen aus Googles eigenen Auswertungen. Detaillierte Testmethoden, unabhängige Bestätigungen und ein umfassender Sicherheitsnachweis sind im Beitrag nicht enthalten.",
+     "besser": "Den ausgelassenen Sicherheits- und Bewertungsabschnitt übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q003088",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:20:15"
+}

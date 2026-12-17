@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "gleichmäßiges Ziehen aus sehr großen Datensätzen",
+     "besser": "uniform sampling from very large datasets"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "die priorisiert trainierten Modelle",
+     "besser": "the models trained using prioritized data"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "so hätten große visuelle und multimodale Modelle",
+     "besser": "thus, large visual and multimodal models"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "durch geschätzte Lernbarkeit",
+     "besser": "using estimated learnability scores"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Lernbarkeitswerte",
+     "besser": "learnability scores"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "46 beziehungsweise 51 Prozent weniger Trainingsschritten",
+     "besser": "46% and 51% fewer training steps, respectively"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005538",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:38:38"
+}

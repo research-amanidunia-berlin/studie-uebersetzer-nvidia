@@ -1,0 +1,102 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Präsident Michael M. Crow",
+     "besser": "President Michael M. Crow"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Im Februar 2024 startete sie die AI Innovation Challenge.",
+     "besser": "In February 2024, ASU launched the AI Innovation Challenge."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Vorschläge hätten mehr als 80 Prozent der Schulen und Colleges der ASU vertreten.",
+     "besser": "The proposals reportedly represented more than 80 percent of ASU's schools and colleges."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "mehr als 800 Studienangebote",
+     "besser": "more than 800 academic programs"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verfahren zur Bias-Erkennung",
+     "besser": "methods for detecting bias"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verantwortung gegenüber den Gemeinden",
+     "besser": "responsibility to communities"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Aussagen und Wirkungsbeispiele stammen aus einem OpenAI-Unternehmensbericht ... Er nennt Projektzahlen ...",
+     "besser": "The statements and examples of impact come from an OpenAI company report ... The report cites project figures ..."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Nach Angaben der ASU",
+     "besser": "According to ASU"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Gesprächsprotokolle",
+     "besser": "conversation transcripts"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Bericht ... stützt sich vor allem auf Aussagen von ASU-Vertretern. Er nennt Projektzahlen ...",
+     "besser": "The report ... is primarily based on statements from ASU representatives. It cites project figures ..."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "unmittelbarem Feedback",
+     "besser": "timely feedback"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q004965",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:38:02"
+}

@@ -1,0 +1,98 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Er gibt technische Passagen teilweise wörtlich übersetzt wieder.",
+     "besser": "It reproduces some technical passages in verbatim translation."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Als Ziele nennt der Plan laut Bericht eine gemeinsame Innovationsplattform ... bis 2025 sollte die zivil-militärische Zusammenarbeit weiter vertieft werden.",
+     "besser": "Add the plan’s goals for the innovation platform, the six defense areas, and deeper cooperation by 2025."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Katalog der priorisierten Vorhaben ist breit ... Der Bericht hebt auch Projekte zur Gehirn-Computer-Interaktion hervor ...",
+     "besser": "Add the planned technologies and capacities, the goals concerning technological autonomy and export controls, and the brain-computer interface applications."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Als Vorgehen beschreibt der Plan den Ausbau von Forschungseinrichtungen ... darunter 40 technische Modernisierungen bis 2020 und digitale Abläufe für Montage, Integration und Tests von Raumfahrzeugen.",
+     "besser": "Add the planned research infrastructure, cooperation, talent measures, progress reviews, and the aerospace production targets."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Zur Finanzierung führt der Bericht mehrere vorgesehene Wege an ... Die genannten Maßnahmen und Ziele sind Vorhaben des Plans; der Bericht belegt damit nicht, dass sie umgesetzt oder erreicht wurden.",
+     "besser": "Add the funding routes, the caveat that concrete financing and evaluation remain unclear, and the statement that the report does not establish implementation or achievement."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "hält aber fest, dass Finanzierung und Erfolgskontrolle nur knapp konkretisiert sind; die Umsetzung der Ziele wird nicht belegt.",
+     "besser": "but notes that funding and progress reviews are only briefly specified, and that the report does not establish that the goals were implemented."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Zur Finanzierung nennt der Plan Fördermittel, den Haihe-Industriefonds, Finanzprodukte und mögliche Unternehmensanleihen.",
+     "besser": "The plan lists funding support, the Haihe Industrial Fund, financial services, and possible corporate bonds."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Fördermittel",
+     "besser": "funding support"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Finanzdienstleistungen",
+     "besser": "financial services"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Durchführung der Erfolgskontrollen",
+     "besser": "how progress reviews would be carried out"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q006506",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:23:31"
+}

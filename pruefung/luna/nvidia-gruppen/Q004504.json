@@ -1,0 +1,108 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "bis zur vermuteten Ursache zu verfolgen",
+     "besser": "trace technical details to the suspected cause"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "möglicherweise länger im Rückstand geblieben",
+     "besser": "might have remained further behind for longer"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Nextdoors Engineering-Leiter",
+     "besser": "Nextdoor’s engineering lead"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Cory Dolphin, als Nextdoors Engineering-Leiter zitiert",
+     "besser": "Cory Dolphin, quoted as Nextdoor’s engineering lead"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Als übergreifendes Ergebnis schildert Dolphin",
+     "besser": "As an overarching takeaway, Dolphin says that"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Systeme mit engen zeitlichen Abhängigkeiten",
+     "besser": "systems with tight timing constraints"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "mit einer Nutzung ohne Codex",
+     "besser": "with use of Codex"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Nextdoor Codex",
+     "besser": "Codex"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Nextdoor Codex",
+     "besser": "Codex"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "das gewünschte Ergebnis vorzugeben und mit dem Agenten umzusetzen",
+     "besser": "providing a desired outcome and working with the agent to implement it"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Ausdauer des Systems",
+     "besser": "the system’s persistence"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "die Wahl der richtigen Produktvorhaben und Strategie ... den Fortschritt begrenzt",
+     "besser": "the choice of the right product initiatives and strategy ... limit progress"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q004504",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:50:54"
+}

@@ -1,0 +1,63 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab „Laut Asanas CTO Frank Hidalgo …“ bis zum Ende: Die Befunde zu Cache und Verlauf, Testaufbau, Kosten und Laufzeiten, Antwortquoten, Veröffentlichung, Einschränkungen und fehlender unabhängiger Replikation fehlen.",
+     "besser": "Die ausgelassenen Abschnitte vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„Verlaufslimit“",
+     "besser": "“history limit”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der gesamte zweite Absatz, von „Mit GPT‑6.1 Sol kostete …“ bis zum Ende.",
+     "besser": "Den zweiten Absatz vollständig übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005075",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:22:06"
+}

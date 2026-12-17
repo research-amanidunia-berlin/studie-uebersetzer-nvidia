@@ -1,0 +1,93 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Abschnitte vor „Der OECD zufolge …“ beschreiben Transparenz und die Black-Box-Herausforderung, mögliche Abstimmungslücken, Entstehung und Start des HAIP-Rahmens, freiwillige Koordinierung am Beispiel des Internets sowie die ersten 20 Organisationen und die Themen seiner Vorlage.",
+     "besser": "Die fehlenden Abschnitte vollständig übersetzen, einschließlich der Angaben zur Friends Group Japans, zur UN-Resolution vom März 2024, zum Start im Februar 2025 und zu ICANN, IETF und ISOC."
+    },
+    {
+     "art": "fakt",
+     "deutsch": "„KI-Gipfelreihe seit Bletchley Park“",
+     "besser": "“the AI summit series since Bletchley Park”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„international anschlussfähige Transparenz“",
+     "besser": "“transparency that is compatible with international initiatives”"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„Die genannten Wirkungen sind Einschätzungen und Potenziale des Beitrags“",
+     "besser": "“The effects mentioned are assessments and potential benefits discussed in the paper.”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "„drohten zugleich unterschiedliche Anforderungen und Abstimmungslücken“",
+     "besser": "“there was a risk of differing requirements and gaps in coordination.”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„die OECD habe die ersten 20 Berichte als möglichen gemeinsamen Evidenzbestand eingeordnet“",
+     "besser": "“The OECD described the first 20 reports as a potential common evidence base.”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„das Rahmenwerk auf die gesamte KI-Wertschöpfungskette auszuweiten, um neue Themen wie agentische KI und Modellsicherheit zu ergänzen“",
+     "besser": "“expanding the framework to cover the entire AI value chain and to include emerging topics such as agentic AI and model safety.”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "„Der Beitrag bewertet HAIP als potenziell skalierbares Governance-Instrument. Diese Nutzenbeschreibungen sind Einschätzungen; belegt werden vor allem Start, Aufbau und erste Beteiligung, nicht umfassende Wirkungen.“",
+     "besser": "“The paper views HAIP as a potentially scalable governance instrument. These descriptions of its benefits are assessments; what is chiefly documented is its launch, structure, and initial participation, not comprehensive effects.”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„ausbaufähigen freiwilligen Rahmen“",
+     "besser": "“expandable voluntary framework”"
+    }
+   ]
+  }
+ ],
+ "q": "Q002204",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:19:50"
+}

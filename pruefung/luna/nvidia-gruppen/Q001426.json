@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "keine KI-Modelle für katastrophal gefährliches Verhalten zu trainieren",
+     "besser": "will not train AI models for catastrophically dangerous behavior"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Bei Veröffentlichungen",
+     "besser": "For publications"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Aufträge",
+     "besser": "assignments"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "zusätzliche Fördermittel von Organisationen, die es evaluiert oder für die es Evaluierungen erwartet, außerhalb entsprechender Verträge",
+     "besser": "additional grants or investments from organizations it evaluates or expects to evaluate outside the context of appropriate contracts"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Es erklärt, keine KI für katastrophal gefährliches Verhalten zu trainieren.",
+     "besser": "It states that it will not train AI for catastrophically dangerous behavior."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Die Sicherheitsstrategie orientiere sich an ISO/IEC 27001, SOC 2 und Datenschutzvorschriften.",
+     "besser": "The security strategy is aligned with ISO/IEC 27001, SOC 2, and data protection regulations."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Formale Zertifizierungen seien noch in Arbeit.",
+     "besser": "Formal certifications are still being pursued."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001426",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:49:08"
+}

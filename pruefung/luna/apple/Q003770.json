@@ -1,0 +1,99 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sozial- und Geisteswissenschaften",
+     "besser": "the social sciences and humanities"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "als ausbaufähig",
+     "besser": "as needing further improvement"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Mitglieder seien ... benannt oder ... empfohlen worden",
+     "besser": "Despite these selection processes"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Vertretung der OECD",
+     "besser": "an OECD representative"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "eine Person aus einem OECD beratenden Expertengremium",
+     "besser": "a person from an OECD advisory expert committee"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine unabhängige Prüfung ist darin nicht enthalten",
+     "besser": "it does not include an independent verification"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "die Benennung der Mitglieder",
+     "besser": "the appointment of the members"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "63 Prozent aus der Wissenschaft",
+     "besser": "63 percent came from academia"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Benannt worden seien sie",
+     "besser": "They had been appointed"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "keine Darstellung ihrer Arbeitsergebnisse",
+     "besser": "does not describe the group’s results"
+    }
+   ]
+  }
+ ],
+ "q": "Q003770",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:51:46"
+}

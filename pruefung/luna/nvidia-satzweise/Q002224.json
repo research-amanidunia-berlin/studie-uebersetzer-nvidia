@@ -1,0 +1,84 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Datengerechtigkeit",
+     "besser": "data justice"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Datengerechtigkeit",
+     "besser": "data justice"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Er stellt eine OECD-Roadmap vor",
+     "besser": "It presents an OECD roadmap"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Datengerechtigkeit",
+     "besser": "data justice"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Konkrete Checklistenpunkte ... enthält der vorliegende Auszug nicht.",
+     "besser": "The present excerpt does not contain specific checklist items"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "öffentlicher Nutzen",
+     "besser": "public benefit"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Regierungsteams, die das Teilen staatlicher Daten für KI planen oder bewerten sollen",
+     "besser": "government teams intended to plan or assess the sharing of government data for AI"
+    }
+   ]
+  }
+ ],
+ "q": "Q002224",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:35:24"
+}

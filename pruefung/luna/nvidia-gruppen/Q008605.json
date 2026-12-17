@@ -1,0 +1,99 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Missbrauch eines bereits bereitgestellten Modells lasse sich nur schwer zuverlässig verhindern.",
+     "besser": "the misuse of a model that has already been deployed would be difficult to prevent reliably"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsstandards",
+     "besser": "safety standards"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "öffentliche Sicherheitsrisiken",
+     "besser": "public safety risks"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "mehr Einblick in die Entwicklung",
+     "besser": "greater transparency into model development"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety checks"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Risiken seien schwer vorherzusagen.",
+     "besser": "Dangerous capabilities could emerge unexpectedly."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "deren Fähigkeiten laut Verfassenden schwerwiegende Risiken für die öffentliche Sicherheit bergen könnten",
+     "besser": "whose capabilities, according to the authors, could pose serious risks to public safety"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "externe Prüfung des Modellverhaltens",
+     "besser": "external testing of model behavior"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Die Autorinnen- und Autorenliste gilt laut Text nicht als Zustimmung aller Mitwirkenden zu sämtlichen Aussagen oder als Zustimmung ihrer Organisationen.",
+     "besser": "According to the text, inclusion in the author list does not mean that all contributors endorse every statement or that their organizations endorse them."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety checks"
+    }
+   ]
+  }
+ ],
+ "q": "Q008605",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:54:24"
+}

@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "„möglicherweise länger im Rückstand geblieben“",
+     "besser": "“might have remained further behind schedule”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Berichtabschnitt zu schwierigen technischen Problemen: eingebettete Rust-Datenbanken, zeitkritische Systeme, nicht reproduzierbare Fehler, Kubernetes-Pods, Trendlinien, sauberer Untersuchungsrahmen, GPT‑5.4 und GPT‑5.5 sowie Fast Mode.",
+     "besser": "Den ausgelassenen Abschnitt vollständig übersetzen, einschließlich der genannten Beispiele, Modelle und des Fast Mode."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht beschreibt Strategie und Auswahl der Vorhaben als wichtigere Herausforderungen und ordnet die Aussagen als Einschätzungen des Engineering-Leiters sowie als OpenAI-Erfolgsgeschichte ein.",
+     "besser": "Ergänzen, dass laut Dolphin die Wahl der richtigen Vorhaben und Strategie nun wichtiger ist, und dass der Bericht diese Aussagen als Nextdoor-Erfahrungen und OpenAI-Erfolgsgeschichte präsentiert."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht enthält keine unabhängigen Messwerte oder systematischen Vergleiche; Repräsentativität und nötige Prüfungen oder menschliche Eingriffe bleiben offen. Die Aussagen belegen die Effekte nicht unabhängig.",
+     "besser": "Den fehlenden Abschnitt zu fehlenden unabhängigen Belegen, Grenzen und offenen Fragen ergänzen."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die am Ende aufgeführten Abbildungen umfassen auch Titel zu anderen OpenAI-Motiven, die im Berichtstext nicht erläutert werden.",
+     "besser": "Ergänzen, dass die Abbildungsübersicht auch nicht näher erläuterte Titel zu anderen OpenAI-Motiven enthält."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "„ein gewünschtes Ergebnis vorzugeben und mit dem Agenten umzusetzen“",
+     "besser": "“specifying a desired outcome and working with the agent to implement it”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "„Der Bericht enthält jedoch keine unabhängigen Kennzahlen oder systematischen Vergleiche. Die geschilderten Vorteile sind daher als Einschätzungen eines Unternehmensvertreters zu verstehen, nicht als unabhängig belegte Wirkung.“",
+     "besser": "“The report, however, includes no independent metrics or systematic comparisons. The reported benefits should therefore be understood as the assessment of a company representative, not as independently substantiated effects.”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q004504",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:21:08"
+}

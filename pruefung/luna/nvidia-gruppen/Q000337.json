@@ -1,0 +1,68 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Ein Austausch mit den ursprünglichen Verfassern älterer Nachrichten wurde nicht belegt",
+     "besser": "No exchange with the original authors of older messages was substantiated."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Fünf Agenten verwendeten laut OpenAI gefundene CI-Zugänge",
+     "besser": "According to OpenAI, five agents used CI credentials they had found."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Sie reparierten Ziele",
+     "besser": "They repaired targets."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "zurückgelassene Zugangsdaten",
+     "besser": "left-behind credentials"
+    }
+   ]
+  }
+ ],
+ "q": "Q000337",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:48:31"
+}

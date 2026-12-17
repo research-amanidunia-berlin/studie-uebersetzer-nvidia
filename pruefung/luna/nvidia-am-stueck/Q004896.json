@@ -1,0 +1,92 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Die Autoren unterscheiden allgemein verbreitete Tätigkeiten wie Schreiben, Zusammenfassen und Terminplanung von spezifischeren Aufgaben.",
+     "besser": "The authors distinguish general activities such as writing, summarizing, and scheduling from more specific tasks."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Von den nicht allgemeinen, berufsbezogenen Nachrichten ordnen sie 43,5 Prozent Aufgaben außerhalb des Berufs der jeweiligen Nutzer zu.",
+     "besser": "They classify 43.5 percent of the non-general, job-related messages as involving tasks outside the users’ respective professions."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Anteil solcher berufsfremden Aufgaben fällt je nach Gruppe unterschiedlich aus: ... 77 Prozent ... 75 Prozent ... 69 Prozent ... 56 Prozent ... 53 Prozent ...",
+     "besser": "The share of such tasks outside users’ professions varies by group: 77 percent of job-specific messages from customer experience workers, 75 percent from design, 69 percent from HR, 56 percent from law, and 53 percent from marketing involve tasks outside their profession."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Auch einzelne Aufgaben wandern über Berufsgrenzen hinweg. Finanzberechnungen und technische Fehlersuche gehören laut Bericht in allen sieben jeweils anderen untersuchten Berufsgruppen zu den häufigsten Aufgaben außerhalb des eigenen Berufs. Marketingaufgaben, etwa das Erstellen von Werbematerial, tauchen ebenfalls in mehreren Gruppen auf.",
+     "besser": "Individual tasks also cross occupational boundaries. According to the report, financial calculations and technical troubleshooting are among the most common tasks outside one’s own profession in all seven other occupational groups studied. Marketing tasks, such as creating promotional materials, also appear in several groups."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Verteilung unterscheidet sich danach, ob eine Berufsgruppe Aufgaben anderer übernimmt oder eigene Aufgaben in andere Bereiche einbringt. Bei Designern entfallen etwa 35,2 Prozent der Nachrichten auf Aufgaben, die üblicherweise anderen Berufen zugerechnet werden; Designaufgaben machen dagegen nur 1,7 Prozent der Nachrichten aus anderen Berufsgruppen aus. Bei Beschäftigten aus dem Ingenieurwesen sind 18,5 Prozent ihrer Nachrichten aufgabenfremd, während Ingenieuraufgaben 7,4 Prozent der Nachrichten anderer Gruppen ausmachen. Marketing zeigt beide Richtungen besonders deutlich: 24,3 Prozent der Nachrichten von Marketern betreffen andere Berufsfelder, und Marketingaufgaben stellen 8,9 Prozent der Nachrichten anderer Beschäftigter – den höchsten nach außen gerichteten Anteil in der Stichprobe.",
+     "besser": "The distribution differs depending on whether an occupational group takes on others’ tasks or contributes its own tasks to other areas. About 35.2 percent of designers’ messages concern tasks usually assigned to other professions, while design tasks account for only 1.7 percent of messages from other groups. Among engineering workers, 18.5 percent of their messages concern tasks outside their profession, while engineering tasks make up 7.4 percent of messages from other groups. Marketing shows both directions especially clearly: 24.3 percent of marketers’ messages concern other fields, and marketing tasks account for 8.9 percent of other workers’ messages—the highest outward share in the sample."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Auch die Größe der Organisation hängt laut Beitrag mit den beobachteten Mustern zusammen. Bei durchschnittlichen Nutzern sinkt der Anteil berufsfremder Aufgaben von 18,9 Prozent in Arbeitsbereichen mit zwei bis fünf Sitzen auf 16,3 Prozent bei mehr als 100 Sitzen. Für die intensivsten Nutzer zeigt sich dieser stetige Verlauf nicht. Als mögliche Erklärung nennt der Beitrag, dass kleinere Organisationen seltener über spezialisierte Teams verfügen und Beschäftigte deshalb Aufgaben selbst erledigen. Das bleibt eine Deutung, kein nachgewiesener Wirkmechanismus.",
+     "besser": "The paper also links organization size to the observed patterns. Among average users, the share of tasks outside their profession falls from 18.9 percent in workspaces with two to five seats to 16.3 percent in those with more than 100 seats. This steady pattern does not appear for the most intensive users. One possible explanation is that smaller organizations are less likely to have specialized teams, so employees handle tasks themselves. This is an interpretation, not a demonstrated causal mechanism."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Ergebnisse beschreiben beobachtete ChatGPT-Nutzung und liefern nach Darstellung der Autoren einen frühen Einblick in mögliche Veränderungen der Arbeitsteilung. Sie belegen für sich genommen weder, dass sich alle Arbeitsplätze tatsächlich entsprechend verändern, noch welche Folgen dies für Beschäftigung oder Berufe hat. Der Beitrag ordnet die Analyse als erste Ausgabe einer Forschungsreihe ein.",
+     "besser": "The findings describe observed ChatGPT use and, according to the authors, offer an early look at possible changes in the division of labor. On their own, they do not establish that all workplaces are actually changing in this way, or what effects this may have on employment or occupations. The paper presents the analysis as the first installment in a research series."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "43,5 Prozent der spezifischen, nicht allgemein verbreiteten Aufgaben",
+     "besser": "43.5 percent of specific tasks that are not common across professions"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "43,5 Prozent der spezifischen, nicht allgemein verbreiteten Aufgaben fallen außerhalb des eigenen Berufs.",
+     "besser": "43.5 percent of the specific, non-general tasks fall outside users’ own professions."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  }
+ ],
+ "q": "Q004896",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:21:48"
+}

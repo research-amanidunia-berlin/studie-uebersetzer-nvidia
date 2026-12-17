@@ -1,0 +1,63 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der gesamte restliche Bericht ab „OpenAI verweist auf seine Stargate-Initiative …“ einschließlich der RFP-Bereiche, Infrastrukturdetails, Verwendung der Antworten, Abgabefrist Juni 2026 und Einschränkungen der Beleglage.",
+     "besser": "The translation should continue with the omitted information, including the Stargate capacity and investment claims, the requested manufacturing areas, the infrastructure components, how proposals will be used and reviewed, the June 2026 deadline, and the report’s limits."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Absätze ab „OpenAI argumentiert, dass KI-Infrastruktur weit mehr als Chips und Rechenzentren erfordert …“, einschließlich der Infrastrukturdetails, des Zwecks der Vorschläge, der Stargate-Angaben, des Hinweises auf fehlende Belege und der Abgabefrist Juni 2026.",
+     "besser": "Translate the two omitted paragraphs, including the infrastructure OpenAI says is needed, how proposals may inform partnerships and planning, the Stargate capacity and growth claims and their lack of supporting detail, and the review process and June 2026 deadline."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Ausschreibung",
+     "besser": "call for proposals"
+    }
+   ]
+  }
+ ],
+ "q": "Q007440",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:23:54"
+}

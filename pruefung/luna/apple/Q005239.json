@@ -1,0 +1,67 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "neue Disziplinen wie Bioengineering, Informatik und Materialwissenschaften früher bereits Veränderungen in Wissenschaft und Technik ermöglicht hätten",
+     "besser": "new disciplines such as bioengineering, computer science, and materials science had previously enabled changes in science and technology"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "auf einige Fachgebiete beschränkt bleiben",
+     "besser": "remain limited to certain fields"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "ob die Veränderungen eng begrenzt oder breit wirksam sind",
+     "besser": "whether the changes are narrowly confined or have broad effects"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Datengrundlage",
+     "besser": "underlying data"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005239",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:53:54"
+}

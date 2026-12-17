@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "kleinere und günstigere Ersatzmodelle",
+     "besser": "smaller and cheaper surrogate models"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "gleichmäßig trainierter visueller Klassifikatoren",
+     "besser": "uniformly trained visual classifiers"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "durch geschätzte Lernbarkeit",
+     "besser": "small surrogate models can guide the selection of training data using estimated learnability"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Lernbarkeitswerte",
+     "besser": "learnability scores"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Autoren erklären",
+     "besser": "The authors explain"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "das Training ... deutlich effizienter macht",
+     "besser": "makes the training ... significantly more efficient"
+    }
+   ]
+  }
+ ],
+ "q": "Q005538",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:52:53"
+}

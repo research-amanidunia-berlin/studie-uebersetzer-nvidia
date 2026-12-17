@@ -1,0 +1,89 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Verfassenden erkennen mögliche große Vorteile fortgeschrittener KI an.",
+     "besser": "The authors recognize the potentially significant benefits of advanced AI."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Aufnahme in die Autorinnen- und Autorenliste bedeutet nicht, dass jede Person sämtliche Aussagen unterstützt oder dass ihre jeweilige Organisation diese billigt.",
+     "besser": "The text also notes that inclusion in the author list does not mean that every contributor supports all the statements or that their organization endorses them."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der vorliegende Auszug enthält keine ausführliche Darstellung der vorgeschlagenen Regelungen oder ihrer Umsetzung.",
+     "besser": "The excerpt does not provide a detailed account of the proposed regulations or their implementation."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsstandards",
+     "besser": "safety standards"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety assessments"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsanforderungen",
+     "besser": "safety requirements"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Autorinnen- und Autorenliste gilt laut Text nicht als Zustimmung aller Mitwirkenden zu sämtlichen Aussagen oder als Zustimmung ihrer Organisationen.",
+     "besser": "According to the text, inclusion in the author list does not mean that every contributor endorses all the statements or that their organizations endorse them."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "safety assessments"
+    }
+   ]
+  }
+ ],
+ "q": "Q008605",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:24:18"
+}

@@ -1,0 +1,98 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Gespräche um Informationen ergänzen",
+     "besser": "supplement conversations with information"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "aus einer Gliederung eine Präsentation zu erstellen",
+     "besser": "creating a presentation from an outline"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Das Apps SDK befindet sich demnach in der Beta.",
+     "besser": "According to the report, the Apps SDK is in beta."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "über das Werkzeugmenü",
+     "besser": "through the tool menu"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "OpenAI erklärt, außerdem zu erproben, passende Apps anhand von Gesprächskontext, Nutzungsmustern und Präferenzen vorzuschlagen und Nutzenden Möglichkeiten für Feedback zu geben.",
+     "besser": "OpenAI also says it is testing ways to suggest appropriate apps based on conversation context, usage patterns, and preferences, and to give users opportunities to provide feedback."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "ein Verzeichnis zu ihrer Entdeckung",
+     "besser": "a directory for discovering them"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Prüf-",
+     "besser": "review"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "über das Werkzeugmenü",
+     "besser": "through the tool menu"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Angaben zu Verbindung, Tests, Verzeichnis und Länder-Verfügbarkeit",
+     "besser": "details about the connection, testing, directory listing, and country availability"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "wie sie umgesetzt wurden oder wirken",
+     "besser": "how they have been implemented or what impact they have"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q007611",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:40:21"
+}

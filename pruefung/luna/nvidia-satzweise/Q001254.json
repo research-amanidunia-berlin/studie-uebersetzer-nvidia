@@ -1,0 +1,84 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„Biologit“",
+     "besser": "“Biologit”"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„Außerdem führt er Anbieter … auf.“",
+     "besser": "“It also lists providers …”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„Biologit“",
+     "besser": "“Biologit”"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„Aussagen zum angekündigten Artikel sind daraus nicht möglich.“",
+     "besser": "“No conclusions about the announced article can be drawn from this excerpt.”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„Biologit“",
+     "besser": "“Biologit”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„Biologit“",
+     "besser": "“Biologit”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„angekündigten Bericht“",
+     "besser": "“announced report”"
+    }
+   ]
+  }
+ ],
+ "q": "Q001254",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:18:30"
+}

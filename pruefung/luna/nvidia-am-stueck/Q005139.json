@@ -1,0 +1,63 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "„laut Abstract“ beim distributionellen RL und den Dopaminreaktionen",
+     "besser": "“According to the abstract, this approach better explains dopamine responses.”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "„Der Auszug berichtet“ und „im vorliegenden Abstract-Auszug“",
+     "besser": "“The excerpt reports …; methods and evidence are not included in the present abstract excerpt.”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der zweite Absatz berichtet, dass distributionelles RL auch Reaktionen im präfrontalen Kortex besser erklärt, deutet dies als möglichen verbreiteten Mechanismus des belohnungsgeleiteten Lernens und sagt, dass Vorgehen, konkrete Belege und Einschränkungen fehlen und die Schlussfolgerung deshalb nicht näher geprüft werden kann.",
+     "besser": "Ergänzen: “The authors report that distributional RL also better explains responses in the prefrontal cortex. They see this as evidence that it may be a widespread mechanism of reward-driven learning. The excerpt provides neither the procedure nor specific evidence or limitations, so the conclusion cannot be examined further based on the text provided.”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005139",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:22:20"
+}

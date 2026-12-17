@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "KI eine wichtige Rolle beim Weg aus beruflicher und finanzieller Not zu",
+     "besser": "AI an important role in the author’s way out of professional and financial hardship"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Nach eigener Recherche habe er KI-Apps ... eingesetzt.",
+     "besser": "After doing his own research, he says he used AI apps ..."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "das ihm Einnahmen sowie einen ersten Schritt zu finanzieller Stabilität und persönlicher Zufriedenheit gebracht habe",
+     "besser": "which generated income for him and marked a first step toward financial stability and personal satisfaction"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-gestützte Apps",
+     "besser": "AI-powered apps"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "nach seiner Darstellung",
+     "besser": "according to his account"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Schreibassistenten hätten ihn ... unterstützt",
+     "besser": "He says writing assistants helped him ..."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Schließlich habe er ein kleines Onlinegeschäft aufgebaut",
+     "besser": "Finally, he built a small online business"
+    }
+   ]
+  }
+ ],
+ "q": "Q010971",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:41:33"
+}

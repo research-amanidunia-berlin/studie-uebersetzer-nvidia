@@ -1,0 +1,77 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "iOS-Home-Screen-Schnellaktionen",
+     "besser": "iOS Home Screen quick actions"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "SF-Symbol-Favoriten-App",
+     "besser": "app for favoriting SF Symbols"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "zur Build-Zeit",
+     "besser": "at build time"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "SF-Symbolsammlung",
+     "besser": "SF Symbols collection"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "zuletzt besuchte Ansicht",
+     "besser": "most recently visited view"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Symbolansicht",
+     "besser": "SF Symbol view"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q010579",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:54:57"
+}

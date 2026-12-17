@@ -1,0 +1,114 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der vorliegende Berichtsauszug",
+     "besser": "The present excerpt from the report"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Er begründet die Bedeutung des Themas",
+     "besser": "The excerpt explains the importance of the topic"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "KI-Sicherheit meint hier vor allem technische Forschung",
+     "besser": "Here, AI safety primarily refers to technical research"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheitsforschung",
+     "besser": "AI safety research"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Abbildungsreferenz",
+     "besser": "a figure reference"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Auszug",
+     "besser": "The excerpt"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheitsforschung",
+     "besser": "AI safety research"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheit",
+     "besser": "AI safety"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Robustheitsforschung zu gezielten Angriffen und unbeabsichtigten Fehlern",
+     "besser": "robustness research on targeted attacks and unintended errors"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "welche Arbeiten besonders einflussreich sind",
+     "besser": "which works are particularly influential"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Interpretierbarkeit als Hilfe beim Vorhersagen und Verstehen von Ergebnissen",
+     "besser": "interpretability as an aid to predicting and understanding results"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Auszug",
+     "besser": "The excerpt"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheitsforschung",
+     "besser": "AI safety research"
+    }
+   ]
+  }
+ ],
+ "q": "Q005201",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:38:34"
+}

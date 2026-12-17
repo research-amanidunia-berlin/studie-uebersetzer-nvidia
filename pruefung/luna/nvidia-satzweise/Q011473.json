@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Deep Links sind laut Autor URLs",
+     "besser": "According to the author, deep links are URLs"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eines eigenen URL-Schemas",
+     "besser": "a custom URL scheme"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Wenn der Link die App öffnet, könne SwiftUI ihn ebenfalls über `onOpenURL` behandeln.",
+     "besser": "If the link opens the app, SwiftUI could also handle it through `onOpenURL`."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "eine `apple-app-site-association`-Datei",
+     "besser": "an `apple-app-site-association` file"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Für die Navigation ab iOS 16 zeigt der Beitrag `NavigationStack` und `NavigationPath`",
+     "besser": "For navigation starting with iOS 16, the article shows how to use `NavigationStack` and `NavigationPath`"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Universal Links erfordern laut Bericht Associated Domains",
+     "besser": "According to the report, Universal Links require Associated Domains"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "eine `apple-app-site-association`-Datei auf der eigenen Domain",
+     "besser": "an `apple-app-site-association` file on their own domain"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011473",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:41:54"
+}

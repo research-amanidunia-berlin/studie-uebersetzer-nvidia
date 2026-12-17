@@ -1,0 +1,88 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "dabei entstehen Zielkonflikte",
+     "besser": "this creates trade-offs"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Text ordnet seine Empfehlungen in zwei Bereiche: die allgemeine Gestaltung einer Fairnessprüfung und die spezifische Umsetzung von DPFS. Fairnessprüfungen sollten laut Bericht als Organisationsaufgabe behandelt werden: Sie benötigen Zeit, Fachwissen, technische Ressourcen und Unterstützung durch Führungskräfte. Systeme sollten vor und nach ihrer Einführung geprüft werden; erkannte Probleme müssen organisatorisch bearbeitet werden können. Fachleute für soziale Ungleichheit und qualitative Forschung sowie betroffene Gemeinschaften können dabei helfen, Fragestellungen und Vorgehen inklusiver zu gestalten. Dafür seien klare Kommunikation, Vertrauen und gegebenenfalls eine Vergütung externer Mitwirkender wichtig.",
+     "besser": "The text divides its recommendations into two areas: the general design of a fairness audit and the specific implementation of DPFS. According to the report, fairness audits should be treated as an organizational responsibility: they require time, expertise, technical resources, and support from leadership. Systems should be audited before and after deployment, and organizations must be able to address identified problems. Experts in social inequality and qualitative research, along with affected communities, can help make the questions and approach more inclusive. Clear communication, trust, and, where appropriate, compensation for external contributors are important."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht betont, dass Fairness je nach Kontext unterschiedlich verstanden und statistisch gemessen wird. Beispiele sind die 80-Prozent-Regel, Vorhersageparität und demografische Parität; keine dieser Kennzahlen bildet laut Text alle sozialen Vorstellungen von Fairness ab. Organisationen sollten ihre gewählte Definition begründen und transparent machen. Auch demografische Kategorien seien kontextabhängig. Unpassende Kategorien oder Erhebungsverfahren könnten Menschen falsch einordnen, ihre Selbstbeschreibung verfehlen oder Gruppen in den Daten unsichtbar machen.",
+     "besser": "The report emphasizes that fairness is understood and measured statistically in different ways depending on context. Examples include the 80 percent rule, predictive parity, and demographic parity; according to the text, none of these metrics captures all social understandings of fairness. Organizations should explain and be transparent about the definition they choose. Demographic categories also depend on context. Inappropriate categories or data collection methods could misclassify people, fail to reflect how they describe themselves, or make groups invisible in the data."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Bei der Datenerhebung stellt der Bericht direkte Abfragen mit vorgegebenen Kategorien, offene Selbstbeschreibungen und demografische Schlussfolgerungen gegenüber. Diese Wege haben jeweils Nachteile: Vorgegebene Kategorien können Menschen ausschließen; offene Antworten erschweren möglicherweise die Auswertung; abgeleitete Merkmale können Selbstbestimmung einschränken und Fehlklassifikationen erzeugen. Der Text empfiehlt informierte, zugängliche Einwilligung mit verständlichen Angaben zu Zweck und Aufbewahrungsdauer, einfachen Möglichkeiten zum Widerruf sowie gezielter Ansprache unterrepräsentierter Gruppen. DPFS könne Risiken zentral gespeicherter Rohdaten mindern, beseitige aber nicht sämtliche sozialen Risiken.",
+     "besser": "For data collection, the report compares direct questions with predefined categories, open-ended self-descriptions, and demographic inferences. Each approach has drawbacks: predefined categories can exclude people; open-ended answers may be harder to analyze; and inferred attributes can limit self-determination and lead to misclassification. The text recommends informed, accessible consent with clear information about purpose and retention period, easy ways to withdraw consent, and targeted outreach to underrepresented groups. DPFS may reduce the risks of centrally stored raw data, but does not eliminate all social risks."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Für die technische Ausgestaltung vergleicht der Bericht lokale mit zentraler differentieller Privatsphäre. Bei lokaler differentieller Privatsphäre wird Rauschen vor der Übermittlung auf dem Gerät hinzugefügt; Rohdaten verlassen das Gerät nicht. Zentral hinzugefügtes Rauschen setzt dagegen voraus, dass die zentrale Stelle zunächst Rohdaten erhält und entsprechend mehr Vertrauen benötigt. Als zusätzliche Schutzmaßnahme empfiehlt der Text sichere Aggregation.",
+     "besser": "For the technical design, the report compares local and central differential privacy. With local differential privacy, noise is added on the device before transmission; raw data never leave the device. By contrast, central noise addition requires the central party to receive raw data first and therefore requires greater trust. The text recommends secure aggregation as an additional safeguard."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Datenschutzparameter Epsilon steuert den Zielkonflikt: Ein kleinerer Wert bedeutet stärkeren Datenschutz, kann aber die Genauigkeit verschlechtern und insbesondere kleine Gruppen in Analysen weniger sichtbar machen. Ein größerer Wert kann genauere Ergebnisse ermöglichen, schwächt jedoch den Datenschutz. Laut Bericht gibt es keine allgemeingültige optimale Einstellung; entscheidend seien Risiken, gewünschter Schutz, Analysebedarf und die Bedürfnisse besonders gefährdeter Gruppen. Auch Abfragen müssten begrenzt, geprüft und auf den Zweck abgestimmt werden, da zu viele oder zunehmend spezifische Abfragen Risiken wie übermäßige Datennutzung und mögliche Wiedererkennung erhöhen könnten. Schließlich müsse die Aufbewahrungsdauer festgelegt werden: kurze Fristen können die Analyse kleiner Gruppen erschweren, lange Fristen die wiederholte Nutzung und Wiedererkennung begünstigen. Der Text bietet Empfehlungen und beschreibt Abwägungen; er berichtet keine vergleichende Wirksamkeitsprüfung eines konkreten Systems.",
+     "besser": "The privacy parameter epsilon governs the trade-off: a smaller value means stronger privacy, but can reduce accuracy and make small groups less visible in analyses. A larger value may enable more accurate results but weakens privacy. According to the report, there is no universally optimal setting; the relevant factors are risks, the desired level of protection, analytical needs, and the needs of especially vulnerable groups. Queries must also be limited, reviewed, and aligned with their purpose, since too many or increasingly specific queries could increase risks such as excessive data use and possible re-identification. The retention period must also be set: short periods can make it harder to analyze small groups, while long periods can encourage repeated use and re-identification. The text offers recommendations and describes trade-offs; it does not report a comparative effectiveness evaluation of a specific system."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "dabei bleiben Zielkonflikte zwischen Privatsphäre, Genauigkeit und Sichtbarkeit kleiner Gruppen bestehen",
+     "besser": "trade-offs between privacy, accuracy, and the visibility of small groups remain"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht empfiehlt lokale differentielle Privatsphäre mit sicherer Aggregation, weil dabei Rohdaten auf den Geräten bleiben. Epsilon, Abfragen und Aufbewahrungsdauer müssen sorgfältig gewählt werden: Mehr Datenschutz kann Genauigkeit mindern und kleine Gruppen unsichtbar machen; längere Speicherung oder viele Abfragen können Privatsphäre gefährden. Eine allgemeingültige optimale Abwägung gibt es laut Bericht nicht. Der Text liefert Empfehlungen und Zielkonflikte, aber keine Wirksamkeitsprüfung eines konkreten Systems.",
+     "besser": "The report recommends local differential privacy with secure aggregation, since raw data remain on the devices. Epsilon, queries, and the retention period must be chosen carefully: stronger privacy can reduce accuracy and make small groups invisible; longer retention or many queries can threaten privacy. According to the report, there is no universally optimal trade-off. The text provides recommendations and describes trade-offs, but does not evaluate the effectiveness of a specific system."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001151",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:18:51"
+}

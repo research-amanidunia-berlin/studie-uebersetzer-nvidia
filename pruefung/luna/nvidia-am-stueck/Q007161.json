@@ -1,0 +1,84 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Rahmen ist eines von zwei Vorhaben, die für den GPAI-Gipfel im Dezember vorbereitet werden. [sowie die Beschreibung des zweiten Vorhabens]",
+     "besser": "Übersetzen und ergänzen: The framework is one of two initiatives being prepared for the GPAI summit in December. The second examines the role of data in AI, including where additional data could help and possible harms from data collection, use, or restricted access."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Laut Beitrag wurde der Rahmen unter Leitung von Christiane Wendehorst mit Unterstützung zweier wissenschaftlicher Mitarbeiter entwickelt. [sowie Entwicklung, vier Inhaltsbereiche und Roadmap]",
+     "besser": "Die Angaben zur Leitung, den zwei wissenschaftlichen Mitarbeitenden, dem gemeinsamen Entstehungsprozess und den vier Bereichen des Entwurfs einschließlich der technischen, rechtlichen und organisatorischen Ansätze übersetzen."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Autorinnen und Autoren bezeichnen den Rahmen ausdrücklich als vorläufig und wollen ihn als fortlaufend anpassbares Dokument weiterentwickeln. [sowie öffentliche Konsultation, Einreichungswege und Frist]",
+     "besser": "Übersetzen und ergänzen: The authors explicitly describe the framework as provisional and intend to keep developing it as an adaptable document. The beta release opens a public consultation; comments could be submitted in the document or by email to the responsible Montréal centre by November 17."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Zur ergänzenden Untersuchung der Rolle von Daten in der KI nennt der Beitrag ein von der Universität Edinburgh geleitetes Konsortium aus Informatik, Digital Curation Centre und Trilateral Research. [sowie Workshopthemen, Teilnehmende und Hinweis auf fehlende Endergebnisse]",
+     "besser": "Die Angaben zum Konsortium, zu Sprachsystemen und unterrepräsentierten Sprachen, zu Fachleuten aus Ruanda und Indien sowie dazu, dass weder endgültige Forschungsergebnisse noch eine abgeschlossene oder evaluierte Fassung vorliegen, übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "this post"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The post"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The post"
+    }
+   ]
+  }
+ ],
+ "q": "Q007161",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:23:39"
+}

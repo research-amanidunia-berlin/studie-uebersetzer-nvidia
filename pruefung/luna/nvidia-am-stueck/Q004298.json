@@ -1,0 +1,114 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab „Der Ausschluss verändert die Vergleichbarkeit mit älteren Ergebnissen“ fehlen die restlichen Aussagen: zu den drei weiteren Modellen, den neuen Vergleichswerten, Astras Ergebnissen ohne die Karte, den Multi-Agenten-Versuchen und den geplanten Änderungen an EBR-bench.",
+     "besser": "Den ausgelassenen Rest übersetzen, einschließlich der Ergebnisse und Einschränkungen der Versuche sowie der geplanten Änderungen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "EBR-bench",
+     "besser": "EBR-bench"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Kleine Multi-Agenten-Versuche erhöhten teils die Deckvielfalt",
+     "besser": "Small multi-agent experiments sometimes increased deck diversity"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "taktischer Ermüdungsvermeidung",
+     "besser": "tactical fatigue management"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "erreichte als Bestwert 20",
+     "besser": "achieved a best score of 20"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "blieb weiterhin deutlich vor früheren Modellen",
+     "besser": "remained well ahead of previous models"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Effekte wiesen in unterschiedliche Richtungen; Epoch will ältere Ergebnisse nicht flächendeckend neu berechnen.",
+     "besser": "Add that the effects varied in direction and that Epoch will not recalculate older results across the board."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Insgesamt standen wie im Einzelagenten-Versuch zehn Durchläufe zur Verfügung; die Versuche bildeten keinen großen Agentenschwarm ab.",
+     "besser": "The experiments allowed up to four subagents and ten runs, and did not represent a large agent swarm."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Zwei unterschiedliche Einstellungen für Kompaktierung sollen nicht mehr parallel getestet und Läufe mit 18 Partien eingestellt werden.",
+     "besser": "Add that two compaction settings will no longer be tested in parallel and runs with 18 games will be discontinued."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Autoren bezeichnen diese Anpassungen als letzte Änderungen an EBR-bench und wollen danach komplexere Spiele zur Bewertung von KI-Fähigkeiten nutzen.",
+     "besser": "Add that the authors describe these as EBR-bench’s final changes and plan to use more complex games afterward."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "eine von GPT-6 Astra ausgenutzte Karte",
+     "besser": "a card exploited by GPT-6 Astra"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "EBR-bench",
+     "besser": "EBR-bench"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Multi-Agenten erhöhten in kleinen Versuchen eher die Deckvielfalt als die Punktzahlen",
+     "besser": "Small multi-agent trials tended to increase deck variety more than scores"
+    }
+   ]
+  }
+ ],
+ "q": "Q004298",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:21:09"
+}

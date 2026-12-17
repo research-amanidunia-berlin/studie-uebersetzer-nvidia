@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz über Tadao Nagasaki und den Aufbau des lokalen Teams.",
+     "besser": "Add the paragraph explaining that Tadao Nagasaki will lead OpenAI Japan’s commercial and market activities and build a local team."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz über das GPT‑4-Modell, seine Eigenschaften, die geplante API-Verfügbarkeit und das Speak-Beispiel mit den Kennzahlen 2,8-mal und 47 Prozent.",
+     "besser": "Add the paragraph covering the model’s Japanese-language performance, cost efficiency, speed, planned API availability, and the reported Speak results."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz über Daikin, Rakuten, TOYOTA Connected, Yokosuka City und das Netzwerk aus 21 Kommunen.",
+     "besser": "Add the paragraph describing these organizations’ reported ChatGPT use and the Yokosuka network."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz über Japans KI-Politik, gesellschaftliche Herausforderungen und die Einschränkung, dass die Angaben nicht unabhängig geprüft oder methodisch näher erläutert wurden.",
+     "besser": "Add the paragraph covering Japan’s AI policy, rural depopulation and labor shortages, and the report’s caveats about the evidence and long-term effects."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„wegen seiner Bedeutung für Technologie“",
+     "besser": "“because of its importance in the technology sector”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„Landflucht“",
+     "besser": "“rural depopulation”"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„nicht unabhängig überprüft oder methodisch näher erläutert“",
+     "besser": "“not independently verified or explained in detail, and no detailed methodology is provided”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q007081",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:23:33"
+}

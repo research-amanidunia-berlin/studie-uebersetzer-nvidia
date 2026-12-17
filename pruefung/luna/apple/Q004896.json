@@ -1,0 +1,103 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Von den nicht allgemeinen, berufsbezogenen Nachrichten ordnen sie 43,5 Prozent Aufgaben außerhalb des Berufs der jeweiligen Nutzer zu.",
+     "besser": "They classify 43.5 percent of the non-general, job-related messages as concerning tasks outside the users’ respective professions."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Beschäftigten im Kundenerlebnis",
+     "besser": "customer experience employees"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Bei Beschäftigten aus dem Ingenieurwesen sind 18,5 Prozent ihrer Nachrichten aufgabenfremd",
+     "besser": "Among engineering employees, 18.5 percent of their messages concern tasks outside their profession."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Anteil berufsfremder Aufgaben",
+     "besser": "share of tasks outside the users’ professions"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "nach Darstellung der Autoren",
+     "besser": "according to the authors"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "erste Ausgabe einer Forschungsreihe",
+     "besser": "the first installment in a research series"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "kein nachgewiesener Wirkmechanismus",
+     "besser": "not a proven mechanism"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "der spezifischen, nicht allgemein verbreiteten Aufgaben",
+     "besser": "the specific tasks that are not common across professions"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Designaufgaben selten in Nachrichten anderer Gruppen erscheinen",
+     "besser": "design tasks rarely appear in messages from other groups"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Anteil berufsfremder Aufgaben",
+     "besser": "proportion of tasks outside the users’ professions"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Beschäftigte greifen auf Aufgaben anderer Berufe zurück",
+     "besser": "employees take on tasks from other professions"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q004896",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:53:06"
+}

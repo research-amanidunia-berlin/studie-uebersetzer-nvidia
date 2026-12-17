@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Aussagen zum angekündigten Artikel sind daraus nicht möglich.",
+     "besser": "No conclusions about the announced article can be drawn from it."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Biologit",
+     "besser": "Biologit"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "noch nicht klassifizierte Cookies",
+     "besser": "cookies that have not yet been classified"
+    }
+   ]
+  }
+ ],
+ "q": "Q001254",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:48:41"
+}

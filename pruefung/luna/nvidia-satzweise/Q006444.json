@@ -1,0 +1,108 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Er behandelt hier vor allem das in Xiamen entwickelte System …",
+     "besser": "It focuses primarily on the system developed in Xiamen …"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Dazu habe es große Datenmengen zusammengeführt …",
+     "besser": "To do this, the system reportedly combined large amounts of data …"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "… den Aufenthaltsort Verdachtsfälle nicht durchgehend erfassen …",
+     "besser": "… consistently record the treatment and whereabouts of suspected cases."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "… lokale Mitarbeitende Personen, denen Ärztinnen und Ärzte häusliche Beobachtung empfahlen, nicht zuverlässig in Echtzeit begleiten …",
+     "besser": "… local staff could not reliably monitor in real time the people whom doctors had advised to observe at home."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "… eine umfassende stadtweite Kontrolle der Präventionsarbeit erreicht …",
+     "besser": "… comprehensive city-wide control of prevention efforts had been achieved …"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "… als Behauptungen der dargestellten Quelle zu verstehen.",
+     "besser": "… understood as claims made by the source described in the report."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "… im Auszug nicht unabhängig belegt …",
+     "besser": "… not independently substantiated in the excerpt …"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "aufwendige Datenabgleiche",
+     "besser": "labor-intensive data matching"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Er beschreibt das COVID-19-Nachverfolgungssystem der Stadt Xiamen.",
+     "besser": "It describes the COVID-19 tracking system of the city of Xiamen."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Die Quelle schreibt ihm eine umfassende Steuerung der Präventionsarbeit in der Stadt zu …",
+     "besser": "The source credits the system with comprehensive management of prevention efforts in the city …"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "… Nachverfolgung von Menschen mit Fieber nach ihrem Besuch in Krankenhausambulanzen …",
+     "besser": "… follow-up of people with fever after visits to hospital outpatient clinics …"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "manueller Befragungen",
+     "besser": "manual interviews"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q006444",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:39:17"
+}

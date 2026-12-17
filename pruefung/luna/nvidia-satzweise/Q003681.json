@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Perceiver-Modelle",
+     "besser": "Perceiver models"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "ordne die latenten Zustände den letzten Elementen der Eingabe zu",
+     "besser": "assigns the latent states to the last elements of the input"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "weniger Echtzeit benötigt",
+     "besser": "requiring less computation time"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "der Blogbeitrag … enthält der Beitrag nicht",
+     "besser": "… are not included in the blog post"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Der Blogbeitrag … Der Beitrag",
+     "besser": "The blog post … The post"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Seine Leistungsangaben",
+     "besser": "its performance claims"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q003681",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:36:11"
+}

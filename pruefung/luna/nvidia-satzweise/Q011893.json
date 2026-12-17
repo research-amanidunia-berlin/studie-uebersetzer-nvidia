@@ -1,0 +1,87 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Autor Clive Thompson prüft Texte laut Beitrag sogar auf einem alten Computer.",
+     "besser": "According to the article, author Clive Thompson even reviews drafts on an old computer."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "laut Beitrag",
+     "besser": "According to the article"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Selbstlektorats-Checkliste",
+     "besser": "a self-editing checklist"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "eine Schreibgruppe",
+     "besser": "the article suggests forming a writing group"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Er prüfe Entwürfe gelegentlich auf einem alten Computer, damit sie sich weniger vertraut anfühlten.",
+     "besser": "He occasionally reviews drafts on an old computer so they feel less familiar."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Als einfachere Varianten nennt der Beitrag einen Schriftwechsel oder das Ausdrucken und Lesen auf Papier.",
+     "besser": "As simpler alternatives, the article mentions changing the font or printing the draft and reading it on paper."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Selbstlektorats-Checkliste",
+     "besser": "a self-editing checklist"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "den Entwurf zu stärken",
+     "besser": "to strengthen the draft"
+    }
+   ]
+  }
+ ],
+ "q": "Q011893",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:42:41"
+}

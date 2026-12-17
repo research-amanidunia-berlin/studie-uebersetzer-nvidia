@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "hochwertige, selbst verfasste Nachrichten",
+     "besser": "high-quality, self-written messages"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "der sich laut Artikel mit einer aktiven Chrome-Sitzung und Selenium handhaben lasse",
+     "besser": "which, according to the article, can be handled with an active Chrome session and Selenium"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Zufällige Nachrichten sieht er nur als Übung; … selbst formulierte, hochwertige Nachrichten",
+     "besser": "random messages as just an exercise; … self-written, high-quality messages"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "den automatisierbaren Teil einzugrenzen",
+     "besser": "identifying the part that can be automated"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Der Beitrag",
+     "besser": "The post"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "der eigenen Arbeitsaufgabe",
+     "besser": "a task of their own at work"
+    }
+   ]
+  }
+ ],
+ "q": "Q010205",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:40:57"
+}

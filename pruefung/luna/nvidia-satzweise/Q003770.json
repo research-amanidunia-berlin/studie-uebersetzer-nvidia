@@ -1,0 +1,114 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Der Bericht berichtet",
+     "besser": "The report states"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "aus Sozial- und Geisteswissenschaften",
+     "besser": "from the social sciences and humanities"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Zum genannten Stichtag, dem 30. November",
+     "besser": "As of 30 November"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Zum genannten Stichtag, dem 30. November",
+     "besser": "As of 30 November"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Dabei hebt er Staaten und Einrichtungen des Globalen Südens hervor.",
+     "besser": "It highlights countries and institutions of the Global South."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Die Aussagen und Zahlen werden hier als Angaben des Auszugs wiedergegeben",
+     "besser": "The statements and figures are reproduced here as information from the excerpt"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Auszug berichtet",
+     "besser": "The extract also describes"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "63 Prozent aus der Wissenschaft",
+     "besser": "63 per cent come from academia"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Zum Stand vom 30. November",
+     "besser": "As of 30 November"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Zum Stand vom 30. November",
+     "besser": "As of 30 November"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Arbeitsergebnisse der Gruppe",
+     "besser": "the group's results"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Zahlen und Bewertungen",
+     "besser": "Figures and assessments"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "enthält aber keine Darstellung ihrer Arbeitsergebnisse",
+     "besser": "but does not describe its results"
+    }
+   ]
+  }
+ ],
+ "q": "Q003770",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:36:17"
+}

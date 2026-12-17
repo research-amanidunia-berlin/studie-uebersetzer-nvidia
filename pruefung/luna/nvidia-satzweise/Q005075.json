@@ -1,0 +1,129 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "die Kosten und Laufzeit zu senken",
+     "besser": "reduce costs and runtime"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Seitentexten",
+     "besser": "page text"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimits",
+     "besser": "history limits"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlauf",
+     "besser": "history"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "öffentlichen Demokatalog",
+     "besser": "public demo catalog"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Durchlauf",
+     "besser": "run"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Gegenüber dem ursprünglichen Modell-B-Setup seien das 76-mal geringere geschätzte Modellkosten",
+     "besser": "Compared with the original Model B setup, this would mean estimated model costs 76 times lower"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die erfolgreichste Richtlinie ließ Screenshots bis zu einer Anzahl von 20 anwachsen und behielt beim Kürzen jeweils den neuesten.",
+     "besser": "allowed screenshots to accumulate up to 20 and, when trimming, kept the most recent screenshot"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "history limits"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "gegenüber dem ursprünglichen Ablauf",
+     "besser": "reduced estimated costs by a factor of 76 compared with the original process"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Seitentexten",
+     "besser": "page text"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "history limit"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Verlaufslimit",
+     "besser": "history limit"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "GPT‑6.1 Sol-Durchläufe",
+     "besser": "GPT-6.1 Sol runs"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "den Verlauf zwischenzuspeichern",
+     "besser": "caching the history"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "gegenüber dem ursprünglichen Ablauf",
+     "besser": "reduced estimated costs by a factor of 76 compared with the original process"
+    }
+   ]
+  }
+ ],
+ "q": "Q005075",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:38:12"
+}

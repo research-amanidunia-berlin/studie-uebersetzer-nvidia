@@ -1,0 +1,89 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Anpassung an andere Gebietsschemata",
+     "besser": "adaptation to other locales"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Buchstaben aus dem Wert entfernen ließen",
+     "besser": "letters could be removed from the value"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Zugleich schränkt er ein, dass Zahlen zwar in das Feld eingegeben werden können",
+     "besser": "At the same time, he qualifies this by noting that numbers can be entered into the field."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Gebietsschemata",
+     "besser": "locales"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Buchstaben würden aus dem gespeicherten Wert entfernt",
+     "besser": "letters would be removed from the stored value"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "andere Gebietsschemata",
+     "besser": "other locales"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Buchstaben aus dem gespeicherten Wert entfernt würden",
+     "besser": "letters would be removed from the stored value"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "werden nicht näher belegt",
+     "besser": "is not further substantiated"
+    }
+   ]
+  }
+ ],
+ "q": "Q011701",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:57:04"
+}

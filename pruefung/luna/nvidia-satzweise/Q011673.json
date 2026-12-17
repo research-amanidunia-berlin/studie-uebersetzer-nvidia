@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "dessen zuletzt gezeigte Version mit SwiftData gespeichert wird",
+     "besser": "whose most recently displayed version is saved using SwiftData"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "eine übergebene Abschlussfunktion",
+     "besser": "a passed-in completion function"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Eine Prüffunktion entscheidet",
+     "besser": "A check function decides"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Vorschau-Daten dienen dazu, die Ansicht im Entwicklungswerkzeug anzusehen.",
+     "besser": "Preview data lets the author inspect the view in the development tool."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Apple zugeschriebene Hinweise",
+     "besser": "guidelines attributed to Apple"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "dessen zuletzt gesehene Version",
+     "besser": "its most recently seen version"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "zeigt den Ablauf bei Abweichung erneut",
+     "besser": "shows the onboarding flow again if they differ"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011673",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:42:00"
+}

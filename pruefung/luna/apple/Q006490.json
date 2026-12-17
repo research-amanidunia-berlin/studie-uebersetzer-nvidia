@@ -1,0 +1,99 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "vertreten die Einschätzung, dass die chinesische Regierung dafür mehrere koordinierte Wege nutze",
+     "besser": "believe that the Chinese government uses several coordinated channels for this purpose"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Maßnahmen sollten vielmehr gezielt bestimmte Erwerbswege erschweren",
+     "besser": "Measures should instead specifically make certain acquisition routes more difficult"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "die Widerstandsfähigkeit ihrer Unternehmen",
+     "besser": "the resilience of their companies"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Auslandsstipendien",
+     "besser": "scholarships abroad"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Andrew Imbries",
+     "besser": "Andrew Imbrie's"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "ein Bildhinweis",
+     "besser": "a reference to an image"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Viele dieser Wege seien legal oder schwer zu überwachen.",
+     "besser": "Many of these methods are legal or operate outside clear legal boundaries, and are inadequately understood or monitored."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "besonders schützenswerte Technologien",
+     "besser": "technologies that warrant particular protection"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Marktverlusten",
+     "besser": "losses of market share"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "gezielter zu beobachten",
+     "besser": "monitoring ... more selectively"
+    }
+   ]
+  }
+ ],
+ "q": "Q006490",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:54:43"
+}

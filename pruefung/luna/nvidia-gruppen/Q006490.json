@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "leiten sie laut Zusammenfassung ab",
+     "besser": "according to the summary, they conclude"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "die Widerstandsfähigkeit ihrer Unternehmen",
+     "besser": "the resilience of their companies"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "einen Bildhinweis",
+     "besser": "a reference to an image"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "Andrew Imbries",
+     "besser": "Andrew Imbrie's"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Auszug empfiehlt, den Technologietransfer nach China gezielter zu beobachten",
+     "besser": "The excerpt recommends monitoring technology transfer to China more selectively"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Auszug empfiehlt",
+     "besser": "The excerpt recommends"
+    }
+   ]
+  }
+ ],
+ "q": "Q006490",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:53:29"
+}

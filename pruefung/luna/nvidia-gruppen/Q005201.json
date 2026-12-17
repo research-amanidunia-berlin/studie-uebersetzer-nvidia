@@ -1,0 +1,104 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der vorliegende Berichtsauszug",
+     "besser": "The present excerpt from the report"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsproblemen",
+     "besser": "AI safety problems"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "in Bereichen mit hohen Folgen",
+     "besser": "in high-stakes areas"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "die oft sehr zahlreichen Zahlen",
+     "besser": "the often very large number of values"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Methodikhinweise",
+     "besser": "methodological notes"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "eine Abbildungsreferenz",
+     "besser": "a reference to a figure"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "keine vollständige Gliederung aller KI-Sicherheitsforschung",
+     "besser": "does not constitute a complete taxonomy of all AI safety research"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Auswahl ist ausdrücklich nicht vollständig",
+     "besser": "The selection is explicitly not exhaustive"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "welche Arbeiten besonders einflussreich sind",
+     "besser": "which works are particularly influential"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Damit sollte untersucht werden, wie einschlägige Cluster wachsen",
+     "besser": "The map was to be used to examine how relevant clusters grow"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Sicherheitsforschung",
+     "besser": "AI safety research"
+    }
+   ]
+  }
+ ],
+ "q": "Q005201",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:52:28"
+}

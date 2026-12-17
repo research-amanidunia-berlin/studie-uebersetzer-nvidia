@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Der Bericht beschreibt drei mögliche Wirkungsweisen.",
+     "besser": "The report describes three possible mechanisms."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "politisches Kurzdossier",
+     "besser": "policy brief"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Die Suche solle mit bereitwilligen Infrastrukturbetreibern zusammenarbeiten.",
+     "besser": "The team should work with willing infrastructure operators."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Angreifer in industriellen Netzen lange Aufklärungsphasen benötigen",
+     "besser": "attackers in industrial networks require long reconnaissance phases"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "die Verteidiger zum Entdecken ihrer Aktivitäten nutzen könnten",
+     "besser": "which defenders could use to discover their activity"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Der vorliegende Text ist ein inhaltlicher Auszug des Berichts.",
+     "besser": "This text is an excerpt from the report."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Er empfiehlt besseren Schutz industrieller Datenarchive.",
+     "besser": "The report recommends better protection for industrial data archives."
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q004571",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:37:23"
+}

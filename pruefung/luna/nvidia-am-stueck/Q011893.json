@@ -1,0 +1,92 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Medium-Beitrag",
+     "besser": "The Medium article"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Der Medium-Beitrag",
+     "besser": "The Medium article"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "einen Schriftwechsel",
+     "besser": "changing the font"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "für jeden Absatz festgehalten, was die einzelnen Sätze zum Fortgang des Textes beitragen",
+     "besser": "for each paragraph, the contribution each sentence makes to the text's progression is noted"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Medium-Beitrag",
+     "besser": "The Medium article"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Der Medium-Beitrag",
+     "besser": "The Medium article"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Beitrag stellt diese Methoden als Anregungen vor, vergleicht ihre Wirksamkeit aber nicht.",
+     "besser": "The post presents these methods as suggestions but does not compare their effectiveness."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die erwähnte Checkliste ist nur verlinkt, nicht abgedruckt.",
+     "besser": "The checklist mentioned is linked to but not reproduced."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der bereitgestellte Bericht enthält den vollständigen Artikel.",
+     "besser": "The report provided contains the full article."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011893",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:26:33"
+}

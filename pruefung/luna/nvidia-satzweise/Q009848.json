@@ -1,0 +1,118 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„KI-generierter Code“; „Da KI …“",
+     "besser": "“AI-generated code”; “Since AI …”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„Prüfung, Fehlersuche“",
+     "besser": "“review, debugging”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„längere Prüfungen“",
+     "besser": "“longer reviews”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„KI-Ausgaben“",
+     "besser": "“AI outputs”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„Der Beitrag folgert nicht, dass KI Entwickler ersetzt.“",
+     "besser": "“The article does not conclude that AI will replace developers.”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Vielmehr verändere sie die Arbeit“",
+     "besser": "“Rather, it changes the way developers work.”"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "„Code lasse sich leichter schreiben, aber möglicherweise schwieriger langfristig pflegen.“",
+     "besser": "“code is easier to write, but may be more difficult to maintain in the long term.”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„KI-Ausgaben kritisch zu prüfen, umfassend zu testen“",
+     "besser": "“critically reviewing AI outputs and testing them thoroughly”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„laut seiner Darstellung“",
+     "besser": "“According to his account”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "„durchschnittlich nur 28 Prozent des erzeugten Codes auf KI“",
+     "besser": "“AI accounted for only 28 percent of the code generated, on average.”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„Andrade … Er stützt sich auf zitierte Umfragen, Studien und eigene Erfahrungen“",
+     "besser": "“Andrade bases this assessment on cited surveys, studies, and his own experiences.”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„KI-Ausgaben kritisch prüfen“",
+     "besser": "“critically review AI outputs”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„Weiterbildung sowie Mentoring erhalten“",
+     "besser": "“while also maintaining training and mentoring for developers.”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„Prüfung“",
+     "besser": "“review”"
+    }
+   ]
+  }
+ ],
+ "q": "Q009848",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:40:36"
+}

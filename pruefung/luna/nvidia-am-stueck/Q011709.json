@@ -1,0 +1,74 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Anleitung ergänzt einen PUT-Endpunkt unter `/api/example-object` in einem Vapor-Controller. Beim Aufruf wird der Anfrageinhalt zunächst als `ExampleObject` dekodiert. Anschließend sucht der Code anhand der übermittelten ID nach dem bestehenden Datensatz. Findet er keinen, wirft er einen HTTP-Fehler mit dem Status „Not Found“. Findet er einen, übernimmt er die ID und die beiden Felder aus dem übermittelten Objekt, speichert den geänderten Datensatz in der Datenbank und gibt bei Erfolg den Status „OK“ zurück.",
+     "besser": "The guide adds a PUT endpoint at `/api/example-object` to a Vapor controller. When called, it first decodes the request body as an `ExampleObject`, then searches for an existing record using the submitted ID. If no record is found, it throws an HTTP error with a “Not Found” status. If one is found, it copies the ID and both fields from the submitted object, saves the updated record to the database, and returns “OK” on success."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Damit beschreibt der Beitrag einen konkreten Ablauf zum Ersetzen der gezeigten Modellwerte. Er behandelt weder die Erstellung der Migration noch weitere Aspekte wie Validierung, Zugriffsschutz oder ein abweichendes Verhalten für PATCH. Solche Themen werden im Bericht nicht erläutert; die Anleitung beschränkt sich auf das Beispielmodell und den grundlegenden Update-Endpunkt.",
+     "besser": "This describes a specific process for replacing the shown model values. The post does not cover creating the migration or other topics such as validation, access control, or different behavior for PATCH. These topics are not explained; the guide is limited to the example model and the basic update endpoint."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "wird „Not Found“ ausgelöst",
+     "besser": "a “Not Found” error is raised"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Andernfalls übernimmt er die Werte aus der Anfrage in den gefundenen Datensatz",
+     "besser": "Otherwise, it copies the values from the request to the found record"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Datensatz",
+     "besser": "record"
+    }
+   ]
+  }
+ ],
+ "q": "Q011709",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:26:05"
+}

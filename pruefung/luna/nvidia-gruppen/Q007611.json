@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Abläufe in Gesprächen begonnene ... in der realen Welt abschließen",
+     "besser": "completing real-world workflows that were started in conversations"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "aus einer Gliederung eine Präsentation zu erstellen",
+     "besser": "creating a presentation from an outline"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "ein Verzeichnis zu ihrer Entdeckung",
+     "besser": "a directory for discovering them"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "über das Werkzeugmenü",
+     "besser": "through the tools menu"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Angaben zu Verbindung (MCP-Verbindung)",
+     "besser": "details about the MCP connection"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "OpenAI Developer Platform",
+     "besser": "the OpenAI Developer Platform"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q007611",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:54:18"
+}

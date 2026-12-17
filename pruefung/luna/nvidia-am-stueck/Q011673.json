@@ -1,0 +1,88 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "dessen zuletzt gezeigte Version mit SwiftData gespeichert wird",
+     "besser": "whose most recently shown version is stored using SwiftData"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Als Gestaltungshinweise gibt der Bericht Apples Human Interface Guidelines wieder: Onboarding solle einfach verständlich sein, eine Option zum Überspringen anbieten und möglichst interaktiv gestaltet werden. Das Tutorial setzt jedoch einen konkreten Ablauf mit zwei Beispielseiten und einer Schaltfläche um; eine Überspringen-Funktion wird im gezeigten Code nicht ergänzt.",
+     "besser": "The report presents Apple’s Human Interface Guidelines as design guidance: onboarding should be easy to understand, offer a skip option, and be as interactive as possible. The tutorial implements a specific flow with two example pages and a button, but does not add a skip function in the shown code."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Zunächst definiert der Autor ein OnboardingItem-Datenmodell mit Symbolnamen, Titel und Untertitel. Eine SwiftUI-Ansicht stellt diese Angaben in einer ScrollView dar. Die ScrollView soll laut Autor auch bei besonders großen bevorzugten Schriftgrößen ausreichend Platz für den Inhalt bieten. Vorschau-Daten dienen dazu, die Ansicht im Entwicklungswerkzeug anzusehen.",
+     "besser": "The author first defines an OnboardingItem data model with symbol names, a title, and a subtitle. A SwiftUI view displays these in a ScrollView, which the author says provides enough room for the content even at especially large preferred font sizes. Preview data lets developers view the screen in the development tool."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Für die Versionsverwaltung legt das Beispiel ein SwiftData-Modell OnboardingVersion mit einer eindeutigen ID und einer Versionsnummer als Text an. Eine standardmäßige ID soll dafür sorgen, dass höchstens ein Datensatz für das Onboarding existiert, sofern dieser Standardwert nicht überschrieben wird. Das Modell wird dem Model Container der App hinzugefügt. Eine separate Onboarding-Ansicht verwendet eine paginierte TabView: Nutzer können zwischen zwei Seiten wischen oder mit „Next“ weitergehen. Auf der letzten Seite wechselt die Schaltfläche zu „Done“ und ruft eine übergebene Abschlussfunktion auf.",
+     "besser": "For version tracking, the example creates a SwiftData model, OnboardingVersion, with a unique ID and a version number stored as text. A default ID is intended to ensure that at most one onboarding record exists, unless that default is overridden. The model is added to the app’s Model Container. A separate onboarding view uses a paginated TabView: users can swipe between two pages or tap “Next.” On the last page, the button changes to “Done” and calls a supplied completion function."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Hauptansicht zeigt den Ablauf als Full-Screen-Cover. Beim Abschluss speichert die Funktion die aktuelle Onboarding-Version in SwiftData und schließt die Ansicht. Eine Prüffunktion entscheidet beim Erscheinen der Hauptansicht, ob das Onboarding gezeigt werden soll: Laut Beispiel wird es übersprungen, wenn die gespeicherte Version der aktuellen Versionsnummer entspricht, andernfalls wird es angezeigt. Eine Vorschau mit einem älteren Versionswert demonstriert den angezeigten Ablauf.",
+     "besser": "The main view presents the flow as a full-screen cover. On completion, the function saves the current onboarding version in SwiftData and closes the view. A check determines when the main view appears whether onboarding should be shown: in the example, it is skipped if the stored version matches the current version number and shown otherwise. A preview with an older version value demonstrates the flow."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht behauptet außerdem, Swift könne Versionszeichenfolgen wie „1.0.0“ und „0.0.0“ sinnvoll vergleichen und nennt Datumsangaben sowie Buchstaben als weitere Beispiele. Das Tutorial belegt diese Aussage nicht durch Tests oder eine Diskussion möglicher Randfälle. Es behandelt den konkreten Beispielaufbau; weitergehende Anforderungen an Onboarding, Überspringen, Datenmigration oder Fehlerbehandlung werden nicht ausgearbeitet.",
+     "besser": "The report also claims that Swift can meaningfully compare version strings such as “1.0.0” and “0.0.0,” and gives dates and letters as further examples. The tutorial does not support this claim with tests or a discussion of possible edge cases. It covers the specific example setup; broader requirements for onboarding, skipping, data migration, or error handling are not developed."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Apple zugeschriebene Hinweise",
+     "besser": "Guidance attributed to Apple"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Als Apple zugeschriebene Gestaltungshinweise nennt der Bericht Einfachheit, eine Überspringen-Option und Interaktivität. Die Überspringen-Option wird im Beispielcode allerdings nicht umgesetzt. Auch die Behauptung, Versionsnummern als Zeichenfolgen ließen sich sinnvoll vergleichen, wird nicht weiter geprüft oder hinsichtlich möglicher Grenzen erläutert.",
+     "besser": "The report cites simplicity, a skip option, and interactivity as design guidance attributed to Apple. However, the example code does not implement the skip option. The claim that version numbers stored as strings can be meaningfully compared is also not examined further or discussed in terms of possible limitations."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011673",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:26:03"
+}

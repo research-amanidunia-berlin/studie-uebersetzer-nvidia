@@ -1,0 +1,107 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "gezieltes Schlussfolgern",
+     "besser": "targeted reasoning"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "GPT‑4.5 liegt etwa bei GPQA, AIME ’24, MMMLU, MMMU und SWE‑Bench Verified über GPT‑4o",
+     "besser": "GPT‑4.5 scores roughly higher than GPT‑4o on GPQA, AIME ’24, MMMLU, MMMU, and SWE‑Bench Verified."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "bei SWE‑Bench Verified liegt es ebenfalls darunter",
+     "besser": "It also scores lower than o3-mini (high) on SWE‑Bench Verified."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "weniger Halluzinationen als Erwartung beziehungsweise Ergebnis eigener früher Tests",
+     "besser": "fewer hallucinations as an expectation or as a finding from its own earlier tests"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Systemkarte",
+     "besser": "system card"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Die Tabelle",
+     "besser": "the table"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "stellte den längerfristigen API-Betrieb zur Prüfung",
+     "besser": "put the long-term availability of the API offering under review"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "bat um Rückmeldungen zum besonderen Nutzen",
+     "besser": "asked for feedback on where it was particularly useful"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "als damalige Forschungsvorschau",
+     "besser": "as a research preview at the time"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "liegt GPT‑4.5 häufig über GPT‑4o, aber etwa bei GPQA, AIME ’24 und SWE‑Bench Verified unter o3-mini (high)",
+     "besser": "GPT‑4.5 often scores higher than GPT‑4o, but scores lower than o3-mini (high) on GPQA, AIME ’24, and SWE‑Bench Verified."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsprüfungen",
+     "besser": "Safety evaluations"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Systemkarte",
+     "besser": "system card"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005493",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:52:51"
+}

@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "wird Rauschen vor der Übermittlung auf dem Gerät hinzugefügt",
+     "besser": "noise is added on the device before transmission"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "kurze Fristen können die Analyse kleiner Gruppen erschweren",
+     "besser": "short retention periods can make it difficult to analyze small groups"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Zielkonflikte zwischen Privatsphäre, Genauigkeit und Sichtbarkeit kleiner Gruppen",
+     "besser": "trade-offs between privacy, accuracy, and the visibility of small groups"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Er empfiehlt inklusive, transparente Prüfverfahren sowie sorgfältige Entscheidungen",
+     "besser": "It recommends inclusive, transparent testing procedures as well as careful decisions"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "differenziell private föderierte Statistiken (DPFS)",
+     "besser": "differentially private federated statistics (DPFS)"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "vor und nach dem Einsatz",
+     "besser": "before and after deployment"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001151",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:49:44"
+}

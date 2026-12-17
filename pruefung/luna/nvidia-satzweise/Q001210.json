@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "eine von OpenAI so bezeichnete Aktivität",
+     "besser": "an activity OpenAI called “Fish Food”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Ihre Aufrufzahlen hätten stark variiert",
+     "besser": "Their view counts varied widely"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "dass die Reichweite eher mit der jeweiligen Followerzahl als mit der KI-Erstellung zusammenhing",
+     "besser": "that reach was more closely related to the respective follower count than to AI generation"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "kein Nachweis für die Ursache der Reichweitenunterschiede",
+     "besser": "not evidence of what caused the differences in reach"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "belegen laut Bericht keine Umsetzung vor Ort",
+     "besser": "do not prove that the campaigns were implemented on the ground"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Eine Serie von sechs gefundenen Tweets erzielte sehr unterschiedliche Aufrufzahlen",
+     "besser": "A series of six tweets that were found had widely varying view counts"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001210",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:18:13"
+}

@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Absätze ab „Besonders hebt Lamb Doug Shapiros Beitrag ‚Power Laws in Culture‘ hervor“ bis zum Ende des deutschen Textes.",
+     "besser": "Die fehlenden Absätze übersetzen und ergänzen: Sie behandeln Shapiros Beitrag, die weiteren Empfehlungen, die Bitte um Leserreaktionen sowie Umfang und Grenzen des Berichts."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Absätze ab „Weitere ausgewählte Beiträge handeln von Vielfalt in UX“ bis zum Ende des deutschen Textes.",
+     "besser": "Die fehlenden Absätze übersetzen und ergänzen: Sie nennen die weiteren Themen und Leserreaktionen sowie die Einordnung und Grenzen des Berichts."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„Medium-Leseempfehlung“",
+     "besser": "“Medium reading recommendation”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„zu großen Fragen“",
+     "besser": "“about big questions”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„Beiträge“",
+     "besser": "“stories”"
+    }
+   ]
+  }
+ ],
+ "q": "Q011876",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:26:05"
+}

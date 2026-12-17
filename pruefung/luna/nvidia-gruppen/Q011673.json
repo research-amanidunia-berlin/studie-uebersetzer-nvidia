@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Eine Vorschau mit einem älteren Versionswert demonstriert den angezeigten Ablauf.",
+     "besser": "A preview with an older version value demonstrates the onboarding flow."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Versionszeichenfolgen wie „1.0.0“ und „0.0.0“",
+     "besser": "version strings such as \"1.0.0\" and \"0.0.0\""
+    },
+    {
+     "art": "sprache",
+     "deutsch": "die Ansicht im Entwicklungswerkzeug anzusehen",
+     "besser": "to inspect the view in the development environment"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Apple zugeschriebene Hinweise",
+     "besser": "Guidance attributed to Apple"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Autor begründet die Aktualisierung gegenüber einem älteren UserDefaults-Ansatz mit einer erforderlichen Info.plist-Angabe.",
+     "besser": "The author justifies the update over an older UserDefaults approach by noting that it required an Info.plist declaration."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011673",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:56:01"
+}

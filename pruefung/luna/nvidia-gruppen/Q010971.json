@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "nach eigener Darstellung mithilfe von KI",
+     "besser": "according to his own account, he used AI"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Werkzeuge entdeckt, die ... auch für Menschen ohne technischen Hintergrund nützlich seien",
+     "besser": "tools that, according to his account, were also useful for people without a technical background"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "weniger Ablenkung erlebt",
+     "besser": "be less distracted"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "das ihm Einnahmen sowie einen ersten Schritt zu finanzieller Stabilität und persönlicher Zufriedenheit gebracht habe",
+     "besser": "which provided him with income and marked a first step toward financial stability and personal satisfaction"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Ein persönlicher Bericht schreibt KI eine wichtige Rolle beim Weg aus beruflicher und finanzieller Not zu",
+     "besser": "A personal account credits AI with playing an important role in the author’s way out of professional and financial hardship"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Ein persönlicher Bericht ...",
+     "besser": "helping the author get out of professional and financial difficulties"
+    }
+   ]
+  }
+ ],
+ "q": "Q010971",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:55:34"
+}

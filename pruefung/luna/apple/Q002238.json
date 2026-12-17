@@ -1,0 +1,72 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "mit Auskunfts- und Löschrechten für bestimmte Daten",
+     "besser": "with rights to access information about certain data and to have it deleted"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "viele Anwendungen nach seiner Einschätzung früh entwickelt sind",
+     "besser": "many applications are, in its view, still at an early stage"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "bei Einstellungen",
+     "besser": "in hiring"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Auskunft über erhobene Daten und deren Verwendung",
+     "besser": "allows people, under certain conditions, to obtain information about the data collected and how it is used"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Der Text berichtet zudem über beginnende Regulierung.",
+     "besser": "The text also reports on emerging regulation."
+    }
+   ]
+  }
+ ],
+ "q": "Q002238",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:51:10"
+}

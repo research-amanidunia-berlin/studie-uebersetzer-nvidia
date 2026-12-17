@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der bereitgestellte Bericht ist ein Auszug: Er enthält nur das Abstract sowie Angaben zu Autorinnen und Autoren und zum Veröffentlichungsort, nicht den vollständigen Artikel.",
+     "besser": "The report provided is an excerpt: it contains only the abstract, along with information about the authors and the publication venue, not the full article."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "löst Aufgaben möglichst leistungsfähig",
+     "besser": "solves tasks as effectively as possible"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Verfassenden argumentieren, dass der Einsatz von KI die Bedingungen selbst verändert. Dadurch könnten sich die historischen Datenverteilungen von den späteren Einsatzbedingungen unterscheiden. Sie beschreiben daraus entstehende Abweichungen zwischen Training, Test und Einsatz als ein selbstuntergrabendes Merkmal einseitiger Optimierung: Ein System, das auf eine zunächst gegebene Umgebung optimiert wurde, kann die Voraussetzungen seiner eigenen Leistung verändern. Als Gegenentwurf fordern sie einen Forschungsansatz, der gegenseitige Abhängigkeit und Kooperation als grundlegende Gestaltungsbedingungen berücksichtigt. Kooperation wird dabei nicht bloß als weitere Aufgabe verstanden, die ein einzelner Agent lösen soll. Sie wird als Prozess beschrieben, in dem mehrere Beteiligte untereinander ein Gleichgewicht beziehungsweise eine gemeinsame Handlungsordnung finden. Als Konsequenzen nennen die Verfassenden dynamische Evaluationsumgebungen mit anpassungsfähigen Gegenparteien, die Berücksichtigung von Institutionen als grundlegenden Gestaltungselementen und den strukturellen Erhalt menschlicher Handlungsfähigkeit. Das Abstract formuliert diese Punkte als Forschungsprogramm. Es liefert im vorliegenden Auszug jedoch keine Einzelheiten zu Methoden, konkreten Experimenten oder Ergebnissen und belegt daher nicht, wie sich die vorgeschlagenen Ansätze praktisch bewähren. Als Veröffentlichungsort ist arXiv angegeben.",
+     "besser": "The authors argue that AI deployment changes the conditions themselves, potentially making historical data distributions differ from later deployment conditions. They describe the resulting discrepancies between training, testing, and deployment as a self-undermining feature of one-sided optimization: a system optimized for an initially given environment can change the conditions underlying its own performance. As an alternative, they call for a research approach that treats mutual dependence and cooperation as fundamental design conditions. Cooperation is not merely another task for a single agent to solve, but a process in which multiple participants find an equilibrium or shared order of action. They propose dynamic evaluation environments with adaptive counterparts, treating institutions as fundamental design elements, and structurally preserving human agency. The abstract presents these points as a research program, but the excerpt provides no details of methods, specific experiments, or results, and therefore does not establish how the proposed approaches work in practice. arXiv is listed as the publication venue."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der bereitgestellte Bericht ist nur ein Auszug: Er umfasst das Abstract sowie Angaben zu den Verfassenden und zum Veröffentlichungsort, nicht den vollständigen Artikel.",
+     "besser": "The report provided is only an excerpt: it includes the abstract and information about the authors and the publication venue, but not the full article."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "die eigenen Bedingungen",
+     "besser": "its own conditions"
+    }
+   ]
+  }
+ ],
+ "q": "Q004531",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:21:25"
+}

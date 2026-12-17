@@ -1,0 +1,83 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "über `UNNotificationResponse`",
+     "besser": "via `UNNotificationResponse`"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "eigene URL-Schemata",
+     "besser": "custom URL schemes"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "eigene Prüfung der Beispiele",
+     "besser": "its own evaluation of the examples"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Universal Links erfordern laut Bericht Associated Domains und eine `apple-app-site-association`-Datei auf der eigenen Domain.",
+     "besser": "According to the report, Universal Links require Associated Domains and an `apple-app-site-association` file hosted on the app’s domain."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Associated Domains",
+     "besser": "Universal Links require Associated Domains ..."
+    },
+    {
+     "art": "sprache",
+     "deutsch": "eine `apple-app-site-association`-Datei",
+     "besser": "an `apple-app-site-association` file"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "auf der eigenen Domain",
+     "besser": "on the app’s domain"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011473",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:56:22"
+}

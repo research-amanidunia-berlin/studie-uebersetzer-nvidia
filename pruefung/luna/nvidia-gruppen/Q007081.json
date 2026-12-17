@@ -1,0 +1,77 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "einen GPT‑4-Kunstmodell",
+     "besser": "a GPT-4 model"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "für Außenbeziehungen",
+     "besser": "for external relations"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Diese Kennzahlen werden als Ergebnis des Unternehmensbeispiels berichtet.",
+     "besser": "These figures are reported as results from the company example."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "erklärt, mit japanischer Regierung, Unternehmen und Forschungseinrichtungen sichere KI-Werkzeuge für lokale Bedürfnisse entwickeln zu wollen",
+     "besser": "says it wants to work with the Japanese government, companies, and research institutions to develop secure AI tools for local needs"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Bei der Lern-App Speak seien Tutor-Erklärungen 2,8-mal schneller und die Tokenkosten um 47 Prozent geringer geworden.",
+     "besser": "At the learning app Speak, tutor explanations reportedly became 2.8 times faster and token costs fell by 47 percent."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Landflucht",
+     "besser": "rural depopulation"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q007081",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:54:01"
+}

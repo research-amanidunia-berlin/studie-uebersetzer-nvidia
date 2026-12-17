@@ -1,0 +1,114 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„eine Karte“ / „die Karte“",
+     "besser": "“the card”"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "„im Mittel auf 16 von 21, erreichte als Bestwert 20 von 21“",
+     "besser": "“averaged 16 out of 21, with a best score of 20 out of 21”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„laut Bericht“",
+     "besser": "“According to the report, Astra’s average score…”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„Läufen mit 18 Partien“",
+     "besser": "“runs with 18 games”"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "„Läufe mit 18 Partien eingestellt“",
+     "besser": "“runs with 18 games will be discontinued”"
+    },
+    {
+     "art": "fakt",
+     "deutsch": "„EBR-bench“",
+     "besser": "“EBR-bench”"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„EBR-bench“",
+     "besser": "“EBR-bench”"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "„kam Astra im Mittel auf 16 von 21, erreichte als Bestwert 20“",
+     "besser": "“Astra averaged 16 out of 21 and achieved a best score of 20”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„EBR-bench“",
+     "besser": "“EBR-bench”"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "„im Standardversuch“",
+     "besser": "“in future standard runs”"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "„EBR-bench“",
+     "besser": "“EBR-bench”"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "„Multi-Agenten“",
+     "besser": "“multi-agent experiments”"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "„eher die Deckvielfalt als die Punktzahlen“",
+     "besser": "“tended to increase deck variety more than scores”"
+    }
+   ]
+  }
+ ],
+ "q": "Q004298",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:50:40"
+}

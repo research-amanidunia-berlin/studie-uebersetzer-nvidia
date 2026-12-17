@@ -1,0 +1,72 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Ab dem zweiten Absatz fehlen die Angaben zur AI Innovation Challenge, den Projektbeispielen, Datenschutz und Sicherheit sowie die Einordnung der berichteten Vorteile und der fehlenden unabhängigen Wirkungsmessung.",
+     "besser": "Die ausgelassenen Absätze übersetzen, einschließlich des Hinweises, dass die Vorteile keine unabhängige oder allgemeine Wirksamkeitsmessung belegen."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "mehr als 800 Studienangebote",
+     "besser": "more than 800 academic offerings"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Forschung zum öffentlichen Wohl",
+     "besser": "research for the public good"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Forschung zum öffentlichen Wohl",
+     "besser": "research for the public good"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Bericht ist eine Fallbeschreibung von OpenAI und stützt sich vor allem auf Aussagen von ASU-Vertretern. Er nennt Projektzahlen und einzelne Erfahrungen, aber keine unabhängige Messung der Lernergebnisse oder umfassende Untersuchung von Grenzen und Kosten. Die angeführten Vorteile sind daher keine allgemeine Wirksamkeitsbilanz.",
+     "besser": "Den abschließenden Absatz übersetzen, einschließlich der Einschränkung, dass die Vorteile keine allgemeine Wirksamkeitsbilanz darstellen."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q004965",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:21:58"
+}

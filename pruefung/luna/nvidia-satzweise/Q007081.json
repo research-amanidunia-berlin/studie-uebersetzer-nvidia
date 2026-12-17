@@ -1,0 +1,77 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Das Unternehmen gibt an, es verbessere Übersetzung und Zusammenfassung.",
+     "besser": "The company claims that it improves translation and summarization."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Yokosuka City habe den Zugang auf fast alle Beschäftigten ausgeweitet.",
+     "besser": "Yokosuka City reportedly extended access to almost all employees."
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Diese Kennzahlen werden als Ergebnis des Unternehmensbeispiels berichtet.",
+     "besser": "These figures are reported as outcomes from the company example."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Im öffentlichen Bereich führt der Artikel Yokosuka City an.",
+     "besser": "In the public sector, the article cites Yokosuka City."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die Stadt habe ChatGPT im vergangenen Jahr schrittweise fast allen Beschäftigten zugänglich gemacht.",
+     "besser": "The city reportedly made ChatGPT gradually available to almost all employees last year."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Die japanische Regierung habe den G7 Hiroshima AI Process geleitet.",
+     "besser": "The Japanese government reportedly led the G7 Hiroshima AI Process."
+    }
+   ]
+  }
+ ],
+ "q": "Q007081",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:39:47"
+}

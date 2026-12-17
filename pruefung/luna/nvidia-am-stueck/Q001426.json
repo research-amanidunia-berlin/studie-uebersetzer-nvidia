@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Absätze zu Interessenkonflikten, Vergütung, erfolgsabhängiger Bezahlung, Fördermitteln, finanziellen Interessen und abgelehnten Aufträgen.",
+     "besser": "On conflicts of interest, Apollo says it wants to support a functioning evaluation ecosystem in which evaluators are fairly compensated. Until other suitable mechanisms are available, it generally requires market-rate compensation for assignments. It says it will not accept assignments whose compensation depends on the outcome, or additional funding or investments from organizations for which it conducts or expects to conduct evaluations outside the relevant contracts. People with a financial interest in an organization under review are excluded from that evaluation. Apollo also rejects assignments that could misrepresent research or its findings."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz zu Zugriffsbeschränkungen, Sicherheitsmaßnahmen, Nutzen-Risiko-Abwägung, KI-Modellen und abgestufter Offenheit bei Veröffentlichungen.",
+     "besser": "On publication and security, Apollo says it limits access to sensitive information to as few people as possible, following the principle of least privilege. It cites technical and physical safeguards, including strong authentication, role-based access, endpoint protection, and logging. Before experiments, it intends to weigh potential benefits against risks and proceed only when the benefits clearly outweigh the harms. The company also says it does not train AI models for catastrophically dangerous behavior. It varies how openly it publishes according to a project’s security requirements and its own assessment of benefits and risks; new projects initially receive the highest level of protection, and sensitive details are redacted."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz zur Ausrichtung der Informationssicherheitsstrategie und zu noch nicht erreichten Zertifizierungen.",
+     "besser": "The information security strategy is aligned with ISO/IEC 27001, SOC 2, and applicable data protection regulations. Apollo reports that it is working toward formal certifications under ISO/IEC 27001/42001 and SOC 2 Type II; the text does not say that these certifications have already been achieved."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz zu wahrheitsgemäßer Kommunikation, wissenschaftlich fundierten politischen Vorschlägen, Zusammenarbeit, Peer Review, Behördenaustausch und Maßnahmen gegen eine Verschlechterung der Evaluierungsqualität.",
+     "besser": "For scientific communication, Apollo promises truthful, direct, and accurate statements to policymakers, businesses, and the public. Policy proposals should be scientifically grounded and justifiable. The company emphasizes collaboration, peer review, and diverse perspectives, engagement with government agencies, and measures to prevent evaluation quality from declining."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz, der die fehlende unabhängige Überprüfung, konkrete Fälle, Messgrößen und Umsetzungsergebnisse einordnet.",
+     "besser": "The report presents these points as Apollo’s own rules and intentions. It describes neither independent verification nor specific cases, metrics, or implementation results; it therefore supports the stated standards, not their actual compliance."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz zu Zugriffsbeschränkungen, technischen und physischen Sicherheitsmaßnahmen, Nutzen-Risiko-Abwägung, KI-Training und abgestufter Offenheit bei Veröffentlichungen.",
+     "besser": "For research and publications, Apollo cites access restrictions, technical and physical security measures, and weighing benefits against possible harms before experiments. It says it does not train AI for catastrophically dangerous behavior. Publications should vary in openness according to security risk; according to the report, new projects start at the highest level of protection. The security strategy is aligned with ISO/IEC 27001, SOC 2, and data protection regulations. Formal certifications are still in progress."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Absatz zu Genauigkeit, wissenschaftlich begründeten Vorschlägen, Peer Review und Zusammenarbeit mit Behörden sowie zur fehlenden unabhängigen Beleglage.",
+     "besser": "In its communications, Apollo promises accuracy, scientifically justified proposals, peer review, and collaboration with government agencies. The report presents the company’s own rules and intentions, but provides no independent evidence of their implementation or effectiveness."
+    }
+   ]
+  }
+ ],
+ "q": "Q001426",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:19:07"
+}

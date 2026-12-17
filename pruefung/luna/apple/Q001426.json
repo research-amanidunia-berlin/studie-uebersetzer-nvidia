@@ -1,0 +1,108 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "nach dem Prinzip der geringstmöglichen Zugriffsrechte",
+     "besser": "in accordance with the principle of least privilege"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "mögliche Vorteile und Risiken",
+     "besser": "possible benefits and risks"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Schäden",
+     "besser": "harms"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "der eigenen Nutzen-Risiko-Einschätzung",
+     "besser": "its own benefit-risk assessment"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "gegenüber Politik, Wirtschaft und Öffentlichkeit",
+     "besser": "to policymakers, businesses, and the public"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "den Austausch mit Behörden",
+     "besser": "engagement with government agencies"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "legt eigene Regeln … dar",
+     "besser": "presents its own rules"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "marktgerechter Vergütung",
+     "besser": "market-rate compensation"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "zusätzliche Fördermittel von Organisationen, die es evaluiert",
+     "besser": "additional funding from organizations it evaluates"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Es erklärt, keine KI für katastrophal gefährliches Verhalten zu trainieren.",
+     "besser": "It states that it does not train AI for catastrophically dangerous behavior."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "möglichen Schäden",
+     "besser": "possible harms"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Die Sicherheitsstrategie orientiere sich an ISO/IEC 27001, SOC 2 und Datenschutzvorschriften.",
+     "besser": "The security strategy is aligned with ISO/IEC 27001, SOC 2, and data protection regulations."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q001426",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:50:29"
+}

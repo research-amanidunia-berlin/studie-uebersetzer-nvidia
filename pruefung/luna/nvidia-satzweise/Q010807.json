@@ -1,0 +1,94 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Eine IAM-Richtlinie",
+     "besser": "the IAM policy"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "den produktiven Betrieb",
+     "besser": "production use"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Eine Lambda-Funktion soll eine anonyme QuickSight-Einbettungs-URL erzeugen; ein Next.js-Frontend kann sie anzeigen.",
+     "besser": "a Lambda function can generate an anonymous QuickSight embedding URL, which a Next.js frontend can display"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Die Lambda-Funktion erhält eine Rolle.",
+     "besser": "The Lambda function is assigned a role"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Lambda-Funktion erhält eine Rolle.",
+     "besser": "The Lambda function is assigned a role"
+    },
+    {
+     "art": "hinzugefuegt",
+     "deutsch": "Die Lambda-Funktion erhält eine Rolle.",
+     "besser": "is assigned a role"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "den produktiven Betrieb",
+     "besser": "production use"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "für nicht angemeldete Betrachter",
+     "besser": "for viewers who are not signed in"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "die Einbettung eines QuickSight-Dashboards",
+     "besser": "embedding a QuickSight dashboard"
+    }
+   ]
+  }
+ ],
+ "q": "Q010807",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:41:22"
+}

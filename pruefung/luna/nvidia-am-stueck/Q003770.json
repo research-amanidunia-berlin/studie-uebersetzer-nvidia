@@ -1,0 +1,94 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sozial- und Geisteswissenschaften",
+     "besser": "the social sciences and humanities"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Laut Auszug sind 40 Prozent der Mitglieder Frauen; die Gruppe wolle diesen Anteil künftig erhöhen. 63 Prozent arbeiteten im akademischen Bereich, 17 Prozent in der Privatwirtschaft, 13 Prozent bei gemeinnützigen Organisationen und 7 Prozent im öffentlichen Sektor. Der Bericht sieht bei der Verteilung auf die Sektoren weiteren Verbesserungsbedarf und hält eine breitere Zusammenarbeit verschiedener Beteiligter für wichtig, damit KI verantwortungsvoll entwickelt und genutzt werde.",
+     "besser": "Die Aussagen zu Frauenanteil, Sektorverteilung, Verbesserungsbedarf und breiterer Zusammenarbeit übersetzen."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Auch die geografische Vertretung wird als vielfältig beschrieben, zugleich aber als ausbaufähig. Zum genannten Stichtag, dem 30. November, seien die Mitglieder in 17 Ländern ansässig gewesen. Der Auszug zählt Länder und jeweilige Personenzahlen auf und nennt besonders eine stärkere Einbeziehung weiterer Länder und internationaler Organisationen als Ziel. Dabei hebt er Staaten und Einrichtungen des Globalen Südens hervor.",
+     "besser": "Die Aussagen zur geografischen Vertretung, zum Stichtag 30. November, zu den 17 Ländern und zum Ziel stärkerer Einbeziehung übersetzen."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Mitglieder seien von den 15 GPAI-Gründungsmitgliedern benannt oder von der UNESCO empfohlen worden. Trotz dieser Auswahlwege handelten sie innerhalb der RAI laut Bericht unabhängig. Zusätzlich nähmen sieben Fachleute als Beobachter an den Aktivitäten teil; unter ihnen seien eine Vertretung der OECD als strategischer Partner von GPAI sowie eine Person aus einem OECD beratenden Expertengremium.",
+     "besser": "Die Aussagen zu Benennung, Unabhängigkeit und den sieben Beobachtern einschließlich ihrer OECD-Bezüge übersetzen."
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Der Quelltext ist nur ein Auszug: Er enthält Angaben zur Mitgliedschaft, Zusammensetzung und Repräsentation, aber keine umfassende Darstellung der Arbeitsweise, Empfehlungen oder Ergebnisse der Arbeitsgruppe. Die Aussagen und Zahlen werden hier als Angaben des Auszugs wiedergegeben; eine unabhängige Prüfung ist darin nicht enthalten.",
+     "besser": "Die Einschränkung zum Umfang des Auszugs und zur fehlenden unabhängigen Prüfung übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Der Auszug berichtet",
+     "besser": "The excerpt reports"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Es handelt sich nur um einen Auszug",
+     "besser": "This is only an excerpt"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "die Arbeitsergebnisse der Gruppe",
+     "besser": "the results of the group’s work"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "enthält aber keine Darstellung ihrer Arbeitsergebnisse",
+     "besser": "but does not describe the results of its work"
+    }
+   ]
+  }
+ ],
+ "q": "Q003770",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:20:35"
+}

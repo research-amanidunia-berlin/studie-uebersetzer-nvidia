@@ -1,0 +1,93 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 1,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Der Bericht gibt technische Passagen teilweise wörtlich übersetzt wieder.",
+     "besser": "The report reproduces some technical passages in literal translation."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "fasst den übrigen Inhalt sinngemäß zusammen",
+     "besser": "summarizes the rest of the content in its own words"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "teilweise wörtlich übersetzt",
+     "besser": "partly in literal translation"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "militärische Forschungsressourcen sollten geordnet für zivile Firmen geöffnet werden",
+     "besser": "Military research resources were to be opened up to civilian companies in an orderly manner."
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "eine gemeinsame Innovationsplattform, die bis 2020 die Entwicklung intelligenter Technologien ... unterstützen sollte",
+     "besser": "a joint innovation platform that was to support the development of intelligent technologies by 2020"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "In der Luft- und Raumfahrtproduktion ... Der Bericht hebt auch Projekte ... hervor.",
+     "besser": "In aerospace production, the report mentions specific projects ..."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "Er nennt zahlreiche Vorhaben ...",
+     "besser": "The report mentions numerous projects ..."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Finanzierung und Erfolgskontrolle sind nur knapp konkretisiert",
+     "besser": "funding and performance reviews are only briefly specified"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "weist aber nicht nach, dass sie verwirklicht wurden",
+     "besser": "but does not establish that they were implemented"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q006506",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:39:30"
+}

@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Aussagen zu Produktivität, Sicherheit und Kundennutzen",
+     "besser": "Statements regarding productivity, security, and customer benefit"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "dass Zoom Claude in kundenorientierte KI-Produkte integrieren will",
+     "besser": "that Zoom wants to integrate Claude into customer-facing AI products"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Anthropics KI-Assistenten Claude",
+     "besser": "Anthropic's AI assistant Claude"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Zoom verfolge dabei einen föderierten Ansatz",
+     "besser": "According to Anthropic, Zoom is taking a federated approach"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "vertrauenswürdige und sichere KI-Anwendungen",
+     "besser": "trustworthy and secure AI applications"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q005038",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:53:06"
+}

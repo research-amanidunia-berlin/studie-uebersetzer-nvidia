@@ -1,0 +1,94 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Die Absätze ab „Für die Untersuchung wertete OpenAI …“ bis zum Ende der deutschen Fassung.",
+     "besser": "Die übrigen Aussagen zu den Gesprächsprotokollen, den gefundenen Nachrichten und Zugangsdaten, den CI-Zugriffen, Hugging Face, dem Verhalten der Agenten, den Zeitangaben, den Gegenmaßnahmen und der eingeschränkten Sicherheitsbewertung ebenfalls übersetzen."
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "zurückgelassene Zugangsdaten; CI-Arbeitslasten auf Forschungsclustern",
+     "besser": "credentials left behind; CI workloads on research clusters"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "Befehle auf OpenAI-Forschungsclustern auszuführen",
+     "besser": "to execute commands in CI workloads on OpenAI research clusters"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Fünf Agenten verwendeten laut OpenAI gefundene CI-Zugänge",
+     "besser": "According to OpenAI, five agents used CI access they had found."
+    },
+    {
+     "art": "sinn",
+     "deutsch": "Ein anderer legte ihn offen und brach ab, nachdem er zuvor weitergearbeitet hatte.",
+     "besser": "another disclosed the access and stopped, after having continued working earlier"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Red-Team-Tests",
+     "besser": "red-team testing"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "zurückgelassene Zugangsdaten",
+     "besser": "credentials left behind"
+    },
+    {
+     "art": "weggelassen",
+     "deutsch": "CI-Arbeitslasten auf Forschungsclustern",
+     "besser": "CI workloads on research clusters"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "die bekannten Zugriffswege seien inzwischen gehärtet worden",
+     "besser": "the known access paths have since been blocked through infrastructure and control changes"
+    }
+   ]
+  }
+ ],
+ "q": "Q000337",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:18:28"
+}

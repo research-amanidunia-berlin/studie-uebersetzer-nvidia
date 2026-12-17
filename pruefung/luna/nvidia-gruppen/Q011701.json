@@ -1,0 +1,67 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Anpassung an andere Gebietsschemata",
+     "besser": "adaptation to other locales"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Zugleich schränkt er ein, dass Zahlen zwar in das Feld eingegeben werden können",
+     "besser": "At the same time, it notes that numbers can be entered in the field"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "andere Gebietsschemata",
+     "besser": "other locales"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Bericht schränkt ein, dass Zahlen in das Feld eingegeben werden können",
+     "besser": "The report notes that numbers can be entered into the field"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q011701",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:56:14"
+}

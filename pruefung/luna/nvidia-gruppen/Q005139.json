@@ -1,0 +1,79 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "weggelassen",
+     "deutsch": "Laut Abstract-Auszug",
+     "besser": "According to the abstract excerpt"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": false,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "Der Auszug berichtet",
+     "besser": "The excerpt reports"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": true,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "verschiebung",
+     "deutsch": "erklärt demnach Dopaminreaktionen besser",
+     "besser": "according to the abstract, better explains dopamine responses"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": true,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "distributionelles RL",
+     "besser": "distributional RL"
+    },
+    {
+     "art": "verschiebung",
+     "deutsch": "Er erkläre Reaktionen von Dopamin besser.",
+     "besser": "According to the abstract, it better explains dopamine responses."
+    },
+    {
+     "art": "begriff",
+     "deutsch": "der behaupteten Erklärung",
+     "besser": "the claimed explanation"
+    }
+   ]
+  }
+ ],
+ "q": "Q005139",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T21:52:10"
+}

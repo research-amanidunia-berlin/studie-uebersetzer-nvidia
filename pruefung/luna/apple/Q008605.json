@@ -1,0 +1,108 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Die Verfassenden",
+     "besser": "The authors"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "vor der Einführung",
+     "besser": "before deployment"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "nach der Einführung",
+     "besser": "after deployment"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "ihre Befolgung durchzusetzen",
+     "besser": "enforce compliance with them"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Sicherheitsstandards",
+     "besser": "safety standards"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "vor und nach der Einführung",
+     "besser": "before and after deployment"
+    }
+   ]
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "KI-Basismodelle",
+     "besser": "AI foundation models"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Die Verfassenden",
+     "besser": "the authors"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Missbrauch nach der Bereitstellung",
+     "besser": "misuse after deployment"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "vor der Einführung",
+     "besser": "before deployment"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "nach der Einführung",
+     "besser": "after deployment"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Die Autorinnen- und Autorenliste gilt laut Text nicht als Zustimmung aller Mitwirkenden zu sämtlichen Aussagen",
+     "besser": "According to the text, the list of authors does not mean that all contributors endorse every statement"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  }
+ ],
+ "q": "Q008605",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:55:30"
+}

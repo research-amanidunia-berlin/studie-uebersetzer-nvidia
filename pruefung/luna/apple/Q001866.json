@@ -1,0 +1,82 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "handeln gleichzeitig mit einer gegnerischen Partei",
+     "besser": "simultaneously engage with an opposing faction"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "auf dem Weg zu Agenten",
+     "besser": "a step toward agents"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "den Einstieg ... unterstützen",
+     "besser": "support getting started"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "laut Beitrag",
+     "besser": "according to the article"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "schränkt zudem ausdrücklich ein, dass KI noch weit davon entfernt sei",
+     "besser": "also explicitly notes that AI is still far from"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "eine bildbasierte Schnittstelle",
+     "besser": "an image-based interface"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "Lernaufgaben",
+     "besser": "learning tasks"
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": []
+  }
+ ],
+ "q": "Q001866",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T18:50:42"
+}

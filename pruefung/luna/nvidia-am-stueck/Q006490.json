@@ -1,0 +1,78 @@
+{
+ "fassungen": [
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "gezielter zu beobachten",
+     "besser": "monitored in a more targeted way"
+    },
+    {
+     "art": "sinn",
+     "deutsch": "mit Verbündeten … zu begrenzen",
+     "besser": "limited in coordination with allies"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": false,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "fakt",
+     "deutsch": "Andrew Imbries und Ryan Fedasiuks Bericht",
+     "besser": "the report by Andrew Imbrie and Ryan Fedasiuk"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "ein Bildhinweis",
+     "besser": "a reference to an image"
+    },
+    {
+     "art": "begriff",
+     "deutsch": "besonders schützenswerte Technologien",
+     "besser": "technologies that warrant special protection"
+    }
+   ]
+  },
+  {
+   "fassung": "ausfuehrlich",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "die Widerstandsfähigkeit ihrer Unternehmen gegenüber Vergeltung und Marktanteilsverlusten",
+     "besser": "the resilience of their companies to retaliation and loss of market share"
+    }
+   ]
+  }
+ ],
+ "q": "Q006490",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T19:23:09"
+}

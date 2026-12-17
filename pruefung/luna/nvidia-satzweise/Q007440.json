@@ -1,0 +1,73 @@
+{
+ "fassungen": [
+  {
+   "fassung": "ausfuehrlich",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 2,
+   "fehler": [
+    {
+     "art": "sprache",
+     "deutsch": "weder die Zahl oder den Umfang möglicher Partnerschaften",
+     "besser": "Neither the number nor the scope of potential partnerships"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "Für den Betrieb im großen Maßstab brauche es unter anderem …",
+     "besser": "Large-scale operation requires, among other things, …"
+    },
+    {
+     "art": "sprache",
+     "deutsch": "drei Abbildungsüberschriften mit Bildverweisen",
+     "besser": "three figure captions with image references"
+    }
+   ]
+  },
+  {
+   "fassung": "kurz",
+   "treu": true,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": []
+  },
+  {
+   "fassung": "mittel",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "sinn",
+     "deutsch": "Der Bericht belegt diese Angaben nicht näher.",
+     "besser": "The report does not provide further evidence for these claims."
+    }
+   ]
+  },
+  {
+   "fassung": "tldr",
+   "treu": false,
+   "vollstaendig": true,
+   "fakten": true,
+   "verschiebung": false,
+   "sprache": 3,
+   "fehler": [
+    {
+     "art": "begriff",
+     "deutsch": "Ausschreibung",
+     "besser": "call for proposals"
+    }
+   ]
+  }
+ ],
+ "q": "Q007440",
+ "modell": "gpt-6-luna",
+ "denkstufe": "high",
+ "weg": "codex (ChatGPT-Abo)",
+ "zeit": "2026-11-19T20:40:00"
+}
